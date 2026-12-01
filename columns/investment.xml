@@ -9,8 +9,17 @@
 <link>https://tanchangde.com/columns/investment.html</link>
 <atom:link href="https://tanchangde.com/columns/investment.xml" rel="self" type="application/rss+xml"/>
 <description>渡己渡人 求真求善</description>
-<generator>quarto-1.10.19</generator>
-<lastBuildDate>Sat, 11 Apr 2026 00:00:00 GMT</lastBuildDate>
+<generator>quarto-1.11.9</generator>
+<lastBuildDate>Tue, 01 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item>
+  <title>QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测</title>
+  <dc:creator>谭长德 </dc:creator>
+  <link>https://tanchangde.com/posts/2026-12-01-qqq-tqqq-drawdown-backtest/</link>
+  <description><![CDATA[ 基于 2013—2026 年 QQQ/TQQQ 日线，统计回调深度与修复耗时，并回测首次触及 −15% 后买入 TQQQ 的收益、最大浮亏与 20 日年化波动率路径。 ]]></description>
+  <category>投研笔记</category>
+  <guid>https://tanchangde.com/posts/2026-12-01-qqq-tqqq-drawdown-backtest/</guid>
+  <pubDate>Tue, 01 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item>
   <title>思格新能源 IPO 备忘</title>
   <dc:creator>谭长德 </dc:creator>
@@ -19,7 +28,7 @@
   <category>投研笔记</category>
   <guid>https://tanchangde.com/posts/2026-04-14-sigenergy/</guid>
   <pubDate>Sat, 11 Apr 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://tanchangde.com/posts/2026-04-14-sigenergy/cover.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://tanchangde.com/posts/2026-04-14-sigenergy/cover.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 <item>
   <title>飞速创新 IPO 投资简报</title>
@@ -51,7 +60,7 @@
   <category>投研笔记</category>
   <guid>https://tanchangde.com/posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/</guid>
   <pubDate>Sun, 07 Sep 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://tanchangde.com/posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/image/portrait_john_maynard_keynes_hi.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://tanchangde.com/posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/image/portrait_john_maynard_keynes_hi.jpg" medium="image" type="image/jpeg" height="125" width="144"/>
 </item>
 <item>
   <title>首钢朗泽 IPO 分析</title>
@@ -61,7 +70,7 @@
   <category>投研笔记</category>
   <guid>https://tanchangde.com/posts/2025-07-01-beijing-shougang-lanzatech/</guid>
   <pubDate>Tue, 01 Jul 2025 00:00:00 GMT</pubDate>
-  <media:content url="https://tanchangde.com/posts/2025-07-01-beijing-shougang-lanzatech/image/ronan-furuta-MTPVwuNEn9Q-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://tanchangde.com/posts/2025-07-01-beijing-shougang-lanzatech/image/ronan-furuta-MTPVwuNEn9Q-unsplash.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>逆风起航，直看山河——顺丰控股</title>
@@ -71,7 +80,7 @@
   <category>投研笔记</category>
   <guid>https://tanchangde.com/posts/2023-06-20-sf-express/</guid>
   <pubDate>Tue, 20 Jun 2023 00:00:00 GMT</pubDate>
-  <media:content url="https://tanchangde.com/posts/2023-06-20-sf-express/image/jaanus-jagomagi-U7vum_kpfAo-unsplash.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://tanchangde.com/posts/2023-06-20-sf-express/image/jaanus-jagomagi-U7vum_kpfAo-unsplash.jpg" medium="image" type="image/jpeg" height="96" width="144"/>
 </item>
 </channel>
 </rss>

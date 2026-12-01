@@ -9,7 +9,7 @@
 <link>https://tanchangde.com/columns/life.html</link>
 <atom:link href="https://tanchangde.com/columns/life.xml" rel="self" type="application/rss+xml"/>
 <description>渡己渡人 求真求善</description>
-<generator>quarto-1.10.19</generator>
+<generator>quarto-1.11.9</generator>
 <lastBuildDate>Sun, 11 Jan 2026 00:00:00 GMT</lastBuildDate>
 <item>
   <title>你的名字</title>
@@ -19,7 +19,7 @@
   <category>生活随笔</category>
   <guid>https://tanchangde.com/posts/2026-01-11-your-name/</guid>
   <pubDate>Sun, 11 Jan 2026 00:00:00 GMT</pubDate>
-  <media:content url="https://tanchangde.com/posts/2026-01-11-your-name/yebao.jpeg" medium="image" type="image/jpeg"/>
+  <media:content url="https://tanchangde.com/posts/2026-01-11-your-name/yebao.jpeg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 <item>
   <title>清蒸小龙虾</title>
@@ -29,7 +29,7 @@
   <category>生活随笔</category>
   <guid>https://tanchangde.com/posts/2024-05-22-steam-mini-lobster/</guid>
   <pubDate>Fri, 01 May 2020 00:00:00 GMT</pubDate>
-  <media:content url="https://tanchangde.com/posts/2024-05-22-steam-mini-lobster/image/pose.jpg" medium="image" type="image/jpeg"/>
+  <media:content url="https://tanchangde.com/posts/2024-05-22-steam-mini-lobster/image/pose.jpg" medium="image" type="image/jpeg" height="144" width="144"/>
 </item>
 </channel>
 </rss>
