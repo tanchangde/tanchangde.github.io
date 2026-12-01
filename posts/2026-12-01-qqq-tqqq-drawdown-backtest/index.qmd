@@ -1,0 +1,706 @@
+---
+title: "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测"
+description: "基于 2013—2026 年 QQQ/TQQQ 日线，统计回调深度与修复耗时，并回测首次触及 −15% 后买入 TQQQ 的收益、最大浮亏与 20 日年化波动率路径。"
+author: "谭长德"
+date: "2026-12-01"
+date-modified: last-modified
+categories: ["投研笔记"]
+number-sections: true
+execute:
+  echo: false
+  warning: false
+  message: false
+---
+
+::: {.callout-note title="摘要"}
+基于 TradingView 同期导出的 NASDAQ QQQ 与 TQQQ 日线数据（对齐区间为 2013-12-31 至 2026-11-27），统计 QQQ 自阶段高点回撤事件的深度分布与修复耗时，并对最大回撤不低于 15% 的事件（含尚未修复回调）回测持有至前高收复期间 TQQQ 的实际收益、相对 3 倍日复利的理论差值、介入后按盘中最低价相对买入价计算的最大浮亏及期间 QQQ 移动年化波动率收敛对比。样本内共识别 179 次回调事件，其中 178 次已收复前高、1 次截至样本末日尚未修复；回调深度与阶段低点至再创新高交易日数的皮尔逊相关系数为 0.82。已修复样本中，深度小于 5% 的浅幅回调占 83.1%，其低点至新高耗时中位数为 2.0 个交易日；10%～20% 区间升至 36.0 个交易日，而深度超过 20% 后修复耗时呈现“暴跌快反”与“长周期磨底”两极分化。8 次深度不低于 15% 的事件中，已修复 7 次，TQQQ 持有收益均值为 33.15%；但长周期震荡样本出现较理论 3 倍复利 -15.89% 的差值，介入后最大浮亏达 -72.00%，高波动暴跌暴涨周期（如 2020-02 至 2020-06）盈利也会被显著削薄；全周期波动率轨迹显示，部分周期在反弹中段仍有二次波动脉冲。结果表明，深度回调后介入杠杆 ETF 的收益增厚伴随显著路径风险与波动率结构依赖。
+:::
+
+**关键词：** QQQ；TQQQ；回调深度；杠杆 ETF；波动率损耗；移动年化波动率；回测
+
+**数据来源：** TradingView（NASDAQ QQQ、TQQQ 日线 CSV 文件，同期导出；QQQ 自 2013-12-31 起，对齐样本区间 2013-12-31 至 2026-11-27）。
+
+```{r}
+#| label: load-and-align-data
+#| include: false
+Sys.setlocale("LC_CTYPE", "Chinese (Simplified)_China.65001")
+
+library(tidyverse)
+library(lubridate)
+library(scales)
+library(knitr)
+
+calc_rolling_sd <- function(x, win = 20L) {
+  n <- length(x)
+  out <- rep(NA_real_, n)
+  if (n < win) return(out)
+  for (i in seq.int(win, n)) {
+    sub_x <- x[seq.int(i - win + 1L, i)]
+    if (sum(!is.na(sub_x)) >= 2L) {
+      out[i] <- stats::sd(sub_x, na.rm = TRUE)
+    }
+  }
+  out
+}
+
+qqq_csv_path  <- "NASDAQ_QQQ, 1D_df8f4.csv"
+tqqq_csv_path <- "NASDAQ_TQQQ, 1D_b0da7.csv"
+
+qqq_raw <- read_csv(qqq_csv_path, show_col_types = FALSE) %>%
+  mutate(dt = as.Date(time)) %>%
+  arrange(dt) %>%
+  distinct(dt, .keep_all = TRUE)
+
+tqqq_raw <- read_csv(tqqq_csv_path, show_col_types = FALSE) %>%
+  mutate(dt = as.Date(time)) %>%
+  arrange(dt) %>%
+  distinct(dt, .keep_all = TRUE)
+
+qqq_df <- qqq_raw %>%
+  select(
+    dt, time,
+    q_open = open, q_high = high, q_low = low, q_close = close
+  )
+
+tqqq_df <- tqqq_raw %>%
+  select(
+    dt,
+    t_open = open, t_high = high, t_low = low, t_close = close
+  )
+
+aligned_df <- inner_join(qqq_df, tqqq_df, by = "dt") %>%
+  arrange(dt) %>%
+  mutate(
+    bar_idx = row_number(),
+    q_ret = q_close / lag(q_close) - 1,
+    t_ret = t_close / lag(t_close) - 1,
+    implied_lev = if_else(!is.na(q_ret) & abs(q_ret) > 1e-12, t_ret / q_ret, NA_real_),
+    daily_drag_vs_3x = t_ret - 3 * q_ret,
+    roll20_vol_pct = calc_rolling_sd(q_ret, win = 20L) * sqrt(252) * 100
+  )
+
+med_implied_lev <- median(aligned_df$implied_lev, na.rm = TRUE)
+mean_daily_drag <- mean(aligned_df$daily_drag_vs_3x, na.rm = TRUE) * 100
+
+cat(
+  "QQQ 原始区间：", as.character(min(qqq_raw$dt)), "至", as.character(max(qqq_raw$dt)),
+  "（", nrow(qqq_raw), " 根）\n",
+  "TQQQ 原始区间：", as.character(min(tqqq_raw$dt)), "至", as.character(max(tqqq_raw$dt)),
+  "（", nrow(tqqq_raw), " 根）\n",
+  "对齐样本区间：", as.character(min(aligned_df$dt)), "至", as.character(max(aligned_df$dt)),
+  "（", nrow(aligned_df), " 个重合交易日）\n",
+  sprintf("日频隐含杠杆中位数：%.2fx ｜ 单日相对 3x QQQ 平均差值：%.4f%%\n", med_implied_lev, mean_daily_drag)
+)
+```
+
+## QQQ 回调事件提取逻辑
+
+以 QQQ 每日最高价创出阶段新高为起点进入观察；当后续最高价低于当前阶段高点时进入回调阶段，并持续记录期间最低价；当后续最高价突破前高时，视为完成一次完整回调修复。截至样本末尾仍未突破前高的事件单独标记为未修复。对齐样本区间为 `r as.character(min(aligned_df$dt))` 至 `r as.character(max(aligned_df$dt))`（共 `r nrow(aligned_df)` 个重合交易日）。
+
+```{r}
+#| label: extract-qqq-episodes
+extract_drawdown_episodes <- function(df) {
+  highs <- df$q_high
+  lows  <- df$q_low
+  dates <- df$dt
+  n     <- nrow(df)
+
+  episodes     <- list()
+  peak_price   <- highs[1]
+  peak_idx     <- 1L
+  in_dd        <- FALSE
+  trough_price <- highs[1]
+  trough_idx   <- 1L
+
+  for (i in seq.int(2L, n)) {
+    if (!in_dd) {
+      if (highs[i] >= peak_price) {
+        peak_price <- highs[i]
+        peak_idx   <- i
+      } else {
+        in_dd        <- TRUE
+        trough_price <- lows[i]
+        trough_idx   <- i
+      }
+    } else {
+      if (lows[i] < trough_price) {
+        trough_price <- lows[i]
+        trough_idx   <- i
+      }
+
+      if (highs[i] > peak_price) {
+        dd_depth <- abs((trough_price - peak_price) / peak_price) * 100
+
+        episodes[[length(episodes) + 1L]] <- tibble(
+          peak_idx         = peak_idx,
+          trough_idx       = trough_idx,
+          rec_idx          = i,
+          peak_date        = dates[peak_idx],
+          trough_date      = dates[trough_idx],
+          recovery_date    = dates[i],
+          peak_price       = peak_price,
+          trough_price     = trough_price,
+          recovery_price   = highs[i],
+          dd_depth_pct     = dd_depth,
+          trough_to_rec_td = as.integer(i - trough_idx),
+          peak_to_rec_td   = as.integer(i - peak_idx),
+          trough_to_rec_cd = as.integer(dates[i] - dates[trough_idx]),
+          peak_to_rec_cd   = as.integer(dates[i] - dates[peak_idx]),
+          recovered        = TRUE
+        )
+
+        peak_price <- highs[i]
+        peak_idx   <- i
+        in_dd      <- FALSE
+      }
+    }
+  }
+
+  if (in_dd) {
+    dd_depth <- abs((trough_price - peak_price) / peak_price) * 100
+    episodes[[length(episodes) + 1L]] <- tibble(
+      peak_idx         = peak_idx,
+      trough_idx       = trough_idx,
+      rec_idx          = NA_integer_,
+      peak_date        = dates[peak_idx],
+      trough_date      = dates[trough_idx],
+      recovery_date    = as.Date(NA),
+      peak_price       = peak_price,
+      trough_price     = trough_price,
+      recovery_price   = NA_real_,
+      dd_depth_pct     = dd_depth,
+      trough_to_rec_td = NA_integer_,
+      peak_to_rec_td   = NA_integer_,
+      trough_to_rec_cd = NA_integer_,
+      peak_to_rec_cd   = NA_integer_,
+      recovered        = FALSE
+    )
+  }
+
+  bind_rows(episodes)
+}
+
+all_episodes <- extract_drawdown_episodes(aligned_df)
+
+rec_df <- all_episodes %>%
+  filter(recovered) %>%
+  mutate(
+    bucket = cut(
+      dd_depth_pct,
+      breaks = c(0, 1, 2, 5, 10, 20, Inf),
+      labels = c("<1%", "1%-2%", "2%-5%", "5%-10%", "10%-20%", ">=20%"),
+      right = FALSE,
+      include.lowest = TRUE
+    )
+  )
+
+unrec_df <- all_episodes %>% filter(!recovered)
+```
+
+## 回调深度分布与新高耗时统计
+
+```{r}
+#| label: qqq-summary-stats
+n_total <- nrow(all_episodes)
+n_rec   <- nrow(rec_df)
+r_pear  <- cor(rec_df$dd_depth_pct, rec_df$trough_to_rec_td, method = "pearson")
+r_spear <- cor(rec_df$dd_depth_pct, rec_df$trough_to_rec_td, method = "spearman")
+
+shallow_share      <- mean(rec_df$dd_depth_pct < 5) * 100
+med_trough_shallow <- median(rec_df$trough_to_rec_td[rec_df$dd_depth_pct < 5])
+med_trough_5_10    <- median(rec_df$trough_to_rec_td[rec_df$dd_depth_pct >= 5 & rec_df$dd_depth_pct < 10])
+med_trough_10_20   <- median(rec_df$trough_to_rec_td[rec_df$dd_depth_pct >= 10 & rec_df$dd_depth_pct < 20])
+```
+
+- 回调事件总数：`r n_total` 次，其中已收复前高 `r n_rec` 次，未收复前高 `r nrow(unrec_df)` 次。
+- 回调深度与“阶段低点至再创新高交易日”的相关性：皮尔逊相关系数 $r =$ `r sprintf("%.2f", r_pear)`，斯皮尔曼等级相关系数 $\rho =$ `r sprintf("%.2f", r_spear)`；在深度超过 20% 的深幅回调中，既有约 50 个交易日左右修复的急跌快反样本，也有长达数百个交易日的熊市磨底样本，修复耗时呈现两极分化（注意回调越深，回本所需反弹幅度天然越大，相关性包含一定机械成分）。
+- 已修复样本中，`<5%` 浅幅回调占比 `r sprintf("%.1f%%", shallow_share)`，低点至新高交易日中位数为 `r sprintf("%.1f", med_trough_shallow)` 天（部分浅幅回调在同一交易日内见底并收复前高，计为 0 天）；`5%-10%` 区间中位数升至 `r sprintf("%.1f", med_trough_5_10)` 天，`10%-20%` 区间中位数为 `r sprintf("%.1f", med_trough_10_20)` 天。
+
+```{r}
+#| label: unrecovered-note
+#| results: asis
+if (nrow(unrec_df) > 0) {
+  u <- unrec_df[1, ]
+  u_vol20 <- aligned_df$roll20_vol_pct[nrow(aligned_df)]
+  cat(sprintf(
+    "- **尚未收复前高回调**：前高日期 `%s`（高点 `%.2f`），当前阶段低点日期 `%s`（低点 `%.4f`），截至样本末日（`%s`）最大回调深度约 `%.2f%%`，样本末日 QQQ 20 日移动年化波动率为 `%.1f%%`。\n",
+    as.character(u$peak_date), u$peak_price,
+    as.character(u$trough_date), u$trough_price,
+    as.character(max(aligned_df$dt)), u$dd_depth_pct, u_vol20
+  ))
+}
+```
+
+### 分深度区间统计表（已修复样本）
+
+```{r}
+#| label: tbl-bucket
+#| tbl-cap: "分深度区间统计（已修复样本）"
+bucket_summary <- rec_df %>%
+  group_by(bucket, .drop = FALSE) %>%
+  summarise(
+    count          = n(),
+    share_pct      = n() / n_rec * 100,
+    avg_depth_pct  = mean(dd_depth_pct),
+    med_trough_td  = median(trough_to_rec_td),
+    mean_trough_td = mean(trough_to_rec_td),
+    med_peak_td    = median(peak_to_rec_td),
+    mean_peak_td   = mean(peak_to_rec_td),
+    .groups = "drop"
+  )
+
+bucket_summary %>%
+  mutate(
+    count_fmt       = sprintf("%d (%.1f%%)", count, share_pct),
+    avg_depth_fmt   = sprintf("%.2f%%", avg_depth_pct),
+    med_trough_fmt  = sprintf("%.1f", med_trough_td),
+    mean_trough_fmt = sprintf("%.1f", mean_trough_td),
+    med_peak_fmt    = sprintf("%.1f", med_peak_td),
+    mean_peak_fmt   = sprintf("%.1f", mean_peak_td)
+  ) %>%
+  select(
+    `回调深度区间` = bucket,
+    `次数（占比）` = count_fmt,
+    `平均回调深度` = avg_depth_fmt,
+    `低点→新高 中位数（交易日）` = med_trough_fmt,
+    `低点→新高 均值（交易日）` = mean_trough_fmt,
+    `前高→新高 中位数（交易日）` = med_peak_fmt,
+    `前高→新高 均值（交易日）` = mean_peak_fmt
+  ) %>%
+  kable(align = c("l", "r", "r", "r", "r", "r", "r"), booktabs = TRUE)
+```
+
+表注：回调深度按 QQQ 从前高（`high`）跌至回调期最低价（`low`）的最大跌幅划分（不含未修复事件）；“低点→新高”从谷底日计至收复前高日（含，同日见底并突破记为 0 个交易日），“前高→新高”衡量从创前高到再次突破前高的完整周期耗时。
+
+### 回调深度分布与新高耗时可视化
+
+```{r}
+#| label: fig-qqq-dist-1
+#| fig-cap: "回调深度区间分布（已修复样本）"
+#| fig-width: 7.2
+#| fig-height: 4.5
+#| dpi: 180
+
+ggplot(bucket_summary, aes(x = bucket, y = count)) +
+  geom_col(fill = "#2563EB", alpha = 0.88, color = "#1E3A8A", width = 0.56) +
+  geom_text(
+    aes(label = sprintf("%d (%.1f%%)", count, share_pct)),
+    vjust = -0.35, size = 3.0, fontface = "bold"
+  ) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.15))) +
+  labs(x = "回调深度区间", y = "回调次数") +
+  theme_minimal(base_size = 10.5, base_family = "SimHei") +
+  theme(panel.grid.minor = element_blank())
+```
+
+```{r}
+#| label: fig-qqq-dist-2
+#| fig-cap: "阶段低点至再创新高所需交易日（分深度区间）"
+#| fig-width: 7.2
+#| fig-height: 4.5
+#| dpi: 180
+
+p2_data <- bucket_summary %>%
+  select(bucket, `中位数` = med_trough_td, `均值` = mean_trough_td) %>%
+  pivot_longer(-bucket, names_to = "metric", values_to = "days")
+
+ggplot(p2_data, aes(x = bucket, y = days, fill = metric)) +
+  geom_col(position = position_dodge(width = 0.7), width = 0.62, alpha = 0.9) +
+  geom_text(
+    aes(label = sprintf("%.1f", days)),
+    position = position_dodge(width = 0.7), vjust = -0.35, size = 2.9
+  ) +
+  scale_fill_manual(values = c("中位数" = "#059669", "均值" = "#F59E0B")) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.14))) +
+  labs(x = "回调深度区间", y = "交易日天数", fill = NULL) +
+  theme_minimal(base_size = 10.5, base_family = "SimHei") +
+  theme(legend.position = "top", panel.grid.minor = element_blank())
+```
+
+```{r}
+#| label: fig-qqq-dist-3
+#| fig-cap: "回调深度与修复时间的关系（已修复样本）"
+#| fig-width: 7.2
+#| fig-height: 4.8
+#| dpi: 180
+
+notable_pts <- rec_df %>%
+  filter(dd_depth_pct >= 15) %>%
+  mutate(label_txt = sprintf("%s (%.1f%%, %d天)", format(trough_date, "%Y-%m"), dd_depth_pct, trough_to_rec_td))
+
+ggplot(rec_df, aes(x = dd_depth_pct, y = trough_to_rec_td)) +
+  geom_point(aes(color = dd_depth_pct), size = 2.5, alpha = 0.88) +
+  geom_smooth(method = "lm", se = FALSE, linetype = "dashed", color = "#DC2626", linewidth = 0.9) +
+  geom_text(
+    data = notable_pts,
+    aes(label = label_txt),
+    hjust = 1.05, vjust = -0.4, size = 2.7, color = "#111827", check_overlap = TRUE
+  ) +
+  scale_color_gradient(low = "#FBBF24", high = "#991B1B", guide = "none") +
+  labs(x = "最大回调深度 (%)", y = "修复所需交易日天数（低点 → 新高）") +
+  theme_minimal(base_size = 10.5, base_family = "SimHei") +
+  theme(panel.grid.minor = element_blank())
+```
+
+```{r}
+#| label: fig-qqq-dist-4
+#| fig-cap: "完整回调周期耗时：前高至再创新高（分深度区间）"
+#| fig-width: 7.2
+#| fig-height: 4.5
+#| dpi: 180
+
+p4_data <- bucket_summary %>%
+  select(bucket, `中位数` = med_peak_td, `均值` = mean_peak_td) %>%
+  pivot_longer(-bucket, names_to = "metric", values_to = "days")
+
+ggplot(p4_data, aes(x = bucket, y = days, fill = metric)) +
+  geom_col(position = position_dodge(width = 0.7), width = 0.62, alpha = 0.9) +
+  geom_text(
+    aes(label = sprintf("%.1f", days)),
+    position = position_dodge(width = 0.7), vjust = -0.35, size = 2.9
+  ) +
+  scale_fill_manual(values = c("中位数" = "#6366F1", "均值" = "#EC4899")) +
+  scale_y_continuous(expand = expansion(mult = c(0, 0.14))) +
+  labs(x = "回调深度区间", y = "完整周期交易日天数", fill = NULL) +
+  theme_minimal(base_size = 10.5, base_family = "SimHei") +
+  theme(legend.position = "top", panel.grid.minor = element_blank())
+```
+
+图注说明：浅幅回调（`<5%`）占比高且修复快；深度 `25%～30.5%` 附近部分回调（如 `2015-08`、`2025-04`、`2020-03`）约 50 个交易日即收复前高，低于线性趋势线，而 `2022-10` 属于长尾慢修复样本。
+
+## 回调 ≥15% 介入 TQQQ 增厚收益、波动率损耗与移动年化波动率收敛回测
+
+本节针对 QQQ 最大回调深度 $\ge 15\%$ 的历次事件（含截至样本末日尚未修复的回调），按“QQQ 从前高首次盘中回撤达到 $\ge 15\%$ 当日收盘买入 TQQQ，持有至 QQQ 突破前高收复失地当日收盘退出（未收复事件则截至样本末日收盘）”进行回测，并追踪 20 日移动年化波动率变化。
+
+```{r}
+#| label: backtest-dd15-tqqq
+ep15 <- all_episodes %>% filter(dd_depth_pct >= 15.0)
+n_bars_total <- nrow(aligned_df)
+
+# 同类（回调深度 >= 15%）已修复事件“前高 -> 再创新高”完整交易日耗时中位数
+med_full_td_15 <- median(
+  rec_df$peak_to_rec_td[rec_df$dd_depth_pct >= 15.0],
+  na.rm = TRUE
+)
+mean_full_td_15 <- mean(
+  rec_df$peak_to_rec_td[rec_df$dd_depth_pct >= 15.0],
+  na.rm = TRUE
+)
+if (is.na(med_full_td_15) || med_full_td_15 <= 0) {
+  med_full_td_15 <- median(rec_df$peak_to_rec_td, na.rm = TRUE)
+}
+
+bt_list <- purrr::map(seq_len(nrow(ep15)), function(idx) {
+  e <- ep15[idx, ]
+  p_idx <- e$peak_idx
+  t_idx <- e$trough_idx
+  r_idx <- e$rec_idx
+  end_idx <- if (!is.na(r_idx)) r_idx else n_bars_total
+  peak_p <- aligned_df$q_high[p_idx]
+
+  cand_indices <- seq.int(p_idx, t_idx)
+  dd_from_peak <- (peak_p - aligned_df$q_low[cand_indices]) / peak_p * 100
+  trig_idx <- cand_indices[which(dd_from_peak >= 15.0)[1]]
+
+  entry_q_close <- aligned_df$q_close[trig_idx]
+  entry_t_close <- aligned_df$t_close[trig_idx]
+  exit_q_close  <- aligned_df$q_close[end_idx]
+  exit_t_close  <- aligned_df$t_close[end_idx]
+
+  q_ret_pct <- (exit_q_close / entry_q_close - 1) * 100
+  t_ret_pct <- (exit_t_close / entry_t_close - 1) * 100
+
+  w_q_rets <- if (end_idx > trig_idx) {
+    aligned_df$q_ret[seq.int(trig_idx + 1L, end_idx)]
+  } else {
+    numeric(0)
+  }
+  w_q_rets_clean <- w_q_rets[!is.na(w_q_rets)]
+
+  theo_3x_pct <- if (length(w_q_rets_clean) > 0) {
+    (prod(1 + 3 * w_q_rets_clean) - 1) * 100
+  } else {
+    0
+  }
+
+  comp_drag_pct <- t_ret_pct - theo_3x_pct
+
+  # 介入发生在 trig_idx 收盘，介入后最大浮亏仅统计 trig_idx + 1 至 end_idx 盘中最低价相对买入收盘价的差
+  low_idx <- if (end_idx > trig_idx) seq.int(trig_idx + 1L, end_idx) else integer(0)
+  max_t_mae_pct <- if (length(low_idx) > 0) {
+    (min(aligned_df$t_low[low_idx], na.rm = TRUE) / entry_t_close - 1) * 100
+  } else {
+    0
+  }
+
+  vol20_trig   <- aligned_df$roll20_vol_pct[trig_idx]
+  vol20_trough <- aligned_df$roll20_vol_pct[t_idx]
+  vol20_exit   <- aligned_df$roll20_vol_pct[end_idx]
+  vol20_conv   <- vol20_exit - vol20_trough
+
+  cycle_label <- if (e$recovered) {
+    sprintf("%s→%s", format(e$peak_date, "%Y-%m"), format(e$recovery_date, "%Y-%m"))
+  } else {
+    sprintf("%s→至今", format(e$peak_date, "%Y-%m"))
+  }
+
+  full_indices <- seq.int(p_idx, end_idx)
+  step_td <- seq.int(0L, length(full_indices) - 1L)
+  denom_td <- if (e$recovered) {
+    max(length(full_indices) - 1L, 1L)
+  } else {
+    max(med_full_td_15, 1)
+  }
+
+  traj_df <- tibble(
+    cycle_label  = cycle_label,
+    status_label = if_else(e$recovered, "已修复", "未修复"),
+    dt           = aligned_df$dt[full_indices],
+    progress_pct = step_td / denom_td * 100,
+    roll20_vol   = aligned_df$roll20_vol_pct[full_indices]
+  )
+
+  summary_row <- tibble(
+    cycle_label      = cycle_label,
+    status_label     = if_else(e$recovered, "已修复", "未修复"),
+    recovered        = e$recovered,
+    peak_date        = e$peak_date,
+    trig_15_date     = aligned_df$dt[trig_idx],
+    trough_date      = e$trough_date,
+    exit_date        = aligned_df$dt[end_idx],
+    hold_td          = as.integer(end_idx - trig_idx),
+    q_max_dd_pct     = e$dd_depth_pct,
+    q_ret_pct        = q_ret_pct,
+    t_ret_pct        = t_ret_pct,
+    theo_3x_pct      = theo_3x_pct,
+    comp_drag_pct    = comp_drag_pct,
+    max_t_mae_pct     = max_t_mae_pct,
+    vol20_trig       = vol20_trig,
+    vol20_trough     = vol20_trough,
+    vol20_exit       = vol20_exit,
+    vol20_conv       = vol20_conv
+  )
+
+  list(summary = summary_row, traj = traj_df)
+})
+
+bt_rows <- purrr::map_dfr(bt_list, "summary")
+vol_traj_df <- purrr::map_dfr(bt_list, "traj") %>%
+  mutate(cycle_f = factor(cycle_label, levels = bt_rows$cycle_label))
+
+rec_bt <- bt_rows %>% filter(recovered)
+unrec_bt <- bt_rows %>% filter(!recovered)
+win_cnt_rec <- sum(rec_bt$t_ret_pct > 0)
+mean_t_rec  <- mean(rec_bt$t_ret_pct)
+med_t_rec   <- median(rec_bt$t_ret_pct)
+worst_drag  <- rec_bt %>% arrange(comp_drag_pct) %>% slice(1)
+worst_mae    <- bt_rows %>% arrange(max_t_mae_pct) %>% slice(1)
+mean_conv_rec <- mean(rec_bt$vol20_conv, na.rm = TRUE)
+```
+
+### 回测与波动率收敛核心摘要
+
+- **触发次数与胜率**：样本区间内共出现 `r nrow(bt_rows)` 次 QQQ 回调 $\ge 15\%$ 事件（已修复 `r nrow(rec_bt)` 次，未修复 `r nrow(unrec_bt)` 次）。在 `r nrow(rec_bt)` 次已修复事件中，持有至收复前高实现正收益 `r win_cnt_rec` 次，TQQQ 累计收益均值为 `r sprintf("%.2f%%", mean_t_rec)`、中位数为 `r sprintf("%.2f%%", med_t_rec)`；其中 `2015-07→2015-11`、`2018-10→2019-04` 与 `2024-07→2024-11` 修复顺畅，而 `2020-02→2020-06` 因高波动暴跌暴涨使最终收益被明显削薄。需注意部分样本买入日恰逢盘中急跌后收高的反转日，实际交易中不宜将买在当日低位视为常态。
+- **相对理论 3x 复利差值**：在 `r format(worst_drag$peak_date, "%Y-%m")` 至 `r format(worst_drag$exit_date, "%Y-%m")` 周期中，尽管持有期 QQQ 累计上涨 `r sprintf("%.2f%%", worst_drag$q_ret_pct)`，但历经 `r worst_drag$hold_td` 个交易日长周期震荡磨底后，TQQQ 实际收益为 `r sprintf("%.2f%%", worst_drag$t_ret_pct)`，较理论 3 倍日复利（`r sprintf("%.2f%%", worst_drag$theo_3x_pct)`）产生 `r sprintf("%.2f%%", worst_drag$comp_drag_pct)` 的显著落差。该差值除波动率损耗外，亦受杠杆 ETF 管理费率、融资成本及未复权分红序列差异影响。
+- **介入后最大浮亏**：全部事件中，自介入次日起按盘中最低价相对买入收盘价计算，持有期间 TQQQ 最大浮亏达 `r sprintf("%.2f%%", worst_mae$max_t_mae_pct)`（发生于 `r format(worst_mae$peak_date, "%Y-%m")` 回调周期），`2020-02` 周期同样偏深（`-58.1%`）；该指标衡量相对买入价的最差浮亏，不等同于买入后先涨后跌的净值回撤，单一左侧 `-15%` 触发在深幅调整中仍面临显著二次下探风险。
+- **移动年化波动率收敛对比（含未修复回调）**：已修复的 `r nrow(rec_bt)` 次事件终点 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 `r sprintf("%+.1f", mean_conv_rec)` 个百分点），但终点收敛幅度大并不等同于持有期全程低波；而尚未修复的 `r format(unrec_bt$peak_date[1], "%Y-%m")` 回调截至 `r as.character(unrec_bt$exit_date[1])`，20 日移动年化波动率由触发日 `r sprintf("%.1f%%", unrec_bt$vol20_trig[1])`、谷底日 `r sprintf("%.1f%%", unrec_bt$vol20_trough[1])` 继续抬升至 `r sprintf("%.1f%%", unrec_bt$vol20_exit[1])`（较谷底变化 `r sprintf("%+.1f", unrec_bt$vol20_conv[1])` 个百分点）。
+
+### 回调 ≥15% 介入 TQQQ 逐笔回测表（含未修复与移动波动率收敛）
+
+```{r}
+#| label: tbl-bt-dd15
+#| tbl-cap: "回调深度不低于 15% 的 TQQQ 逐笔回测（含未修复事件）"
+bt_tbl <- bt_rows %>%
+  mutate(
+    cycle_fmt = sprintf(
+      "%s→%s",
+      format(peak_date, "%Y.%m"),
+      if_else(recovered, format(exit_date, "%Y.%m"), "今")
+    ),
+    trig_fmt       = format(trig_15_date, "%Y-%m-%d"),
+    trough_fmt     = format(trough_date, "%Y-%m-%d"),
+    hold_fmt       = sprintf("%d", hold_td),
+    q_ret_fmt      = sprintf("%.1f%%", q_ret_pct),
+    t_ret_fmt      = sprintf("%.1f%%", t_ret_pct),
+    theo_3x_fmt    = sprintf("%.1f%%", theo_3x_pct),
+    drag_fmt       = sprintf("%.1f%%", comp_drag_pct),
+    max_t_mae_fmt   = sprintf("%.1f%%", max_t_mae_pct),
+    vol_trough_fmt = sprintf("%.1f%%", vol20_trough),
+    vol_exit_fmt   = sprintf("%.1f%%", vol20_exit),
+    vol_conv_fmt   = sprintf("%+.1fpp", vol20_conv)
+  )
+
+bt_tbl %>%
+  select(
+    `周期` = cycle_fmt,
+    `触发日` = trig_fmt,
+    `谷底日` = trough_fmt,
+    `持有(日)` = hold_fmt,
+    `QQQ` = q_ret_fmt,
+    `TQQQ` = t_ret_fmt,
+    `理论3x` = theo_3x_fmt,
+    `差值` = drag_fmt,
+    `最大浮亏` = max_t_mae_fmt
+  ) %>%
+  kable(align = c("l", "c", "c", "r", "r", "r", "r", "r", "r"), booktabs = TRUE)
+```
+
+表注：触及 -15% 当日收盘买入 TQQQ，持有至 QQQ 突破前高当日收盘卖出（未收复则按样本末日收盘）；“QQQ”与“TQQQ”为触发日收盘至退出/末日收盘涨跌幅；“最大浮亏”按买入次日起持有期间 TQQQ 盘中最低价相对买入收盘价计算，衡量相对买入价的最差浮亏，不含买入后先涨后跌的净值回撤（三者口径不同，不可直接横向等值比较）；“差值”为 TQQQ 实际收益减理论 3 倍日复利；周期末行为截至样本末日仍未收复前高的回调。
+
+```{r}
+#| label: tbl-bt-vol
+#| tbl-cap: "回调深度不低于 15% 事件的 20 日移动年化波动率收敛对比"
+bt_tbl %>%
+  select(
+    `周期` = cycle_fmt,
+    `谷底Vol20` = vol_trough_fmt,
+    `末/出Vol20` = vol_exit_fmt,
+    `收敛差` = vol_conv_fmt
+  ) %>%
+  kable(align = c("l", "r", "r", "r"), booktabs = TRUE)
+```
+
+表注：Vol20 为 QQQ 20 日滚动收益率标准差按 252 个交易日年化；“收敛差”为末/出日 Vol20 减谷底日 Vol20 的百分点差（负值表示收敛，正值表示抬升）。
+
+### 回调 ≥15% 介入 TQQQ 收益与浮亏对比
+
+```{r}
+#| label: fig-bt-ret-vs-3x
+#| fig-cap: "触发 -15% 后持有至收复前高：TQQQ 实际收益 vs. 理论 3x 复利"
+#| fig-width: 7.4
+#| fig-height: 3.8
+#| dpi: 180
+
+bt_plot_df <- bt_rows %>%
+  mutate(cycle_f = factor(cycle_label, levels = cycle_label))
+
+b1_data <- bt_plot_df %>%
+  select(cycle_f, `TQQQ 实际累计收益 (%)` = t_ret_pct, `理论 3x QQQ 日复利收益 (%)` = theo_3x_pct) %>%
+  pivot_longer(-cycle_f, names_to = "series", values_to = "val")
+
+ggplot(b1_data, aes(x = cycle_f, y = val, fill = series)) +
+  geom_col(position = position_dodge(width = 0.72), width = 0.62, alpha = 0.9) +
+  geom_hline(yintercept = 0, color = "#374151", linewidth = 0.7) +
+  geom_text(
+    aes(label = sprintf("%.1f%%", val), vjust = if_else(val >= 0, -0.35, 1.25)),
+    position = position_dodge(width = 0.72), size = 2.6
+  ) +
+  scale_fill_manual(values = c(
+    "TQQQ 实际累计收益 (%)" = "#2563EB",
+    "理论 3x QQQ 日复利收益 (%)" = "#10B981"
+  )) +
+  scale_y_continuous(expand = expansion(mult = c(0.15, 0.16))) +
+  labs(x = NULL, y = "累计收益率 (%)", fill = NULL) +
+  theme_minimal(base_size = 10.5, base_family = "SimHei") +
+  theme(
+    axis.text.x = element_text(angle = 22, hjust = 1),
+    legend.position = "top",
+    panel.grid.minor = element_blank()
+  )
+```
+
+图注：多数常规修复周期收益可观，但 `2020-02→2020-06` 盈利被剧烈波动明显削薄，`2021-11→2023-12` 则转为负收益。
+
+```{r}
+#| label: fig-bt-drag-dd
+#| fig-cap: "相对 3x 复利差值与介入后 TQQQ 最大浮亏（按盘中最低价相对买入价计）"
+#| fig-width: 7.4
+#| fig-height: 3.8
+#| dpi: 180
+
+b2_data <- bt_plot_df %>%
+  select(cycle_f, `相对理论 3x 复利差值 (%)` = comp_drag_pct, `介入后 TQQQ 最大浮亏 (%)` = max_t_mae_pct) %>%
+  pivot_longer(-cycle_f, names_to = "series", values_to = "val")
+
+ggplot(b2_data, aes(x = cycle_f, y = val, fill = series)) +
+  geom_col(position = position_dodge(width = 0.72), width = 0.62, alpha = 0.9) +
+  geom_hline(yintercept = 0, color = "#374151", linewidth = 0.7) +
+  geom_text(
+    aes(label = sprintf("%.1f%%", val), vjust = if_else(val >= 0, -0.35, 1.25)),
+    position = position_dodge(width = 0.72), size = 2.6
+  ) +
+  scale_fill_manual(values = c(
+    "相对理论 3x 复利差值 (%)" = "#F59E0B",
+    "介入后 TQQQ 最大浮亏 (%)" = "#EF4444"
+  )) +
+  scale_y_continuous(expand = expansion(mult = c(0.16, 0.14))) +
+  labs(x = NULL, y = "百分比 (%)", fill = NULL) +
+  theme_minimal(base_size = 10.5, base_family = "SimHei") +
+  theme(
+    axis.text.x = element_text(angle = 22, hjust = 1),
+    legend.position = "top",
+    panel.grid.minor = element_blank()
+  )
+```
+
+图注：`2021-11→2023-12` 同时承受最深介入后浮亏（`-72.0%`）与最明显复利差值（`-15.9%`），`2020-02→2020-06` 介入后浮亏亦达 `-58.1%`。
+
+### 回调全周期滑动 20 日年化波动率动态轨迹（以阶段高点为 0% 起点）
+
+所有子图均锁定 `0%～100%` 横轴刻度与统一纵轴刻度：已修复事件按各自“阶段高点（`0%`）→ 收复前高（`100%`）”的完整交易日跨度绘制；未修复事件因尚未走完完整周期，按同类（回撤 $\ge 15\%$）已修复事件完整周期交易日耗时中位数（`r sprintf("%.1f", med_full_td_15)` 个交易日；同类已修复样本均值为 `r sprintf("%.1f", mean_full_td_15)` 个交易日，若改用均值折算则当前进度会更靠左）折算当前进度，轨迹停留在当前折算进度处（红点标记样本末日位置，右半段留白），从而在不拉伸时间轴的前提下真实保留触及 `-15%`（浅灰点线）、当前暂定谷底（深灰虚线）的间距及波动率上升斜率。
+
+```{r}
+#| label: fig-vol-traj
+#| fig-cap: "回调 ≥15% 全周期 QQQ 滑动 20 日年化波动率动态轨迹（未修复事件按同类完整周期中位数折算当前进度）"
+#| fig-width: 14
+#| fig-height: 7.2
+#| dpi: 180
+
+vol_y_max <- max(vol_traj_df$roll20_vol, na.rm = TRUE)
+vol_x_max <- 100
+
+trough_full_vline_df <- vol_traj_df %>%
+  inner_join(
+    bt_rows %>% select(cycle_label, trough_date),
+    by = c("cycle_label", "dt" = "trough_date")
+  ) %>%
+  group_by(cycle_f) %>%
+  slice(1) %>%
+  ungroup()
+
+trig_full_vline_df <- vol_traj_df %>%
+  inner_join(
+    bt_rows %>% select(cycle_label, trig_15_date),
+    by = c("cycle_label", "dt" = "trig_15_date")
+  ) %>%
+  group_by(cycle_f) %>%
+  slice(1) %>%
+  ungroup()
+
+unrec_end_pt_df <- vol_traj_df %>%
+  filter(status_label == "未修复") %>%
+  group_by(cycle_f) %>%
+  slice_tail(n = 1) %>%
+  ungroup()
+
+ggplot(vol_traj_df, aes(x = progress_pct, y = roll20_vol, color = status_label)) +
+  geom_vline(
+    data = trig_full_vline_df,
+    aes(xintercept = progress_pct),
+    linetype = "dotted", color = "#9CA3AF", linewidth = 0.7, alpha = 0.85
+  ) +
+  geom_vline(
+    data = trough_full_vline_df,
+    aes(xintercept = progress_pct),
+    linetype = "dashed", color = "#4B5563", linewidth = 0.7, alpha = 0.85
+  ) +
+  geom_line(linewidth = 0.9, alpha = 0.9) +
+  geom_point(data = unrec_end_pt_df, size = 2.2) +
+  facet_wrap(~ cycle_f, ncol = 4) +
+  scale_x_continuous(limits = c(0, vol_x_max), breaks = seq(0, vol_x_max, by = 25)) +
+  scale_y_continuous(limits = c(0, vol_y_max * 1.06), expand = expansion(mult = c(0, 0.04))) +
+  scale_color_manual(values = c("已修复" = "#2563EB", "未修复" = "#DC2626"), name = "修复状态") +
+  labs(x = "相对周期进度（0% = 阶段高点，100% = 收复前高或同类完整周期中位数）", y = "20 日移动年化波动率 (%)") +
+  theme_minimal(base_size = 10.5, base_family = "SimHei") +
+  theme(
+    strip.text = element_text(face = "bold", size = 9.5),
+    legend.position = "top",
+    panel.grid.minor = element_blank()
+  )
+```
+
+## 结论
+
+- **QQQ 回调分布与修复耗时规律**：已修复样本中，浅幅回调（深度 `<5%`）占 `r sprintf("%.1f%%", shallow_share)`，低点至再创新高耗时中位数仅为 `r sprintf("%.1f", med_trough_shallow)` 个交易日；深度进入 `10%～20%` 区间后，该中位数升至 `r sprintf("%.1f", med_trough_10_20)` 个交易日。整体而言回调深度与修复时间呈较强正相关（皮尔逊相关系数 `r sprintf("%.2f", r_pear)`），但深度超过 `20%` 后分化明显，既有约 50 个交易日修复的急跌快反样本，也有长达数百个交易日的熊市磨底样本。
+- **深度回调介入 TQQQ 的收益增厚与路径代价**：在 `r nrow(bt_rows)` 次深度不低于 `15%` 的事件中，已修复样本持有至收复前高的 TQQQ 收益均值为 `r sprintf("%.2f%%", mean_t_rec)`（`r win_cnt_rec`/`r nrow(rec_bt)` 次正收益），常规波动修复期增厚效果显著；但在 `r format(worst_drag$peak_date, "%Y-%m")` 至 `r format(worst_drag$exit_date, "%Y-%m")` 的长周期震荡中，实际收益较理论 3 倍日复利低 `r sprintf("%.2f%%", abs(worst_drag$comp_drag_pct))` 且最终亏损（`r sprintf("%.2f%%", worst_drag$t_ret_pct)`），介入后最大浮亏深达 `r sprintf("%.2f%%", worst_mae$max_t_mae_pct)`，而 `2020-02` 周期的剧烈波动也大幅削薄了终点盈利。
+- **波动率收敛与路径特征对实战介入的启示**：已修复周期在收复前高时 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 `r sprintf("%+.1fpp", mean_conv_rec)`），但回落过程并非单调平滑——部分周期反弹中段仍有二次波动脉冲，长周期熊市则伴随多次波峰拉锯；而截至样本末日尚未修复的 `r format(unrec_bt$peak_date[1], "%Y-%m")` 回调，自当前阶段低点以来 20 日移动波动率仍在高位抬升（`r sprintf("%+.1fpp", unrec_bt$vol20_conv[1])`），尚未出现明确的收敛拐点，且后续仍存在继续下探并刷新阶段低点的可能。
