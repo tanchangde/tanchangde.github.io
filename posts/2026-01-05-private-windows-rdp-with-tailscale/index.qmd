@@ -18,21 +18,21 @@ format:
       theme: neutral
 ---
 
-> 前置条件：作为 Windows App 远程受控端，Windows 系统需为专业版、企业版或教育版。
+> 前置条件：作为 Windows 远程桌面受控端，Windows 系统通常需为专业版、企业版或教育版（家庭版默认不支持作为标准 RDP 被控端）。
 
 ## 摘要
 
 多数远程桌面方案的麻烦，不在连接那一刻，而在无人值守时的断线、改 IP 与端口暴露。借由 Tailscale 组建虚拟组网，可以绕开动态公网 IP，减少公网暴力扫描的暴露面，在多数网络环境下获得直连或低成本中继，且无需额外付费。
 
-本文只梳理落地时的关键约束与取舍，不替代官方文档。首次安装、创建 tailnet 与添加设备，建议直接对照[官方快速入门](https://tailscale.com/kb/1017/install)完成。
+本文只梳理落地时的关键约束与取舍，不替代官方文档。首次安装、创建 tailnet 与添加设备，建议直接对照[官方快速入门](https://tailscale.com/docs/quickstart)完成。
 
 ## 让节点成为基础设施
 
 无人值守的远控节点，可用性取决于两件事：断电或重启后能否自动回到在线状态，以及身份或密钥过期是否会在毫不知情时切断通道。
 
-Tailscale 在 Windows 上以系统服务运行，天然适合后台常驻。确认服务设为自动启动，并在「恢复」选项中把失败动作改为自动重启服务——先保证进程存活，再谈远程操作的流畅度。
+Tailscale 在 Windows 上以系统服务运行，天然适合后台常驻。确认系统服务设为自动启动，并在「恢复」选项中把失败动作改为自动重启服务；若涉及重启后无人值守接入，可在 Tailscale 托盘菜单的「Preferences」中勾选「Run Unattended」——先保证进程与会话可用，再谈远程操作的流畅度。
 
-密钥过期则是时间尺度上的取舍。随身设备定期轮换密钥是好习惯；但对固定位置、无人值守、明确要长期在线的主机而言，半年一次的强制过期意味着潜在的静默失联。在 Tailscale 管理后台检查并决定是否关闭对应设备的 key expiry。这不是安全与否的二元对立，而是把可用性开关交回自己手中。
+密钥过期则是时间尺度上的取舍。随身设备定期轮换密钥是好习惯；但对固定位置、无人值守、明确要长期在线的主机而言，默认 180 天（约半年）的强制过期意味着潜在的静默失联。在 Tailscale 管理后台设备菜单中检查并决定是否关闭对应设备的 key expiry。这不是安全与否的二元对立，而是把可用性开关交回自己手中。
 
 物理层面的断电同样是真实约束。多数主板在 BIOS/UEFI 电源管理中提供断电恢复选项，名称各异，核心语义只有两种：**来电自动开机**或**恢复断电前状态**。按需设为开启或恢复即可。
 
@@ -52,7 +52,7 @@ Tailscale 在 Windows 上以系统服务运行，天然适合后台常驻。确�
 
 之所以仍值得评估 IPv6，是因为国内家庭宽带普遍缺少公网 IPv4，而 IPv6 更容易获得全球可路由地址。IPv6 可用时，点对点直连概率更高，延迟与抖动通常更可控。在终端执行 `tailscale status` 可观察当前路径：`direct` 代表直连，`relay` 代表中继。
 
-若决定引入 IPv6，常见做法是将光猫设为桥接，把拨号、路由与前缀下发交给能力更可控的路由器。参数表上的「支持 IPv6」只是起点，能否稳定获取前缀、正确向内网下发以及可控地配置防火墙，才决定实际体验。在 Windows 上可用 `ping` 测试阿里云 IPv6 DNS 验证连通性；不通时，用 `tracert` 定位中断节点。
+若决定引入 IPv6，常见做法是将光猫设为桥接，把拨号、路由与前缀下发交给能力更可控的路由器。参数表上的「支持 IPv6」只是起点，能否稳定获取前缀、正确向内网下发以及可控地配置防火墙，才决定实际体验。在 Windows 上可用 `ping` 测试 IPv6 连通性；不通时，用 `tracert` 定位中断节点。
 
 ## 隐身术：把 RDP 关进私网
 
@@ -77,7 +77,7 @@ flowchart LR
 
 RDP 流量先进入 WireGuard 加密隧道再穿越公网。防火墙真正需要约束的，是谁有权触达本机的 RDP 服务；Tailscale 底层的 UDP 打洞属于更下层的传输机制，无需为此额外放开公网端口。
 
-收口原则只有一条：**只允许 Tailscale 虚拟网络访问 RDP**。不必做路由器端口映射，也不要把 `TCP 3389` 暴露在公网。官方[安全访问 Windows RDP 指引](https://tailscale.com/kb/1095/secure-rdp-windows?tab=ios)亦建议先完成设备接入与密钥策略管理，再暴露 RDP 服务。
+收口原则只有一条：**只允许 Tailscale 虚拟网络访问 RDP**。不必做路由器端口映射，也不要把 `TCP 3389` 暴露在公网。官方[通过 Windows RDP 访问远程桌面指引](https://tailscale.com/docs/solutions/access-remote-desktops-using-windows-rdp)亦建议先完成设备接入与密钥策略管理，再配置 RDP 访问。
 
 具体操作上，可在 Windows Defender 防火墙高级安全中新建入站规则，放行 `TCP 3389`，并将远程 IP 地址限制为 Tailscale 网段：`100.64.0.0/10`（IPv4）与 `fd7a:115c:a1e0::/48`（IPv6）。随后禁用系统预置中范围过宽的「远程桌面」入站规则，避免侧门收紧了、正门却依然敞开。
 
@@ -89,14 +89,15 @@ RDP 流量先进入 WireGuard 加密隧道再穿越公网。防火墙真正需�
 
 让 Mac 连上手机热点：先断开 Tailscale，打开 Windows App 尝试连接——预期应失败，说明公网没有留下可直达的入口；再连上 Tailscale，重新连接——预期应迅速连上，说明虚拟私网通道已打通。这与在局域网内验证连通性的逻辑一致。
 
-这套方案适合追求低维护成本、不想自建公网穿透或花钱买中继的个人与小团队；若你的网络环境极度受限或中继带宽成为瓶颈，则需结合实际情况权衡替代方案。遇到连不通或中继体验不佳时，可查阅 Tailscale 官方[故障排查文档](https://tailscale.com/kb/1023/troubleshooting)逐步排查。
+这套方案适合追求低维护成本、不想自建公网穿透或花钱买中继的个人与小团队；若你的网络环境极度受限或中继带宽成为瓶颈，则需结合实际情况权衡替代方案。遇到连不通或中继体验不佳时，可查阅 Tailscale 官方[故障排查文档](https://tailscale.com/docs/support/troubleshooting)逐步排查。
 
-## ChangeLog
+## 更新日志
 
 - 260109, 新增睡眠设置、重构摘要、整合断电重启至服务常驻
+- 261202, 重写全文表述与小节结构，补充适用边界及双盲验证说明；校正 RDP 前置条件、Run Unattended 与密钥默认 180 天过期细节；官方链接更新至新版 docs 路径并同步参考文献
 
 ## 参考文献
 
-- [Tailscale quickstart · Tailscale Docs](https://tailscale.com/kb/1017/install)
-- [Access remote desktops using Windows RDP · Tailscale Docs](https://tailscale.com/kb/1095/secure-rdp-windows?tab=ios)
-- [Troubleshooting guide · Tailscale Docs](https://tailscale.com/kb/1023/troubleshooting)
+- [Tailscale quickstart · Tailscale Docs](https://tailscale.com/docs/quickstart)
+- [Access remote desktops using Windows RDP · Tailscale Docs](https://tailscale.com/docs/solutions/access-remote-desktops-using-windows-rdp)
+- [Troubleshooting guide · Tailscale Docs](https://tailscale.com/docs/support/troubleshooting)
