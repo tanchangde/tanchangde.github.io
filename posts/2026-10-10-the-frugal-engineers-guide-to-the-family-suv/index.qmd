@@ -4,6 +4,7 @@ author:
   - 谭长德
   - Gemini
 date: "2026-10-10"
+date-modified: last-modified
 image: "gino-marcelo-hernandez-sanchez-MN0-x2hDNrc-unsplash.jpg"
 number-sections: true
 ---
