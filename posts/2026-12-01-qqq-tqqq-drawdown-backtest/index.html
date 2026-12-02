@@ -49,7 +49,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../site_libs/bootstrap/bootstrap-e8de5f765adc5c22ab1c1292d62f88d5.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../site_libs/bootstrap/bootstrap-fa75eb268c1356af69b5e7212f41210e.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -206,17 +206,18 @@ window.Quarto = {
   <li><a href="#qqq-回调事件提取逻辑" id="toc-qqq-回调事件提取逻辑" class="nav-link active" data-scroll-target="#qqq-回调事件提取逻辑"><span class="header-section-number">1</span> QQQ 回调事件提取逻辑</a></li>
   <li><a href="#回调深度分布与新高耗时统计" id="toc-回调深度分布与新高耗时统计" class="nav-link" data-scroll-target="#回调深度分布与新高耗时统计"><span class="header-section-number">2</span> 回调深度分布与新高耗时统计</a>
   <ul class="collapse">
-  <li><a href="#分深度区间统计表已修复样本" id="toc-分深度区间统计表已修复样本" class="nav-link" data-scroll-target="#分深度区间统计表已修复样本"><span class="header-section-number">2.1</span> 分深度区间统计表（已修复样本）</a></li>
+  <li><a href="#分深度区间统计表" id="toc-分深度区间统计表" class="nav-link" data-scroll-target="#分深度区间统计表"><span class="header-section-number">2.1</span> 分深度区间统计表</a></li>
   <li><a href="#回调深度分布与新高耗时可视化" id="toc-回调深度分布与新高耗时可视化" class="nav-link" data-scroll-target="#回调深度分布与新高耗时可视化"><span class="header-section-number">2.2</span> 回调深度分布与新高耗时可视化</a></li>
   </ul></li>
   <li><a href="#回调-15-介入-tqqq-增厚收益波动率损耗与移动年化波动率收敛回测" id="toc-回调-15-介入-tqqq-增厚收益波动率损耗与移动年化波动率收敛回测" class="nav-link" data-scroll-target="#回调-15-介入-tqqq-增厚收益波动率损耗与移动年化波动率收敛回测"><span class="header-section-number">3</span> 回调 ≥15% 介入 TQQQ 增厚收益、波动率损耗与移动年化波动率收敛回测</a>
   <ul class="collapse">
   <li><a href="#回测与波动率收敛核心摘要" id="toc-回测与波动率收敛核心摘要" class="nav-link" data-scroll-target="#回测与波动率收敛核心摘要"><span class="header-section-number">3.1</span> 回测与波动率收敛核心摘要</a></li>
-  <li><a href="#回调-15-介入-tqqq-逐笔回测表含未修复与移动波动率收敛" id="toc-回调-15-介入-tqqq-逐笔回测表含未修复与移动波动率收敛" class="nav-link" data-scroll-target="#回调-15-介入-tqqq-逐笔回测表含未修复与移动波动率收敛"><span class="header-section-number">3.2</span> 回调 ≥15% 介入 TQQQ 逐笔回测表（含未修复与移动波动率收敛）</a></li>
+  <li><a href="#回调-15-介入-tqqq-逐笔回测表" id="toc-回调-15-介入-tqqq-逐笔回测表" class="nav-link" data-scroll-target="#回调-15-介入-tqqq-逐笔回测表"><span class="header-section-number">3.2</span> 回调 ≥15% 介入 TQQQ 逐笔回测表</a></li>
   <li><a href="#回调-15-介入-tqqq-收益与浮亏对比" id="toc-回调-15-介入-tqqq-收益与浮亏对比" class="nav-link" data-scroll-target="#回调-15-介入-tqqq-收益与浮亏对比"><span class="header-section-number">3.3</span> 回调 ≥15% 介入 TQQQ 收益与浮亏对比</a></li>
-  <li><a href="#回调全周期滑动-20-日年化波动率动态轨迹以阶段高点为-0-起点" id="toc-回调全周期滑动-20-日年化波动率动态轨迹以阶段高点为-0-起点" class="nav-link" data-scroll-target="#回调全周期滑动-20-日年化波动率动态轨迹以阶段高点为-0-起点"><span class="header-section-number">3.4</span> 回调全周期滑动 20 日年化波动率动态轨迹（以阶段高点为 0% 起点）</a></li>
+  <li><a href="#回调全周期滑动-20-日年化波动率动态轨迹" id="toc-回调全周期滑动-20-日年化波动率动态轨迹" class="nav-link" data-scroll-target="#回调全周期滑动-20-日年化波动率动态轨迹"><span class="header-section-number">3.4</span> 回调全周期滑动 20 日年化波动率动态轨迹</a></li>
   </ul></li>
   <li><a href="#结论" id="toc-结论" class="nav-link" data-scroll-target="#结论"><span class="header-section-number">4</span> 结论</a></li>
+  <li><a href="#变更日志" id="toc-变更日志" class="nav-link" data-scroll-target="#变更日志"><span class="header-section-number">5</span> 变更日志</a></li>
   </ul>
 </nav>
     </div>
@@ -257,7 +258,7 @@ window.Quarto = {
     <div>
     <div class="quarto-title-meta-heading">修改日期</div>
     <div class="quarto-title-meta-contents">
-      <p class="date-modified">2026年12月1日</p>
+      <p class="date-modified">2026年12月2日</p>
     </div>
   </div>
     
@@ -268,6 +269,11 @@ window.Quarto = {
 </header>
 
 
+<style>
+.quarto-float-caption {
+  font-family: "SimHei", "Microsoft YaHei", sans-serif;
+}
+</style>
 <div class="callout callout-style-default callout-note callout-titled">
 <div class="callout-header d-flex align-content-center">
 <div class="callout-icon-container">
@@ -295,8 +301,8 @@ window.Quarto = {
 <li><p>已修复样本中，<code>&lt;5%</code> 浅幅回调占比 83.1%，低点至新高交易日中位数为 2.0 天（部分浅幅回调在同一交易日内见底并收复前高，计为 0 天）；<code>5%-10%</code> 区间中位数升至 17.0 天，<code>10%-20%</code> 区间中位数为 36.0 天。</p></li>
 <li><p><strong>尚未收复前高回调</strong>：前高日期 <code>2026-10-06</code>（高点 <code>762.86</code>），当前阶段低点日期 <code>2026-11-20</code>（低点 <code>606.2293</code>），截至样本末日（<code>2026-11-27</code>）最大回调深度约 <code>20.53%</code>，样本末日 QQQ 20 日移动年化波动率为 <code>49.0%</code>。</p></li>
 </ul>
-<section id="分深度区间统计表已修复样本" class="level3" data-number="2.1">
-<h3 data-number="2.1" class="anchored" data-anchor-id="分深度区间统计表已修复样本"><span class="header-section-number">2.1</span> 分深度区间统计表（已修复样本）</h3>
+<section id="分深度区间统计表" class="level3" data-number="2.1">
+<h3 data-number="2.1" class="anchored" data-anchor-id="分深度区间统计表"><span class="header-section-number">2.1</span> 分深度区间统计表</h3>
 <div class="cell">
 <div id="tbl-bucket" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -463,8 +469,8 @@ window.Quarto = {
 <li><strong>移动年化波动率收敛对比（含未修复回调）</strong>：已修复的 7 次事件终点 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 -24.5 个百分点），但终点收敛幅度大并不等同于持有期全程低波；而尚未修复的 2026-10 回调截至 2026-11-27，20 日移动年化波动率由触发日 31.4%、谷底日 39.8% 继续抬升至 49.0%（较谷底变化 +9.2 个百分点）。</li>
 </ul>
 </section>
-<section id="回调-15-介入-tqqq-逐笔回测表含未修复与移动波动率收敛" class="level3" data-number="3.2">
-<h3 data-number="3.2" class="anchored" data-anchor-id="回调-15-介入-tqqq-逐笔回测表含未修复与移动波动率收敛"><span class="header-section-number">3.2</span> 回调 ≥15% 介入 TQQQ 逐笔回测表（含未修复与移动波动率收敛）</h3>
+<section id="回调-15-介入-tqqq-逐笔回测表" class="level3" data-number="3.2">
+<h3 data-number="3.2" class="anchored" data-anchor-id="回调-15-介入-tqqq-逐笔回测表"><span class="header-section-number">3.2</span> 回调 ≥15% 介入 TQQQ 逐笔回测表</h3>
 <div class="cell">
 <div id="tbl-bt-dd15" class="cell quarto-float quarto-figure quarto-figure-center anchored">
 <figure class="quarto-float quarto-float-tbl figure">
@@ -703,8 +709,8 @@ window.Quarto = {
 </div>
 <p>图注：<code>2021-11→2023-12</code> 同时承受最深介入后浮亏（<code>-72.0%</code>）与最明显复利差值（<code>-15.9%</code>），<code>2020-02→2020-06</code> 介入后浮亏亦达 <code>-58.1%</code>。</p>
 </section>
-<section id="回调全周期滑动-20-日年化波动率动态轨迹以阶段高点为-0-起点" class="level3" data-number="3.4">
-<h3 data-number="3.4" class="anchored" data-anchor-id="回调全周期滑动-20-日年化波动率动态轨迹以阶段高点为-0-起点"><span class="header-section-number">3.4</span> 回调全周期滑动 20 日年化波动率动态轨迹（以阶段高点为 0% 起点）</h3>
+<section id="回调全周期滑动-20-日年化波动率动态轨迹" class="level3" data-number="3.4">
+<h3 data-number="3.4" class="anchored" data-anchor-id="回调全周期滑动-20-日年化波动率动态轨迹"><span class="header-section-number">3.4</span> 回调全周期滑动 20 日年化波动率动态轨迹</h3>
 <p>所有子图均锁定 <code>0%～100%</code> 横轴刻度与统一纵轴刻度：已修复事件按各自“阶段高点（<code>0%</code>）→ 收复前高（<code>100%</code>）”的完整交易日跨度绘制；未修复事件因尚未走完完整周期，按同类（回撤 <span class="math inline">\(\ge 15\%\)</span>）已修复事件完整周期交易日耗时中位数（87.0 个交易日；同类已修复样本均值为 163.1 个交易日，若改用均值折算则当前进度会更靠左）折算当前进度，轨迹停留在当前折算进度处（红点标记样本末日位置，右半段留白），从而在不拉伸时间轴的前提下真实保留触及 <code>-15%</code>（浅灰点线）、当前暂定谷底（深灰虚线）的间距及波动率上升斜率。</p>
 <div class="cell">
 <div class="cell-output-display">
@@ -728,6 +734,23 @@ window.Quarto = {
 <li><strong>QQQ 回调分布与修复耗时规律</strong>：已修复样本中，浅幅回调（深度 <code>&lt;5%</code>）占 83.1%，低点至再创新高耗时中位数仅为 2.0 个交易日；深度进入 <code>10%～20%</code> 区间后，该中位数升至 36.0 个交易日。整体而言回调深度与修复时间呈较强正相关（皮尔逊相关系数 0.82），但深度超过 <code>20%</code> 后分化明显，既有约 50 个交易日修复的急跌快反样本，也有长达数百个交易日的熊市磨底样本。</li>
 <li><strong>深度回调介入 TQQQ 的收益增厚与路径代价</strong>：在 8 次深度不低于 <code>15%</code> 的事件中，已修复样本持有至收复前高的 TQQQ 收益均值为 33.15%（6/7 次正收益），常规波动修复期增厚效果显著；但在 2021-11 至 2023-12 的长周期震荡中，实际收益较理论 3 倍日复利低 15.89% 且最终亏损（-11.25%），介入后最大浮亏深达 -72.00%，而 <code>2020-02</code> 周期的剧烈波动也大幅削薄了终点盈利。</li>
 <li><strong>波动率收敛与路径特征对实战介入的启示</strong>：已修复周期在收复前高时 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 -24.5pp），但回落过程并非单调平滑——部分周期反弹中段仍有二次波动脉冲，长周期熊市则伴随多次波峰拉锯；而截至样本末日尚未修复的 2026-10 回调，自当前阶段低点以来 20 日移动波动率仍在高位抬升（+9.2pp），尚未出现明确的收敛拐点，且后续仍存在继续下探并刷新阶段低点的可能。</li>
+</ul>
+</section>
+<section id="变更日志" class="level2" data-number="5">
+<h2 data-number="5" class="anchored" data-anchor-id="变更日志"><span class="header-section-number">5</span> 变更日志</h2>
+<p>本节按变更日期梳理 <code>c8e06f5</code> 至 <code>44a6f71</code> 之间对读者理解结果有实质影响的变化，纯工程性调整不再列出。</p>
+<p><strong>2026-11-30</strong></p>
+<ul>
+<li><strong>引入 20 日移动年化波动率维度</strong>：新增 QQQ 20 日滚动收益率标准差并按 252 个交易日年化（Vol20），逐笔回测表增加谷底 Vol20、末/出 Vol20 与收敛差；结论据此指出已修复周期普遍在收复前高时波动率低于谷底，但回落并不单调，未修复周期仍在高位抬升。</li>
+<li><strong>新增并改造全周期波动率轨迹图</strong>：以阶段高点为 0%、收复前高为 100%，叠加触及 −15% 日与谷底日竖线；随后改为所有子图统一锁定 0%～100% 横轴和同一纵轴，未修复事件按同类已修复事件完整周期中位数折算进度，并以红点标注样本末日、右半留白，保留真实间距与上升斜率。</li>
+<li><strong>图表结构重排与精简</strong>：原先两张 2×2 拼接大图拆为独立小图并补充图注；波动率部分一度新增三阶段折线与“收敛差—收益”象限图，随后移除，最终保留收益对比、差值/浮亏对比与全周期波动率轨迹三张核心图。</li>
+<li><strong>结论表述更新</strong>：深幅回调修复耗时两极分化、<code>2020-02</code> 高波动削薄盈利等结论被强化；未修复回调表述改为波动率在谷底后继续抬升。</li>
+</ul>
+<p><strong>2026-12-01</strong></p>
+<ul>
+<li><strong>风险指标口径改为介入后最大浮亏</strong>：原“最大回撤”改为按触发日收盘买入价、买入次日起持有期 TQQQ 盘中最低价计算的最大浮亏，排除买入当日盘中低点；表注明确其不同于先涨后跌的净值回撤，也不与理论 3 倍复利差值直接等值比较，差值本身亦受管理费、融资成本与未复权分红影响。</li>
+<li><strong>样本与口径说明细化</strong>：明确 QQQ/TQQQ 对齐区间为 2013-12-31 至 2026-11-27；补充“同日见底并突破记 0 个交易日”、深度按 <code>high</code> 到 <code>low</code> 量取，以及回调越深、回本所需反弹幅度天然越大导致相关性含机械成分等说明；同时提示触发日常有盘中急跌后收高，不宜把买在当日低点视为常态。</li>
+<li><strong>结论表述继续更新</strong>：未修复回调进一步改为“自当前阶段低点以来波动率高位抬升，尚未出现明确收敛拐点，后续仍可能继续下探并刷新阶段低点”。</li>
 </ul>
 
 

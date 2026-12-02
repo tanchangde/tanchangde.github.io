@@ -1,262 +1,52 @@
 [
   {
-    "objectID": "columns/life.html",
-    "href": "columns/life.html",
-    "title": "生活随笔",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "谭长德",
     "section": "",
-    "text": "你的名字\n\n\n\n生活随笔\n\n\n\n\n你的光芒，照亮星河。\n\n\n\n\n\n\n2026/01/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n清蒸小龙虾\n\n\n\n生活随笔\n\n\n\n\n\n\n\n\n\n\n\n2020/05/01\n\n1 分钟\n\n\n\n\n无匹配项\n 回到顶部"
+    "text": "解释经济经营，软件开发，美味制作。"
   },
   {
-    "objectID": "columns/symbiotic-ai.html",
-    "href": "columns/symbiotic-ai.html",
+    "objectID": "about.html#研究兴趣",
+    "href": "about.html#研究兴趣",
+    "title": "谭长德",
+    "section": "",
+    "text": "解释经济经营，软件开发，美味制作。"
+  },
+  {
+    "objectID": "about.html#软件作品",
+    "href": "about.html#软件作品",
+    "title": "谭长德",
+    "section": "软件作品",
+    "text": "软件作品\n理杏仁 API 的 R 语言封装"
+  },
+  {
+    "objectID": "about.html#联系方式",
+    "href": "about.html#联系方式",
+    "title": "谭长德",
+    "section": "联系方式",
+    "text": "联系方式\nEmail: tanchangde@gmail.com\n博客: tanchangde.com\n现居: 海南海口、湖南衡阳"
+  },
+  {
+    "objectID": "subscribe.html",
+    "href": "subscribe.html",
+    "title": "谭长德",
+    "section": "",
+    "text": "你的邮箱 *\n          \n        \n        \n          \n          \n        \n        \n          \n        \n        \n          \n        \n      \n    \n  \n\n  \n  \n\n\n\n\n 回到顶部"
+  },
+  {
+    "objectID": "columns/hybrid.html",
+    "href": "columns/hybrid.html",
     "title": "共生智能",
     "section": "",
     "text": "把台式机装进笔记本\n\n\n\n共生智能\n\n\n\n\n你慵懒地靠在沙滩上，膝上放着轻便的 MacBook。只需点开 Dock 栏上的 Windows App，那台远在住所且性能强悍的 Windows 主机瞬间就在你的 Retina 屏幕上苏醒了。\n\n\n\n\n\n\n2026/01/05\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n编程世界溺水自救指南\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2026/01/02\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\nTableau Server 快速部署\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2025/06/08\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n可复现宏微观研究数据源 lixingr2\n\n\n\n共生智能\n\n\n\n\n一处写就，多处成就。\n\n\n\n\n\n\n2024/02/04\n\n2 分钟\n\n\n\n\n无匹配项\n 回到顶部"
   },
   {
-    "objectID": "columns/investment.html",
-    "href": "columns/investment.html",
-    "title": "投研笔记",
+    "objectID": "columns/projection.html",
+    "href": "columns/projection.html",
+    "title": "高维投影",
     "section": "",
-    "text": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测\n\n\n\n投研笔记\n\n\n\n\n基于 2013—2026 年 QQQ/TQQQ 日线，统计回调深度与修复耗时，并回测首次触及 −15% 后买入 TQQQ 的收益、最大浮亏与 20 日年化波动率路径。\n\n\n\n\n\n\n2026/12/01\n\n20 分钟\n\n\n\n\n\n\n\n\n\n\n\n思格新能源 IPO 备忘\n\n\n\n投研笔记\n\n\n\n\n忠于领导还是忠于企业，是劳动者心智与企业治理水平的分水岭。\n\n\n\n\n\n\n2026/04/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n飞速创新 IPO 投资简报\n\n\n\n投研笔记\n\n\n\n\n一家业务扎实、增长可见的细分赛道成长股，IPO 申购有一定博弈价值；但受限于小市值、弱护城河，不具备中长期配置吸引力。\n\n\n\n\n\n\n2026/03/13\n\n5 分钟\n\n\n\n\n\n\n\n\n\n\n\n零食量贩龙头鸣鸣很忙\n\n\n\n投研笔记\n\n\n\n\n依托供应链重构实现极致性价比，通过数字化赋能的加盟体系，赚高周转卖白菜的钱。\n\n\n\n\n\n\n2026/01/17\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n可交易口径中美利差测算\n\n\n\n投研笔记\n\n\n\n\n人最难摆脱的是屁股\n\n\n\n\n\n\n2025/09/07\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n首钢朗泽 IPO 分析\n\n\n\n投研笔记\n\n\n\n\n碳捕集、利用及封存行业具有重要社会意义，但目前仍处于早期阶段，核心驱动力来自自上而下的政策要求，而非市场需求。\n\n\n\n\n\n\n2025/07/01\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n逆风起航，直看山河——顺丰控股\n\n\n\n投研笔记\n\n\n\n\n顺丰控股，是投资国内快递物流行业绕不开的企业。\n\n\n\n\n\n\n2023/06/20\n\n12 分钟\n\n\n\n\n无匹配项\n 回到顶部"
-  },
-  {
-    "objectID": "posts/2026-01-11-your-name/index.html",
-    "href": "posts/2026-01-11-your-name/index.html",
-    "title": "你的名字",
-    "section": "",
-    "text": "生命的诞生，是由无数微小概率叠加而成的奇迹。即便父母安康，从受孕、着床、发育到分娩，每一步都充满变数。全世界 80 亿股人生河流，我们流经无数岔口，最终汇聚成一汪潭水。\n名字是父母给予的第一份礼物。小名“椰宝”，记录了你落地的土壤。那时，爸爸妈妈正如漂洋过海的椰子，随波迁徙至这座南国海岛。这里常见的椰树挺拔倔强，历经台风而不折；而“椰宝”，则是椰子在发芽时，吸纳精华凝结而成的白色球体——它是这颗坚硬果实里最甜蜜、最柔软的部分。\n椰宝，很高兴认识你。\n关于大名，我们曾踌躇良久。爸爸曾想求助于学贯中西的长者，妈妈却坚持要自己寻找那份独特的连接。我们翻遍了《楚辞》与《诗经》，辞藻虽美，却总觉隔了一层；我们甚至打开了顶尖的大语言模型，像求问数字神谕一般，输入寓意、平仄等各种提示词。虽然算法生成了几十个工整的选项，但缺乏灵魂的排列组合，始终无法击中我们的心。\n在那个焦灼的间隙，爸爸为了准备育儿知识，偶然翻开了一本《牛津通识读本：科学哲学》。本是想为你的未来构建某种理性的认知框架，却意外被一个概念击中——“自然的齐一性”（Uniformity of Nature）。\n这是一个听起来颇为冷峻的哲学词汇。它指的是自然规律在时空上的一致性：过去、现在和未来的规律是相同的。正因为有了这份确定性，我们才能从过去推知未来，预期太阳明天依旧升起，笃信善因结善果。对于人类而言，这是理解世界的基石，也是我们获得安全感的源泉。\n当爸爸把这个概念分享给妈妈，并试着将其延伸到人文领域时，奇妙的化学反应发生了。所谓的“齐一”，不正合我们所期许的“内外一致”、“知行合一”吗？\n在这个充满变化、偶然甚至混乱的世界里，内外一致将让你免于自我消耗，赋予你真实的力量；而知行合一，将给你的人生带来时间上的积累，与空间上的广阔。\n正抱着你哺乳的妈妈，听到这番关于“一致性”的阐释时，眼睛突然亮了起来，猛地拍了一下床沿：“就它了！”\n感谢你选择了爸爸妈妈，齐一。\n\n\n\n由 Nana Banana 使用椰宝照片参考海豹看看风格生成\n\n\n\n\n\n 回到顶部"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html",
-    "href": "posts/2026-01-17-busy-ming/index.html",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "",
-    "text": "重要免责声明\n\n\n\n本文所述观点仅代表个人研究心得，不构成任何形式的投资建议。\n中国消费者正从支付“品牌溢价”的迷思中苏醒，回归到更务实的极致质价比。鸣鸣很忙的崛起正是这一趋势的注脚。其爆发式增长不仅仅是资本催熟，更是高效率正在取代低效率。"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#商业模式概览",
-    "href": "posts/2026-01-17-busy-ming/index.html#商业模式概览",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "1 商业模式概览",
-    "text": "1 商业模式概览"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#低毛利作为防御武器",
-    "href": "posts/2026-01-17-busy-ming/index.html#低毛利作为防御武器",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "2 低毛利作为防御武器",
-    "text": "2 低毛利作为防御武器\n在经典投资指南中，高毛利通常被视为企业拥有定价权和垄断力的标志。然而，鸣鸣很忙展示了另一种更为激进的生存哲学：通过极致让利换取规模，再用规模构筑壁垒。\n鸣鸣很忙在 2022 年至 2024 年的毛利率稳定在 7.5% 至 7.6% 之间。这远低于通常认为的优质生意标准，但这恰恰揭示了其战略取舍：在一个完全竞争且价格敏感的市场中，通过直接向厂商采购并极简流通环节的“供应链重构”，实现了平均售价比线下超市便宜约 25% 的极致质价比。\n这种“低毛利、高周转”的硬折扣模式，核心动力源于其变态级的运营效率——2024 年其存货周转天数仅为 11.6 天，远超行业平均水平。凭借这种效率优势，公司实现了规模的指数级扩张，2022 年至 2024 年收入年均复合增长率高达 203%。\n作为 2024 年休闲食品饮料 GMV 计中国最大的连锁零售商，规模效应已显著转化为成本护城河。随着市场集中度的提升，其盈利弹性已初步显现：截至 2025 年 9 月 30 日止九个月，集团毛利率已进一步优化至 9.7%，经调整净利润同比大增 240.8%。这种规模带来的供应链红利释放，让其增长具备了极强的确定性。"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#从吞噬现金到制造现金",
-    "href": "posts/2026-01-17-busy-ming/index.html#从吞噬现金到制造现金",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "3 从“吞噬现金”到“制造现金”",
-    "text": "3 从“吞噬现金”到“制造现金”\n资深投资人常说：“利润只是观点，现金才是事实。” 鸣鸣很忙的现金流变迁，生动展示了一家高速扩张企业的惊险一跃。\n在 2024 年，尽管净利润看似健康的 8.29 亿元，但经营性现金流净额却是赤字 (-2.30 亿元)，导致自由现金流 (FCF) 为负的 -3.96 亿元。这并非经营不善，而是为了支持门店网络的极速扩张：公司把大量现金变成了给供应商的预付款和仓库里的存货。\n转折点出现在 2025 年。截至 9 月 30 日，经营性现金流净额由 2024 年底的负值飙升至 21.89 亿元，在扣除约 2.30 亿元的资本开支后，自由现金流强劲转正为约 19.59 亿元。这标志着商业模式的成熟：一旦门店网络铺设达到规模效应，企业凭借极高的周转效率（2024 年存货周转天数仅 11.6 天）以及预收加盟商货款带来的“浮存金”红利，展现出了强大的自我造血能力。\n需要指出的是，虽然加盟商预付机制优化了流动性，但由于对上游供应商仍需大量预付且须维持庞大存货储备，集团目前仍处于“正营运资本”（流动资产净值 35.09 亿元）状态，还不具备严格意义上的负营运资本特性。"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#高周转带来的高回报",
-    "href": "posts/2026-01-17-busy-ming/index.html#高周转带来的高回报",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "4 高周转带来的高回报",
-    "text": "4 高周转带来的高回报\n尽管利润率极薄，但管理层通过“资本效率”弥补了“内燃机”效率的不足。招股书未直接给出 ROIC，通过其存货周转天数仅 11.6天（2024年）可以推断鸣鸣很忙 2024 年的 ROE（净资产收益率）约 16%，这主要不是由净利率（2.1%）驱动，而是由高达 4.7 次的资产周转率驱动。这种模式意味着管理层将每一块钱的资本在一年内“转”了近 5 次，这种高频复利才是其对抗竞争的利器。\n2025年前九个月的年化总资产周转率进一步提升至 5.7次 左右，显示出双品牌深度整合后，供应链效率及规模效应正在加速释放，让每一块钱资产带来的收入创下历史新高。2025 年前三季度净利润已达 15.59 亿元（超过 2024 全年）。随着 2025 年毛利率优化至 9.7%，预计 2025 年全年 ROIC 将出现跨越式增长。"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#价值创造还是价值毁灭",
-    "href": "posts/2026-01-17-busy-ming/index.html#价值创造还是价值毁灭",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "5 价值创造还是价值毁灭",
-    "text": "5 价值创造还是价值毁灭\n“收入涨 20%，存货涨 50%”是透支未来的毒药。观察鸣鸣很忙 2024 年数据：收入涨了 282%，存货从 6.32 亿涨到 16.74 亿（涨 165%）。存货增速显著低于收入增速，且贸易应收款项占比极低（主要为预付制），说明其增长并非靠“向渠道压货”堆砌，而是真实的终端需求驱动。\n鸣鸣很忙因收购赵一鸣零食录得 22.50 亿元商誉。如果未来 ROIC &lt; 资本成本，这笔高溢价并购将变成毁灭价值的“庞氏”遗留。2025 年前九个月的年化 ROIC（27.63%） 远高于估算的 WACC（约 10.66%）。目前看来，双品牌整合带来的 2025 年利润暴增显示这笔投入正在产生协同价值。\n鸣鸣很忙在 2025 年交出了一份 “高 ROIC、低负债、高周转” 的成绩单。只要其能够维持 27% 以上的投入资本回报率，其增长逻辑在财务上就非常站得住脚，也具备极强的可持续性。"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#分析总结",
-    "href": "posts/2026-01-17-busy-ming/index.html#分析总结",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "6 分析总结",
-    "text": "6 分析总结\n鸣鸣很忙通过“硬折扣”模式，以低毛利为防御手段，构建了难以逾越的效率壁垒。它不仅仅是零食贩卖商，更是一家伪装成零售企业的“供应链效率机器”。通过去中间化直采和数字化赋能，公司将毛利率压低至 7.5% 左右，主动放弃定价权以换取极致的质价比和规模统治力。\n财务上，公司已成功跨越“烧钱换规模”的危险期。2025 年自由现金流的强劲转正与 ROIC 的显著跃升，验证了其商业模式的自我造血能力。年化 5.7 次的超高资产周转率有效抵消了薄利的影响，证明了“高周转、低毛利、大规模”模型的可持续性。\n在行业天花板（约 8-10 万家店）到来之前，鸣鸣很忙正利用双品牌整合带来的规模红利，进行饱和式攻击。投资鸣鸣很忙，本质上不在于博取品牌溢价，而是投资中国零售供应链的现代化改造，以及在存量竞争时代，唯有“效率”才能生存的朴素真理。"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#变更日志",
-    "href": "posts/2026-01-17-busy-ming/index.html#变更日志",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "7 变更日志",
-    "text": "7 变更日志\n\n250125 优化商业模式概览\n250123\n\n商业模式概览，移除“共担资金、人力风险”\n客户关系，修正加盟维护为城市经理一对一沟通"
-  },
-  {
-    "objectID": "posts/2026-01-17-busy-ming/index.html#参考资料",
-    "href": "posts/2026-01-17-busy-ming/index.html#参考资料",
-    "title": "零食量贩龙头鸣鸣很忙",
-    "section": "8 参考资料",
-    "text": "8 参考资料\n\n鸣鸣很忙招股书\n鸣鸣很忙式零食量贩：行业颠覆者，还是击鼓传花游戏？\n鸣鸣很忙，谁是大王？"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html",
-    "title": "编程世界溺水自救指南",
-    "section": "",
-    "text": "人到一个新地方，总要先愣一愣。第一次下馆子，看不懂菜单；第一次进菜市场，不知道怎么还价。第一次走进代码的世界，也差不多是这么回事。\n屏幕上红字一串串冒出来，教程明明写在那儿，一步步照着走，它偏偏不听话。 聊天群一会儿响一声，一会儿响一声， 几百上千条消息刷下去，只觉得眼睛乱，心也跟着乱。\n你也许会怀疑：是不是只有我这么笨？先说一句放心的话：不是。这只是你换了一种生活方式的开始。\n下面这几条，是我想给你放在案头的一张小纸条。当你再被报错吓一跳时，可以拿出来看看。"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#在村头八卦",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#在村头八卦",
-    "title": "编程世界溺水自救指南",
-    "section": "1 在村头八卦",
-    "text": "1 在村头八卦\n聊天群，很像村头八卦中心：有人说天气，有人说孩子，有人晒一张截图，有人叹一口气。好处是热闹，坏处也是热闹。话一多，线头就乱了。\n工程这件事，恰恰相反，它是讲线头的：谁先做了什么，后来出了什么问题，谁提的问题，什么时候被谁解决了，这些，都要有个地方安顿。所以，除了即时聊天，你还需要一个能异步沟通的地方。\n什么叫异步？就是你写下来，别人不必马上回。过两天再来看，故事还在那儿，不会被新消息冲走。这样的地方有很多种形式：论坛、问答社区、邮件、共享文档、代码仓库的 Issue 等。形式不重要，重要的是它能把问题留住。\n适合放什么？\n\n反复出现的报错\n跟 AI 折腾了半天还没解决的问题\n自己踩过的坑、小结、小经验\n\n可以记一句话：\n\n闲聊上群里，问题找个能留住的地方。\n\n前者是烟火气，后者是档案室。你会慢慢发现，原来程序员并不是在群里喊来喊去，而是在某个安静的角落，把混乱收拢成秩序。"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#如何跟-ai-沟通",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#如何跟-ai-沟通",
-    "title": "编程世界溺水自救指南",
-    "section": "2 如何跟 AI 沟通",
-    "text": "2 如何跟 AI 沟通\n现在身边多了一个“新同事”——AI。它不喝水，不睡觉，随叫随到。只是有个毛病：你不把话说清楚，它就爱瞎猜。跟它相处，有一个很实用的比方：把自己当成病人，把它当成医生。\n看病的时候，医生会问：\n\n你哪儿不舒服？（主诉）\n\n什么时候开始的？做过什么检查？（客观事实）\n\n你自己怎么看？（你的想法）\n\n那咱们下一步怎么治？（治疗计划）\n\n我们向 AI 提问，其实也可以照着这四步来。\n\n2.1 说清目的\n别急着喊“救命”。先告诉它：\n\n你在做哪一节作业、哪一步操作\n\n你原本打算看到什么结果\n实际却看到了什么\n\n例如：\n\n我在按课程第二章的步骤配置环境。\n用终端运行 npm install 想安装依赖，\n结果命令半途失败，中间出现了一串红色报错。\n\n这就比“我这一步不行了”清楚得多。\n\n\n2.2 还原现场\n这一条，最要紧。我们习惯说：“我网络是好的”、“我电脑没问题”、“我应该没输错”，这些都是感觉。工程世界里，更重要的是证据。\n给 AI 最有用的东西，是这些：\n\n原始报错文字：能复制就复制，整段贴过去。\n\n环境信息：\n系统是 Windows 还是 Mac？版本多少？\nPython 是 3.10 还是 3.12？Node 是 16 还是 18？\n\n简单验证结果，如：\n\nping 某个网站的结果\n\n当前目录下 ls 或 dir 的输出\n\n关键配置文件的一小段内容（注意不要贴密码）\n\n\n再配上一两张完整的截图。截图不要只截一角，宁可多截一点，也别让看的人猜上下文。界面长什么样子，目录怎么排布，一目了然。\n可以在心里记一句：\n\n少说“我觉得”，多给“它确实显示了什么”。\n\n\n\n2.3 你的猜测\n你可以很诚实地说：“我怀疑是网络问题，但不确定。” “好像是路径不对，但我找不到哪儿错了。”这不算逞强，这是在练习把“直觉”摆上桌面，让 AI 来帮你辨一辨：哪些想法有道理，哪些可以丢掉。慢慢地，你自己的判断力也会被提起来。\n\n\n2.4 治疗计划\n最后，记得给 AI 提点要求：\n\n“请你当一位有经验、但对新手很有耐心的全栈工程师，\n用步骤的方式带着我排查。\n每一步告诉我该做什么、会看到什么，\n如果结果跟预期不一样，说明什么。”\n\n这就好比跟医生说：“医生您慢一点讲，我记得住。”AI 不怕你啰嗦，它怕的是一句“帮我看看”，却连片子都不给它看。"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#提问模板",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#提问模板",
-    "title": "编程世界溺水自救指南",
-    "section": "3 提问模板",
-    "text": "3 提问模板\n你可以把下面这段，原封不动收进笔记。以后每次跟 AI 求助，就按这个架子填一填：\n【我的目标】\n我现在在做什么？（第几章、第几步）\n我本来希望看到什么结果？\n\n【我做了什么】\n刚才执行了哪些命令 / 做了哪些操作？\n（可以用 1、2、3 列出来）\n\n【实际发生了什么】\n1. 终端/页面的报错原文（复制粘贴）\n2. 必要的截图（如界面、目录结构）\n3. 我的环境：操作系统、关键工具版本（Python/Node 等）\n\n【我自己已经试过的】\n- 我尝试了……\n- 结果是……\n\n【我的猜测】\n我怀疑问题可能和（网络 / 路径 / 权限 / 版本冲突 / 配置）有关，但不确定。\n\n【我对你的请求】\n请你作为一位有经验、对新手友好的全栈工程师：\n1. 先帮我判断问题可能出在哪几类原因上\n2. 再给我一个从易到难的排查步骤\n3. 每一步说明：出现什么结果代表什么含义\n你会发现，一旦这样写，AI 的回答自然就“像回事儿”了。"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#挑选可靠队友",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#挑选可靠队友",
-    "title": "编程世界溺水自救指南",
-    "section": "4 挑选可靠队友",
-    "text": "4 挑选可靠队友\n新手做菜，刀要利一点。不然青菜还没切完，自己先泄了气。同理，能选的时候，尽量用一两个综合能力强的模型：国外的 Gemini, GPT, Claude 等，国内的 DeepSeek 之类高配版本。\n有两个小开关，很重要：\n\n开联网：让它有机会去翻最新的官方文档、错误说明。\n\n开“深度思考 / 推理模式”（如有）：\n适合用在排错、理解一大段代码的场景。\n这样它不会急着给结论，而会先跟你一起想一想。"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#及时止损",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#及时止损",
-    "title": "编程世界溺水自救指南",
-    "section": "5 及时止损",
-    "text": "5 及时止损\n人一急，脑子就打结。报错本来只错了一行，急起来，能给你错出一页纸来。所以我建议你给自己定一个小规矩：\n\n同一个卡点，自己 + AI 一起折腾 不超过 30 分钟。\n\n这 30 分钟里，你已经把情况讲清楚了，按照 AI 给的步骤试了一轮，改动也尽量回想、记录了一下。\n如果还是不行，就先收工。站起来喝口水，然后换一种方式求助：把刚才的来龙去脉、和 AI 的对话要点整理出来。写成一条清楚的帖子，发到一个能异步沟通的地方，等一等别人的视角。\n这时候，你递出去的，不是一声“救命”，而是一份像样的病例。别人看起来也舒服，更容易帮到你，还能帮到其他人。"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#几句闲话",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#几句闲话",
-    "title": "编程世界溺水自救指南",
-    "section": "6 几句闲话",
-    "text": "6 几句闲话\n学这些东西，跟种花有点像。你今天看着它，什么也没长；过几天再看，叶子忽然就密了。\n从“随口问一句”到“学会带着上下文去问”，从“习惯在群里喊”到“能把问题写清楚、留下来”，这中间，其实是你慢慢长出一种工程师气质的过程。\n不要急着要求自己一开始就做得很好。你只要记得：每一次提问，都比上一次多讲一点背景，多给一点证据，这件事，就算是在往前走。\n世界这么吵，愿你在代码这一隅，慢慢练出一份安静和笃定来。"
-  },
-  {
-    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#延申阅读",
-    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#延申阅读",
-    "title": "编程世界溺水自救指南",
-    "section": "7 延申阅读",
-    "text": "7 延申阅读\n\nHow do I ask a good question?\n提问的智慧\nAsking questions the right way\nHow to create a Minimal, Reproducible Example\nThe XY Problem"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#企业简介",
-    "href": "posts/2023-06-20-sf-express/index.html#企业简介",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "3.1 企业简介",
-    "text": "3.1 企业简介\n顺丰，是国内领先的综合物流服务商、全球第四大快递公司。公司致力于成为独立第三方行业解决方案的数据科技服务公司，以领先的技术赋能客户，为客户提供涵盖多行业、多场景、智能化、一体化的智慧供应链解决方案。如仓储管理、销售预測、大数据分析、金融管理等。\n公司的物流产品主要包含：时效快递、经济快递、同城配送、仓储服务、国际快递等多种快递服务，物流普运、重货快运等重货运输服务，以及为食品和医药领域的客户提供冷链运输服务。此外，还提供保价、代收货款等增值服务，以满足客户个性化需求。\n[1][2]\n\n\n\n招股书词云"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#发展历史",
-    "href": "posts/2023-06-20-sf-express/index.html#发展历史",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "3.2 发展历史",
-    "text": "3.2 发展历史\n\n1993 年公司在广东注册成立[3]（90 年代以来，香港制造业主要内迁至珠三角，但与香港这一离岸生产的支援服务中心文书往来需求旺盛）\n1996-1997 首创收派计提模式[4]（充分调动创收端积极性，很多收派员给主管都不当）\n2002 年完成加盟向直营转型[5]（控制质量，重塑品牌，定位高端时效快递）\n2003 年成为国内第一家全货运专机民营快递商，开始建设信息化系统（SARS 爆发，抄底客机腹仓资源，网购兴起[6]）\n2005 年自主研发红外线扫描器，推出顺丰第一代巴枪[4]（巴强+二维码是顺丰数字化的信源基石）\n2009 顺丰科技成立，实现科技转型重要布局[4]\n2009 年顺丰航空正式获准运营，开始拥有第一架自有货机（在时效上甩开同行）\n2010 年开始在海外铺设快递网点[7]（跨境电商进入平台时代）\n2012 年顺丰优选成功上线，涉足电商行业[8]（10 年，顺丰E商圈，嘿客，12 年高端礼品平台”尊礼会”，多次尝试跨界自营商流失败）\n2013 年首次引入外部资本投资[9]（为转型综合物流服务的筹备弹药）\n2013 年 10 月丰以 6 折的定价揽收电商快递，跟通达系打价格战，但以直营打低价产品，成本太高，导致 2014 年盈利大幅下滑，不得不暂停。\n2015 年 6 月顺丰联合四家快递物流公司，共同投资创建丰巢科技。致力于提供末端物流 交付解决方案。[10]\n2016 年宣告借壳上市登陆资本市场[11]（再次融资，并获得融资平台）\n2013-2016 推出快运、冷运、医药、同城急送、物流无人机等服务[4]（开启多元化物流服务发展模式）\n2017年与联合包裹在香港成立的合资公司[12]（借力同行顺应跨境电商发展）\n2018年顺丰香港收购 DHL 中国内地、香港及澳门供应链业务[13]（整合高质量的供应链物流资产，降低探索学习成本，在短时间内获得重要的战略能力）\n2019 年 5 月，用时效件的闲置产能做了个产品叫「特惠电商件」成本降到 5-8 元\n2020 年，顺丰介入加盟模式，另起一张网做电商件等经济型快递的物流网络——丰网\n2021 年 5 月 17 日，顺丰房地产信托投资基金在香港联合交易所有限公司主板上市\n2021 年，收购嘉里物流 51.8% 股份。（进一步提升一体化综合物流解决方案能力）\n2021 年 12 月 14 日，控股子公司顺丰同城在香港联交所主板挂牌上市\n2022 年顺丰参与投资建设的专业货运枢纽机场鄂州花湖机场试飞成功[14]（中国孟菲斯）\n2023 顺丰控股的下属控股子公司深圳市丰网控股有限公司与深圳极兔供应链有限公司签署了股权转让协议，丰网控股计划以 11.83 亿元转让深圳市丰网信息技术有限公司的100%股权。[15]"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#卖什么",
-    "href": "posts/2023-06-20-sf-express/index.html#卖什么",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "4.1 卖什么",
-    "text": "4.1 卖什么\n据 2022 年报，公司业务发展情况如下：\n\nvroom(\"sf_express_product.tsv\") %&gt;% \n    flextable() %&gt;% \n    merge_v(j = ~ 业务群 + 业务板块 + 客群与定位) %&gt;% \n    set_table_properties(width = 1, layout = \"autofit\") %&gt;%\n    theme_vanilla()\n\nRows: 24 Columns: 4\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \"\\t\"\nchr (4): 业务群, 业务板块, 客群与定位, 说明\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\n\n业务群业务板块客群与定位说明速运物流时效快递主要面向个人、企业、商家等，提供时效性强、速度领先的高品质门到门寄递服务根据寄递流向与距离，可实现当日达、次晨达、次日达等快递全程时限行业第一（国家邮政局2021年快递时限测试）经济快递主要面向电商平台、电商商家，提供性价比高、品质保障的配送服务“顺丰速运”直营网络服务高要求客群，门到门配送“丰网速运”加盟网络服务下沉电商市场，定价更优惠仓储及仓配一体服务，满足多种类型仓储需求，提供全国分仓、智慧云仓及仓配一体服务快运主要面向生产制造、商业流通领域有大件配送、批量运输需求的客户航空大件：基于客制化需求，提供定制化大件航空运输服务，最快8-16小时送达陆运大件：B2C电商大包裹，B2B门店调拨/大票零担/整车运输大件仓配、搬家、店配、送装一体等场景化延伸服务快运 “顺丰快运”直营网络服务中高端客群，“顺心捷达〞加盟网络服务下沉市场。冷运及医药主要面向时令生鲜食品、冷冻食品、医药产业三大领域的客户生鲜寄递：将全国超4,000种农产品从产地直达配送至消费者食品冷运：提供多温区冷仓、零担/专车运输，及配送到店、到消费者的高标准全程温控冷链服务医药物流：服务医药产业全链条，实现-80°C到25°C多温区控制及运输，提供GSP认证的医药冷仓服务同城急送主要面向餐饮门店、零售/电商商家、个人及企业提供即时物流配送服务提供To B的尊享、特惠及增值服务提供To c的帮取、帮送、帮买、帮办产品体系全城平均1小时即时配送服务供应链及国际国际快递主要面向国内及海外制造企业、贸易企业、跨境电商以及消费者，提供国际快递、海外本土快递、 跨境电商包裹及海外仓服务国际快递：满足跨境紧急寄递需求的高时效的标准服务，含高品质的国际标快及经济型的国际特惠产品国际电商：满足跨境电商需求的高性价比的经济型服务，含高效的国际电商专递和品质型国际小包海外本士快递：服务覆盖泰国、越南、马来西亚、柬埔寨、印尼等东南亚国家。国际货运及代理主要面向客户提供空运、海运、铁运、陆运及多式联运的货运解决方案空运：提供从出发点提货、多重整合、清关、交付至终端客户的空运服务；海运：提供包括各类型传统货运、整箱承运及拼箱承运的海运服务；陆路货运：提供贯通欧亚的，创新及具经济效益的陆运、铁运服务。供应链主要面向各类行业客户，提供国内及国际端到端供应链解决方案以技术赋能，依托顺丰大数据、AloT技术及软硬件系统集成能力，助力客户打造智慧供应链顺丰丰豪、新夏晖提供中国本土供应链服务嘉里物流提供环球综合物流服务"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#怎么卖",
-    "href": "posts/2023-06-20-sf-express/index.html#怎么卖",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "4.2 怎么卖",
-    "text": "4.2 怎么卖\n热线电话、官网、小程序，快递员、销售人员面向客户交叉销售。"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#卖的如何",
-    "href": "posts/2023-06-20-sf-express/index.html#卖的如何",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "4.3 卖的如何",
-    "text": "4.3 卖的如何\n\n4.3.1 财务分析\n参看欲罢不能的顺丰专题：引发逃顶血案的漂亮年报。\n顺丰有较多新兴业务在产能爬坡阶段\n\n\n4.3.2 第三方评价\n\n国家邮政局\n\n连续 13 年，快递服务总体满意读和公众满意度第 1 名\n连续 9 年，全称时限（48小时以内）第 1 名\n连续 9 年，72 小时准时率（90%以上）第 1 名\n\n《财富》\n\n连续五年上榜，2021 最受赞赏的中国公司第 8 名\n中国 500 强排行榜，第 75 名\n\nBrand Finance\n\n2021 年全球最具价值 500 大品牌榜\n2021 年全球品牌价值 25 强物流服务企业\n\nKANTAR BRANDZ，2021 最具价值中国品牌第 20 名"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#核心差异与价值",
-    "href": "posts/2023-06-20-sf-express/index.html#核心差异与价值",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "4.4 核心差异与价值",
-    "text": "4.4 核心差异与价值\n\n“对于任何一个企业,增长是一个随机过程,只有在详细考察了影响它的内外部条件之后,我们才能得到解释。由于原因的多样性,它的过程从外表来看是随机的,实际的数据也反映出这一事实。”[16]\n\n为什么顺丰能够卡位国内时效件快递市场？想要获得企业内部视角的信息不是单纯的难易问题。而是置身事内的人，很难就历史做出客观的叙述。更何况，真相掌握在那一小撮人手中，且不屑于向你解释。那么我们只能退而求其次，利用公开信息去做演绎。\n顺丰有何不同？对比国内快递企业量价、利润，不难定位根源在于其在时效件快递市场占据主导地位。[17]\n我认为，顺丰能有今天的卡位，关键是历史股权清晰集中，核心决策层眼光高远。在顺丰上市前，顺丰一直是王卫个人控股，这能够带来相对邮政、通达系更高的决策质效与主观能动性，形成了先发优势。\n其次，发展路线总体清晰。王卫曾在采访中表示，他在国内搞飞机送快递，不过是学习国际上被验证的有效需求。[18]然而要避免快速加盟扩张带来的短期快钱诱惑，一步步重资产投入构建中高端履约能力。这不是一条容易的路，甚至是一条凶险的路。坊间传闻其先后 9 次抵押全部家产。出色的服务质量逐步塑造强大的品牌效应，品牌效应带来更多持续投入需要的资金。更多的资金支撑其持续重资产投入，由此形成了良性循环。\n因此，顺丰得以借势中国经济腾飞，承接住并留存住了市场高端时效需求。在高端时效快递这一细分市场，构建了稳固的根据地，维持了明显的身位优势。并为其快递物流超市战略持续提供现金流。\n时势造英雄，企业也难以脱离时代背景论成就。好公司，天造一半，人造一半。"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#行业格局",
-    "href": "posts/2023-06-20-sf-express/index.html#行业格局",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "5.1 行业格局",
-    "text": "5.1 行业格局\n自 13 年以来，快递与包裹服务品牌集中度指数 CR8，围绕 80 上下小幅波动，稳中有升。即头部 8 家公司，占上规模快递服务企业（年业务收入 200 万元以上）总业务约 80%，市场集中度较高，行业格局较为稳定。\n\nvroom(file = \"tb_chn_company_express_cr8.tsv\") %&gt;%\n    e_chart(data_date) |&gt;\n    e_line(CR8, smooth = 0.5) |&gt;\n    e_y_axis(name = \"CR8\",\n                     y_index = 0,\n                     max = 100) |&gt;\n    e_tooltip(trigger = \"axis\",\n                        axisPointer = list(type = \"cross\")) |&gt;\n    e_legend(show = FALSE) |&gt;\n    e_title(\n        text = \"快递与包裹服务品牌集中度指数 CR8\",\n        # 主标题\n        subtext = \"数据来源：国家邮政局\",\n        sublink = \"https://t.hk.uy/bqYz\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90)\n\nRows: 38 Columns: 2\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \"\\t\"\nchr (1): data_date\ndbl (1): CR8\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message."
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#同业市值",
-    "href": "posts/2023-06-20-sf-express/index.html#同业市值",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "5.2 同业市值",
-    "text": "5.2 同业市值\nA 股市场已非无效市场，至少已具备半强市场有效性，即市场中证券价格反映了所有的公开信息。[19]因此同业长时间跨度的市值排名，可以作为定性区分企业相对质地的关键指标。\n筛选申万 2021 年 A 股市场个股三级行业为快递的企业。它们进入二级市场交易以来的市值表现如下图。可以明显看到，上市五年以来，顺丰的市值一直显著高于圆通等快递公司。说明市场对目前公开信息的共识为：顺丰显著区别于国内其他快递公司。\n\ntb_chn_company_express_key_indicator &lt;-\n    vroom(file = \"tb_chn_company_express_key_indicator.tsv\", col_types = cols(.default = \"c\")) %&gt;%\nfilter(name != \"京东物流\") %&gt;% \n    mutate(\n        date_yymmdd = as_date(date),\n        market_capitalization_yiyuan = round(parse_double(mc) / 100000000, digits = 2)\n    )\n\ntb_chn_company_express_key_indicator %&gt;%\n    group_by(name) %&gt;%\n    e_charts(date_yymmdd) |&gt;\n    e_scatter(market_capitalization_yiyuan) |&gt;\n    e_y_axis(name = \"市值(亿元)\", ) |&gt;\n    e_tooltip(trigger = \"axis\",\n                        axisPointer = list(type = \"cross\")) |&gt;\n    e_datazoom(\n        type = \"slider\",\n        bottom = \"37\") |&gt;\n    e_legend(\n        selector = c(\"all\", \"inverse\"),\n        selectorPosition = \"end\",\n        orient = \"horizontal\",\n        bottom = \"bottom\"\n    ) |&gt;\n    e_title(\n    text = \"国内快递企业上市以来市值\",\n    subtext = \"数据来源：理杏仁\",\n    sublink = \"https://www.lixinger.com\",\n    subtextStyle = list(color = \"blue\"),\n    left = \"right\",\n    top = 38\n  ) |&gt;\n    e_grid(\n        bottom = 90,\n        top = 108)"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#社会消费品零售",
-    "href": "posts/2023-06-20-sf-express/index.html#社会消费品零售",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "5.3 社会消费品零售",
-    "text": "5.3 社会消费品零售\n社零增速近几年进入个位数，与 GDP 增幅相得益彰。但基数庞大，增量仍然可观。\n\n# RSCG, retail_sales_of_consumer_goods，亿元\ntb_retail_sales_of_consumer_goods &lt;-\n    vroom(\n        \"retail_sales_of_consumer_goods.tsv\",\n        col_types = list(col_character(), col_double(), col_double(), col_character())\n    ) %&gt;%\n    arrange(data_date) %&gt;%\n    mutate(\n        RSCG_online_YoY_tidy = parse_double(str_replace(RSCG_online_YoY, \"%\", \"\")) / 100,\n        RSCG_YoY =  round(RSCG / dplyr::lag(RSCG) - 1, 4),\n        RSCG_online_permeability = RSCG_online / RSCG\n    )\n\ntb_retail_sales_of_consumer_goods |&gt;\n    e_chart(data_date) |&gt;\n    e_bar(RSCG, y_index = 0, name = \"社零总额(亿元)\") |&gt;\n    e_line(RSCG_YoY,\n                 y_index = 1,\n                 name = \"社零总额 YoY\",\n                 smooth = 0.5) |&gt;\n    e_y_axis(y_index = 0,\n                     name = \"社零总额(亿元)\") |&gt;\n    e_y_axis(\n        index = 1,\n        name = \"社零总额 YoY\",\n        max = 1,\n        formatter = e_axis_formatter(\"percent\", digits = 0)\n    ) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"社零总额及年同比变动率\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#实物网上零售",
-    "href": "posts/2023-06-20-sf-express/index.html#实物网上零售",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "5.4 实物网上零售",
-    "text": "5.4 实物网上零售\n实物网上零售进入中低速增长，这也是电商巨头集体下沉下乡的决策背景。\n\ntb_retail_sales_of_consumer_goods %&gt;%\n  drop_na(RSCG_online) %&gt;%\n  e_chart(data_date) %&gt;%\n  e_bar(RSCG_online, y_index = 0, name = \"网上零售额(亿元)\") %&gt;%\n  e_line(RSCG_online_YoY_tidy,\n         y_index = 1,\n         name = \"实物网上零售额 YoY\",\n         smooth = 0.5) %&gt;%\n  e_y_axis(y_index = 0,\n                 max = 500000,\n           name = \"实物网上零售额(亿元)\") %&gt;%\n  e_y_axis(\n    index = 1,\n    name = \"实物网上零售额 YoY\",\n    max = 1,\n    formatter = e_axis_formatter(\"percent\", digits = 0)\n  ) %&gt;%\n  e_tooltip(\n    trigger = \"axis\",\n    axisPointer = list(type = \"cross\"),\n    formatter =  JS(\n      \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n    )\n  ) %&gt;%\n  e_title(\n    text = \"实物商品网上零售额及同比变动率\",\n    subtext = \"数据来源：国家统计局\",\n    subtextStyle = list(color = \"blue\"),\n    left = \"right\",\n    top = 5\n  ) %&gt;%\n  e_grid(top = 90) %&gt;%\n  e_legend(bottom = \"bottom\")"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#实物商品网上零售渗透率",
-    "href": "posts/2023-06-20-sf-express/index.html#实物商品网上零售渗透率",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "5.5 实物商品网上零售渗透率",
-    "text": "5.5 实物商品网上零售渗透率\n实物商品网上零售渗透率维持斜率，仍存在空间。\n\ntb_retail_sales_of_consumer_goods |&gt;\n    drop_na() %&gt;% \n    e_chart(data_date) |&gt;\n    e_line(RSCG_online_permeability, # 使用 RSCG_online_permeability 数据\n                 y_index = 0,\n                 name = \"实物商品网上零售渗透率\",\n                 smooth = 0.5) |&gt; # 平滑折线图\n    e_y_axis(y_index = 0,\n                     name = \"实物商品网上零售渗透率\",\n                     max = 1,\n                     formatter = e_axis_formatter(\"percent\", digits = 0)) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var p = parseFloat(params[0].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"实物商品网上零售渗透率\", # 修改标题\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#跨境电商出口",
-    "href": "posts/2023-06-20-sf-express/index.html#跨境电商出口",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "5.6 跨境电商出口",
-    "text": "5.6 跨境电商出口\n跨境电商作为快递物流订单第二增长曲线，叠加疫情与经济周期，仍有不错复合增速。\n\ntb_cross_border_e_commerce &lt;- vroom(\"total_amount_of_cross-border_e-commerce.csv\",\n                                                                        delim = \",\") %&gt;%\n    arrange(年份) %&gt;% \n    mutate(\n        YoY =  round(出口 / dplyr::lag(出口) - 1, 4),\n        across(年份, as.character)\n    )\n\nRows: 4 Columns: 3\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \",\"\ndbl (3): 年份, 总额, 出口\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\ntb_cross_border_e_commerce %&gt;%\n  e_chart(年份) %&gt;%\n  e_bar(出口, y_index = 0, name = \"跨境电商出口额(亿元)\") %&gt;%\n  e_line(YoY,\n         y_index = 1,\n         name = \"跨境电商出口额 YoY\",\n         smooth = 0.5) %&gt;%\n  e_y_axis(y_index = 0,\n                 max = 25000,\n           name = \"跨境电商出口额(亿元)\") %&gt;%\n  e_y_axis(\n    index = 1,\n    name = \"跨境电商出口额 YoY\",\n    max = 1,\n    formatter = e_axis_formatter(\"percent\", digits = 0)\n  ) %&gt;%\n  e_tooltip(\n    trigger = \"axis\",\n    axisPointer = list(type = \"cross\"),\n    formatter =  JS(\n      \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n    )\n  ) %&gt;%\n  e_title(\n    text = \"跨境电商出口额及同比变动率\",\n    subtext = \"数据来源：国家海关总署\",\n    subtextStyle = list(color = \"blue\"),\n    left = \"right\",\n    top = 5\n  ) %&gt;%\n  e_grid(top = 90) %&gt;%\n  e_legend(bottom = \"bottom\")"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#行业规模与增速",
-    "href": "posts/2023-06-20-sf-express/index.html#行业规模与增速",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "5.7 行业规模与增速",
-    "text": "5.7 行业规模与增速\n\ntbExpress &lt;- vroom(\"kuai_di_jian_liang_by_year.tsv\") %&gt;%\n    drop_na() %&gt;%\n    rename(Year =   时间,\n                 expressVolume = '快递量(万件)',\n                 expressIncome = '快递业务收入(万元)') %&gt;%\n    mutate(\n        Year = str_replace(Year, '年', \"\"),\n        Year = parse_integer(Year),\n        averagePrice = round(expressIncome / expressVolume, 2),\n        # 单位元\n        expressIncome = round(expressIncome / 10000, 2)\n    ) %&gt;% # 换算为亿元\n    arrange(Year) %&gt;%\n    filter(Year &gt;= 2007) %&gt;% # 剔除 2007 年以前的数据，因为没有啥代表性，且与后续数据相比变动较大\n    mutate(\n        Year = as.character(Year),\n        YoYExpressVolume =  round(expressVolume / dplyr::lag(expressVolume) - 1, 4),\n        #计算件量同比年增长率\n        YoYExpressIncome = round(expressIncome / dplyr::lag(expressIncome) - 1, 4),\n        YoYAveragePrice = round(averagePrice / dplyr::lag(averagePrice) - 1, 4)\n    )\n\nRows: 23 Columns: 3\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \"\\t\"\nchr (1): 时间\ndbl (2): 快递量(万件), 快递业务收入(万元)\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\n\n\n5.7.1 业务量\n疫情期间的件量增速乖离，与社会面线下购物受阻有关。后疫情时代，经济增长弱预期弱现实下，业务量增速需观察。\n\ntbExpress |&gt;\n    e_chart(Year) |&gt;\n    e_bar(expressVolume, y_index = 0, name = \"件量(万件)\") |&gt;\n    e_line(\n        YoYExpressVolume,\n        y_index = 1,\n        name = \"件量 YoY\",\n        smooth = 0.5\n    ) |&gt;\n    e_y_axis(y_index = 0,\n                     name = \"件量(万件)\") |&gt;\n    e_y_axis(index = 1, name = \"件量 YoY\", formatter = e_axis_formatter(\"percent\", digits = 0)) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"国内快递业务量及年同比变动率\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")\n\n\n\n\n\n\n\n5.7.2 业务收入\n\ntbExpress |&gt;\n    e_chart(Year) |&gt;\n    e_bar(expressIncome, y_index = 0, name = \"收入(亿元)\") |&gt;\n    e_line(\n        YoYExpressIncome,\n        y_index = 1,\n        name = \"收入 YoY\",\n        smooth = 0.5\n    ) |&gt;\n    e_y_axis(y_index = 0,\n                     name = \"收入(亿元)\") |&gt;\n    e_y_axis(index = 1, name = \"收入 YoY\", formatter = e_axis_formatter(\"percent\", digits = 0)) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"国内快递业务收入及年同比变动率\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")\n\n\n\n\n\n\n\n5.7.3 单价\n单价有止跌迹象。\n\ntbExpress |&gt;\n    e_chart(Year) |&gt;\n    e_line(averagePrice,\n                 name = \"件均收入\",\n                 smooth = 0.5) |&gt;\n    e_y_axis(name = \"件均收入\",\n                     formatter = \"¥ {value}\") |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter = e_tooltip_pointer_formatter(\n            style = \"currency\",\n            locale = \"zh\",\n            currency = \"RMB\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"国内快递件均收入\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#国内同行们能追上顺丰么",
-    "href": "posts/2023-06-20-sf-express/index.html#国内同行们能追上顺丰么",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "6.1 国内同行们能追上顺丰么？",
-    "text": "6.1 国内同行们能追上顺丰么？\n除非顺丰作死，基本不能。\n2007 年，圆通老板喻渭蛟赴美考察后，开始摸着顺丰过河。但由于加盟模式约束，网点到中转场环节这一转运集货环节，各环节自有考量。根本做不到像顺丰一样不顾装载率，高频中转。2019 年，圆通航空亏损 1.88 亿，反而成了拖累。[20]\n2020 年 3 月，钱多胆肥人脉广的极兔在义乌起网。作为电商件后来者，极兔刷新了价格战的下限。不再比可以少赚多少，而是比谁能亏的久。极兔创始人坐拥 OPPO 一级代理商关系网等提供近百亿启动资金、此外还有融资输血，同为段永平系的 PDD 为其提供商流支撑。相较于通达系，进入日均 2000 万票俱乐部，近二十年的”通关”历史。极兔达到这个门槛，只花了十个月。[20]有意思的是，2023 年 6 月 4 日，查询极兔官网，其深圳至上海仍未有提供预计送到时效。\n电商件通达系，前路有顺丰闲置时效快递产能卡位高端电商件，中路还有阿里爸爸拿捏，后路有极兔追兵。自保已是艰难，很难给顺丰制造像样的威胁。反观顺丰，动作不断。不仅腾出手来另起丰网，还在供应链方向收获颇丰，企业势能完全不同。\n因此在时效件上，国内能与顺丰一战的估计只有一个半。一个指的是中国邮政速递，最终实控人为国务院。先天拥有顺丰都想得都得不到的特殊资源，诸如廉价量大的杠杆资金、稀缺物流基础设施、航班时刻便利等。半个指的则是京东的分仓配送，在派送上有一战之力。"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#综合物流超市战略是否正确",
-    "href": "posts/2023-06-20-sf-express/index.html#综合物流超市战略是否正确",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "6.2 综合物流超市战略是否正确？",
-    "text": "6.2 综合物流超市战略是否正确？\n国际上，已有快递同行 FedEx 专攻高端时效快件。所以顺丰的综合物流超市战略，其实是对标国际掐尖国内供应链、快递、快运、冷云及同城等业务头部。如果说国际高端市场是城市，那么国内高端市场则是农村。这是很朴素的农村包围城市策略。充分利用了自己的主场根据地优势。能够让各种产品产生协同效应，能够更灵活的满足客户需求。"
-  },
-  {
-    "objectID": "posts/2023-06-20-sf-express/index.html#鄂州花湖下一个孟菲斯",
-    "href": "posts/2023-06-20-sf-express/index.html#鄂州花湖下一个孟菲斯",
-    "title": "逆风起航，直看山河——顺丰控股",
-    "section": "6.3 鄂州花湖，下一个孟菲斯？",
-    "text": "6.3 鄂州花湖，下一个孟菲斯？\n需要持续观察。\n\n鄂州机场投入使用后，时效件次晨、次日的城市流向数会大幅度提高，因此客户体验会明显提高。预计时效件会保持较快增速。[21]"
+    "text": "无匹配项\n 回到顶部"
   },
   {
     "objectID": "posts/2024-05-22-steam-mini-lobster/index.html",
@@ -315,39 +105,39 @@
     "text": "7 Changlog\n\n20200501 新建"
   },
   {
-    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html",
-    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html",
-    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
+    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html",
+    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html",
+    "title": "首钢朗泽 IPO 分析",
     "section": "",
-    "text": "注释摘要\n\n\n\n基于 TradingView 同期导出的 NASDAQ QQQ 与 TQQQ 日线数据（对齐区间为 2013-12-31 至 2026-11-27），统计 QQQ 自阶段高点回撤事件的深度分布与修复耗时，并对最大回撤不低于 15% 的事件（含尚未修复回调）回测持有至前高收复期间 TQQQ 的实际收益、相对 3 倍日复利的理论差值、介入后按盘中最低价相对买入价计算的最大浮亏及期间 QQQ 移动年化波动率收敛对比。样本内共识别 179 次回调事件，其中 178 次已收复前高、1 次截至样本末日尚未修复；回调深度与阶段低点至再创新高交易日数的皮尔逊相关系数为 0.82。已修复样本中，深度小于 5% 的浅幅回调占 83.1%，其低点至新高耗时中位数为 2.0 个交易日；10%～20% 区间升至 36.0 个交易日，而深度超过 20% 后修复耗时呈现“暴跌快反”与“长周期磨底”两极分化。8 次深度不低于 15% 的事件中，已修复 7 次，TQQQ 持有收益均值为 33.15%；但长周期震荡样本出现较理论 3 倍复利 -15.89% 的差值，介入后最大浮亏达 -72.00%，高波动暴跌暴涨周期（如 2020-02 至 2020-06）盈利也会被显著削薄；全周期波动率轨迹显示，部分周期在反弹中段仍有二次波动脉冲。结果表明，深度回调后介入杠杆 ETF 的收益增厚伴随显著路径风险与波动率结构依赖。\n关键词： QQQ；TQQQ；回调深度；杠杆 ETF；波动率损耗；移动年化波动率；回测\n数据来源： TradingView（NASDAQ QQQ、TQQQ 日线 CSV 文件，同期导出；QQQ 自 2013-12-31 起，对齐样本区间 2013-12-31 至 2026-11-27）。"
+    "text": "重要免责声明\n\n\n\n本文所述观点仅代表个人研究心得，不构成任何形式的投资建议。"
   },
   {
-    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#qqq-回调事件提取逻辑",
-    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#qqq-回调事件提取逻辑",
-    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
-    "section": "1 QQQ 回调事件提取逻辑",
-    "text": "1 QQQ 回调事件提取逻辑\n以 QQQ 每日最高价创出阶段新高为起点进入观察；当后续最高价低于当前阶段高点时进入回调阶段，并持续记录期间最低价；当后续最高价突破前高时，视为完成一次完整回调修复。截至样本末尾仍未突破前高的事件单独标记为未修复。对齐样本区间为 2013-12-31 至 2026-11-27（共 3247 个重合交易日）。"
+    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#观点",
+    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#观点",
+    "title": "首钢朗泽 IPO 分析",
+    "section": "1 观点",
+    "text": "1 观点\n不具备申购价值。本次 IPO 更像是“交作业”而非“交作品”，主要目的是保上市。行业参与者的经营效率和盈利能力仍有待观察。"
   },
   {
-    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调深度分布与新高耗时统计",
-    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调深度分布与新高耗时统计",
-    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
-    "section": "2 回调深度分布与新高耗时统计",
-    "text": "2 回调深度分布与新高耗时统计\n\n回调事件总数：179 次，其中已收复前高 178 次，未收复前高 1 次。\n回调深度与“阶段低点至再创新高交易日”的相关性：皮尔逊相关系数 \\(r =\\) 0.82，斯皮尔曼等级相关系数 \\(\\rho =\\) 0.79；在深度超过 20% 的深幅回调中，既有约 50 个交易日左右修复的急跌快反样本，也有长达数百个交易日的熊市磨底样本，修复耗时呈现两极分化（注意回调越深，回本所需反弹幅度天然越大，相关性包含一定机械成分）。\n已修复样本中，&lt;5% 浅幅回调占比 83.1%，低点至新高交易日中位数为 2.0 天（部分浅幅回调在同一交易日内见底并收复前高，计为 0 天）；5%-10% 区间中位数升至 17.0 天，10%-20% 区间中位数为 36.0 天。\n尚未收复前高回调：前高日期 2026-10-06（高点 762.86），当前阶段低点日期 2026-11-20（低点 606.2293），截至样本末日（2026-11-27）最大回调深度约 20.53%，样本末日 QQQ 20 日移动年化波动率为 49.0%。\n\n\n2.1 分深度区间统计表（已修复样本）\n\n\n\n\n表格 1: 分深度区间统计（已修复样本）\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n回调深度区间\n次数（占比）\n平均回调深度\n低点→新高 中位数（交易日）\n低点→新高 均值（交易日）\n前高→新高 中位数（交易日）\n前高→新高 均值（交易日）\n\n\n\n\n&lt;1%\n37 (20.8%)\n0.77%\n1.0\n1.0\n2.0\n2.4\n\n\n1%-2%\n57 (32.0%)\n1.43%\n2.0\n1.9\n3.0\n3.9\n\n\n2%-5%\n54 (30.3%)\n3.16%\n4.0\n5.2\n8.0\n10.1\n\n\n5%-10%\n15 (8.4%)\n6.77%\n17.0\n17.2\n31.0\n30.2\n\n\n10%-20%\n10 (5.6%)\n13.09%\n36.0\n41.9\n60.5\n71.3\n\n\n&gt;=20%\n5 (2.8%)\n28.67%\n54.0\n105.8\n87.0\n178.4\n\n\n\n\n\n\n\n\n表注：回调深度按 QQQ 从前高（high）跌至回调期最低价（low）的最大跌幅划分（不含未修复事件）；“低点→新高”从谷底日计至收复前高日（含，同日见底并突破记为 0 个交易日），“前高→新高”衡量从创前高到再次突破前高的完整周期耗时。\n\n\n2.2 回调深度分布与新高耗时可视化\n\n\n\n\n\n\n\n\n图 1: 回调深度区间分布（已修复样本）\n\n\n\n\n\n\n\n\n\n\n\n\n\n图 2: 阶段低点至再创新高所需交易日（分深度区间）\n\n\n\n\n\n\n\n\n\n\n\n\n\n图 3: 回调深度与修复时间的关系（已修复样本）\n\n\n\n\n\n\n\n\n\n\n\n\n\n图 4: 完整回调周期耗时：前高至再创新高（分深度区间）\n\n\n\n\n\n图注说明：浅幅回调（&lt;5%）占比高且修复快；深度 25%～30.5% 附近部分回调（如 2015-08、2025-04、2020-03）约 50 个交易日即收复前高，低于线性趋势线，而 2022-10 属于长尾慢修复样本。"
+    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#发行面",
+    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#发行面",
+    "title": "首钢朗泽 IPO 分析",
+    "section": "2 发行面",
+    "text": "2 发行面\n估值 55~71 亿港元，发行比例为 5.3%。按招股价区间中位数计算，本次发售所得款项净额为 2.8 亿港元。或许是担心募资过多，影响港股流动性及共同富裕。招股价区间为 14.5~18.88 港元，上限较下限高 29.6%，区间跨度较大。保荐人为国泰君安，参与项目首日涨跌参半，结果如同抛硬币。无基石投资者，考虑到募资规模及当前港股流动性，也没必要。\n回拨安排：\n\n\n\n\n\n\n\n\n香港公开认购倍数\n回拨后香港公开占全球发售初步可认购比例\n\n\n\n\nX&lt;15\n10%\n\n\n15≤X＜50\n30%\n\n\n50≤X＜100\n40%\n\n\nX≥100\n50%"
   },
   {
-    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调-15-介入-tqqq-增厚收益波动率损耗与移动年化波动率收敛回测",
-    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调-15-介入-tqqq-增厚收益波动率损耗与移动年化波动率收敛回测",
-    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
-    "section": "3 回调 ≥15% 介入 TQQQ 增厚收益、波动率损耗与移动年化波动率收敛回测",
-    "text": "3 回调 ≥15% 介入 TQQQ 增厚收益、波动率损耗与移动年化波动率收敛回测\n本节针对 QQQ 最大回调深度 \\(\\ge 15\\%\\) 的历次事件（含截至样本末日尚未修复的回调），按“QQQ 从前高首次盘中回撤达到 \\(\\ge 15\\%\\) 当日收盘买入 TQQQ，持有至 QQQ 突破前高收复失地当日收盘退出（未收复事件则截至样本末日收盘）”进行回测，并追踪 20 日移动年化波动率变化。\n\n3.1 回测与波动率收敛核心摘要\n\n触发次数与胜率：样本区间内共出现 8 次 QQQ 回调 \\(\\ge 15\\%\\) 事件（已修复 7 次，未修复 1 次）。在 7 次已修复事件中，持有至收复前高实现正收益 6 次，TQQQ 累计收益均值为 33.15%、中位数为 45.99%；其中 2015-07→2015-11、2018-10→2019-04 与 2024-07→2024-11 修复顺畅，而 2020-02→2020-06 因高波动暴跌暴涨使最终收益被明显削薄。需注意部分样本买入日恰逢盘中急跌后收高的反转日，实际交易中不宜将买在当日低位视为常态。\n相对理论 3x 复利差值：在 2021-11 至 2023-12 周期中，尽管持有期 QQQ 累计上涨 15.81%，但历经 479 个交易日长周期震荡磨底后，TQQQ 实际收益为 -11.25%，较理论 3 倍日复利（4.64%）产生 -15.89% 的显著落差。该差值除波动率损耗外，亦受杠杆 ETF 管理费率、融资成本及未复权分红序列差异影响。\n介入后最大浮亏：全部事件中，自介入次日起按盘中最低价相对买入收盘价计算，持有期间 TQQQ 最大浮亏达 -72.00%（发生于 2021-11 回调周期），2020-02 周期同样偏深（-58.1%）；该指标衡量相对买入价的最差浮亏，不等同于买入后先涨后跌的净值回撤，单一左侧 -15% 触发在深幅调整中仍面临显著二次下探风险。\n移动年化波动率收敛对比（含未修复回调）：已修复的 7 次事件终点 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 -24.5 个百分点），但终点收敛幅度大并不等同于持有期全程低波；而尚未修复的 2026-10 回调截至 2026-11-27，20 日移动年化波动率由触发日 31.4%、谷底日 39.8% 继续抬升至 49.0%（较谷底变化 +9.2 个百分点）。\n\n\n\n3.2 回调 ≥15% 介入 TQQQ 逐笔回测表（含未修复与移动波动率收敛）\n\n\n\n\n表格 2: 回调深度不低于 15% 的 TQQQ 逐笔回测（含未修复事件）\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n周期\n触发日\n谷底日\n持有(日)\nQQQ\nTQQQ\n理论3x\n差值\n最大浮亏\n\n\n\n\n2015.07→2015.11\n2015-08-24\n2015-08-24\n49\n16.4%\n52.7%\n52.8%\n-0.1%\n-1.8%\n\n\n2015.12→2016.08\n2016-01-20\n2016-02-08\n134\n15.0%\n46.0%\n44.8%\n1.2%\n-18.0%\n\n\n2018.10→2019.04\n2018-11-20\n2018-12-24\n100\n17.6%\n50.4%\n52.8%\n-2.5%\n-28.5%\n\n\n2020.02→2020.06\n2020-02-28\n2020-03-23\n67\n14.2%\n10.2%\n13.8%\n-3.6%\n-58.1%\n\n\n2021.11→2023.12\n2022-01-24\n2022-10-13\n479\n15.8%\n-11.3%\n4.6%\n-15.9%\n-72.0%\n\n\n2024.07→2024.11\n2024-08-05\n2024-08-05\n66\n16.1%\n47.1%\n52.1%\n-5.0%\n-1.2%\n\n\n2025.02→2025.06\n2025-03-31\n2025-04-07\n59\n15.4%\n37.0%\n40.6%\n-3.6%\n-38.9%\n\n\n2026.10→今\n2026-11-05\n2026-11-20\n15\n0.6%\n-3.2%\n-1.9%\n-1.3%\n-21.5%\n\n\n\n\n\n\n\n\n表注：触及 -15% 当日收盘买入 TQQQ，持有至 QQQ 突破前高当日收盘卖出（未收复则按样本末日收盘）；“QQQ”与“TQQQ”为触发日收盘至退出/末日收盘涨跌幅；“最大浮亏”按买入次日起持有期间 TQQQ 盘中最低价相对买入收盘价计算，衡量相对买入价的最差浮亏，不含买入后先涨后跌的净值回撤（三者口径不同，不可直接横向等值比较）；“差值”为 TQQQ 实际收益减理论 3 倍日复利；周期末行为截至样本末日仍未收复前高的回调。\n\n\n\n\n表格 3: 回调深度不低于 15% 事件的 20 日移动年化波动率收敛对比\n\n\n\n\n\n\n周期\n谷底Vol20\n末/出Vol20\n收敛差\n\n\n\n\n2015.07→2015.11\n24.3%\n14.6%\n-9.7pp\n\n\n2015.12→2016.08\n30.2%\n8.4%\n-21.7pp\n\n\n2018.10→2019.04\n32.5%\n12.2%\n-20.3pp\n\n\n2020.02→2020.06\n85.5%\n17.1%\n-68.4pp\n\n\n2021.11→2023.12\n28.2%\n9.5%\n-18.8pp\n\n\n2024.07→2024.11\n27.3%\n17.7%\n-9.6pp\n\n\n2025.02→2025.06\n35.3%\n12.0%\n-23.3pp\n\n\n2026.10→今\n39.8%\n49.0%\n+9.2pp\n\n\n\n\n\n\n\n\n表注：Vol20 为 QQQ 20 日滚动收益率标准差按 252 个交易日年化；“收敛差”为末/出日 Vol20 减谷底日 Vol20 的百分点差（负值表示收敛，正值表示抬升）。\n\n\n3.3 回调 ≥15% 介入 TQQQ 收益与浮亏对比\n\n\n\n\n\n\n\n\n图 5: 触发 -15% 后持有至收复前高：TQQQ 实际收益 vs. 理论 3x 复利\n\n\n\n\n\n图注：多数常规修复周期收益可观，但 2020-02→2020-06 盈利被剧烈波动明显削薄，2021-11→2023-12 则转为负收益。\n\n\n\n\n\n\n\n\n图 6: 相对 3x 复利差值与介入后 TQQQ 最大浮亏（按盘中最低价相对买入价计）\n\n\n\n\n\n图注：2021-11→2023-12 同时承受最深介入后浮亏（-72.0%）与最明显复利差值（-15.9%），2020-02→2020-06 介入后浮亏亦达 -58.1%。\n\n\n3.4 回调全周期滑动 20 日年化波动率动态轨迹（以阶段高点为 0% 起点）\n所有子图均锁定 0%～100% 横轴刻度与统一纵轴刻度：已修复事件按各自“阶段高点（0%）→ 收复前高（100%）”的完整交易日跨度绘制；未修复事件因尚未走完完整周期，按同类（回撤 \\(\\ge 15\\%\\)）已修复事件完整周期交易日耗时中位数（87.0 个交易日；同类已修复样本均值为 163.1 个交易日，若改用均值折算则当前进度会更靠左）折算当前进度，轨迹停留在当前折算进度处（红点标记样本末日位置，右半段留白），从而在不拉伸时间轴的前提下真实保留触及 -15%（浅灰点线）、当前暂定谷底（深灰虚线）的间距及波动率上升斜率。\n\n\n\n\n\n\n\n\n图 7: 回调 ≥15% 全周期 QQQ 滑动 20 日年化波动率动态轨迹（未修复事件按同类完整周期中位数折算当前进度）"
+    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#行业地图",
+    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#行业地图",
+    "title": "首钢朗泽 IPO 分析",
+    "section": "3 行业地图",
+    "text": "3 行业地图\n\nCCUS（碳捕集、利用及封存）是指从工业过程、能源利用或大气中捕集碳排放，使其能够直接利用、转化或注入地层，从而实现碳减排的过程。\n\n\n3.1 价值链定位\n上游：碳排放来源，如炼油、冶金及钢铁等高浓度含碳尾气行业。中游：捕集、运输及利用。下游：碳产品消费，如石化、动物饲料企业。首钢朗泽覆盖了价值链的核心环节，利用管道就近获取关联企业的含碳尾气，并具备将碳产品商业化的能力。\n\n\n3.2 赛道规模与增速\n行业仍处于早期阶段，产值规模数据有限。以新增项目数量计，预计全球 CCUS 行业未来五年复合年增长率为 10%，中国同期增速约为 17.8%。2024 年中国项目数量预计为 26 个，占全球 12.6%；预计到 2028 年，中国项目数量占比将提升至 15.7%。\n主要产品乙醇可进入燃料乙醇市场。2024 年，工业尾气合成生物技术制乙醇（以下简称尾气乙醇）在全球燃料乙醇市场渗透率为 0.2%，中国为 3.6%。未来五年，全球及中国尾气乙醇复合年增长率均超过 35%。\n到 2029 年，即便在中国，尾气乙醇渗透率也仅为 11.2%，而粮食乙醇当年占比为 73.2%。可见，尽管尾气乙醇较粮食法成本低约 20%~30%，但在产出规模与效率上暂时难以与成熟工艺竞争。\n\n分析至此，我也可以“交作业”了。"
   },
   {
-    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#结论",
-    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#结论",
-    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
-    "section": "4 结论",
-    "text": "4 结论\n\nQQQ 回调分布与修复耗时规律：已修复样本中，浅幅回调（深度 &lt;5%）占 83.1%，低点至再创新高耗时中位数仅为 2.0 个交易日；深度进入 10%～20% 区间后，该中位数升至 36.0 个交易日。整体而言回调深度与修复时间呈较强正相关（皮尔逊相关系数 0.82），但深度超过 20% 后分化明显，既有约 50 个交易日修复的急跌快反样本，也有长达数百个交易日的熊市磨底样本。\n深度回调介入 TQQQ 的收益增厚与路径代价：在 8 次深度不低于 15% 的事件中，已修复样本持有至收复前高的 TQQQ 收益均值为 33.15%（6/7 次正收益），常规波动修复期增厚效果显著；但在 2021-11 至 2023-12 的长周期震荡中，实际收益较理论 3 倍日复利低 15.89% 且最终亏损（-11.25%），介入后最大浮亏深达 -72.00%，而 2020-02 周期的剧烈波动也大幅削薄了终点盈利。\n波动率收敛与路径特征对实战介入的启示：已修复周期在收复前高时 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 -24.5pp），但回落过程并非单调平滑——部分周期反弹中段仍有二次波动脉冲，长周期熊市则伴随多次波峰拉锯；而截至样本末日尚未修复的 2026-10 回调，自当前阶段低点以来 20 日移动波动率仍在高位抬升（+9.2pp），尚未出现明确的收敛拐点，且后续仍存在继续下探并刷新阶段低点的可能。"
+    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#参考资料",
+    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#参考资料",
+    "title": "首钢朗泽 IPO 分析",
+    "section": "4 参考资料",
+    "text": "4 参考资料\n首钢朗泽招股书"
   },
   {
     "objectID": "posts/2026-01-05-private-windows-rdp-with-tailscale/index.html",
@@ -413,41 +203,6 @@
     "text": "8 参考文献\n\nTailscale quickstart · Tailscale Docs\nAccess remote desktops using Windows RDP · Tailscale Docs\nTroubleshooting guide · Tailscale Docs"
   },
   {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "谭长德",
-    "section": "",
-    "text": "解释经济经营，软件开发，美味制作。"
-  },
-  {
-    "objectID": "about.html#研究兴趣",
-    "href": "about.html#研究兴趣",
-    "title": "谭长德",
-    "section": "",
-    "text": "解释经济经营，软件开发，美味制作。"
-  },
-  {
-    "objectID": "about.html#软件作品",
-    "href": "about.html#软件作品",
-    "title": "谭长德",
-    "section": "软件作品",
-    "text": "软件作品\n理杏仁 API 的 R 语言封装"
-  },
-  {
-    "objectID": "about.html#联系方式",
-    "href": "about.html#联系方式",
-    "title": "谭长德",
-    "section": "联系方式",
-    "text": "联系方式\nEmail: tanchangde@gmail.com\n博客: tanchangde.com\n现居: 海南海口、湖南衡阳"
-  },
-  {
-    "objectID": "subscribe.html",
-    "href": "subscribe.html",
-    "title": "谭长德",
-    "section": "",
-    "text": "你的邮箱 *\n          \n        \n        \n          \n          \n        \n        \n          \n        \n        \n          \n        \n      \n    \n  \n\n  \n  \n\n\n\n\n 回到顶部"
-  },
-  {
     "objectID": "posts/2024-02-04-reproducible-industry-research-report/index.html#初心动机",
     "href": "posts/2024-02-04-reproducible-industry-research-report/index.html#初心动机",
     "title": "可复现宏微观研究数据源 lixingr2",
@@ -474,104 +229,6 @@
     "title": "可复现宏微观研究数据源 lixingr2",
     "section": "4 用法提示",
     "text": "4 用法提示\nlixingr2 包封装的理杏仁 API 函数以 lxr_ 为前缀。除特别冗长外，函数名称基本取自 API 请求 URL 个性化后缀，并做适当缩写。如股票信息 API： https://open.lixinger.com/api/cn/company，对应函数名称则为 lxr_cn_com。\n个别复杂 API 参数文档，不在 R 包函数文档中赘述，请跳转对应理杏仁 API 文档查看。API 会以驼峰命名法返回参数相关错误提示，但lixingr2 仅接受对应下划线命名参数。lixingr2 会检查输入参数是否有效、必要参数是否缺失。\n理杏仁 API 文档标识为数组的参数，需以字符向量提供，函数将自行转换。\n比如，查询多家大陆上市公司基础信息，文档要求查询参数如下：\n{\n    \"token\": \"......\",\n    \"stockCodes\": [\n        \"300750\",\n        \"600519\"\n    ]\n}\n用 lixingr2 包，则需要这样写：\nlxr_cn_com_profile(\n  token = Sys.getenv(\"LIXINGR_TOKEN\"),\n  stock_codes = c(\"300750\", \"600519\")\n)"
-  },
-  {
-    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html",
-    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html",
-    "title": "可交易口径中美利差测算",
-    "section": "",
-    "text": "约翰·梅纳德·凯恩斯, 1883-1946"
-  },
-  {
-    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#计算口径",
-    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#计算口径",
-    "title": "可交易口径中美利差测算",
-    "section": "1 计算口径",
-    "text": "1 计算口径\n为与直接买美元短期资产收益可比，需用外汇掉期将汇率风险完全对冲。下文 \\(S\\)、\\(F\\) 均为 USD/CNH 报价方向。记：\n即期汇率：\\(S\\)\n远期汇率：\\(F\\)\n掉期点（pips）：\\(P\\)\n掉期点与价差的关系：\n\\[ P = (F - S) \\times 10000 \\implies F - S = \\frac{P}{10000} \\]\n我们选择一年期美元对人民币 C-Swap 定盘价，所以不需要额外年化掉期点。求掉期点占即期汇率百分比，需作如下转换：\n\\[\n\\frac{F-S}{S}\\\n= \\frac{\\frac{P}{10000}}{S}\n= \\frac{P}{S\\times 10000}\n\\]\n当结算货币是 USD，而资产货币是 RMB，且使用的点数来自 USD/CNH 这一报价方向时，计算“美元对冲后的等效回报”需要对掉期点占即期的百分比取相反数。\n中国利率债曲线最活跃在中长端，1 年期国债常“离线”、受供需与政策扭曲更大。1 年同业存单点位更能代表市场边际资金价格。因而用外汇掉期将汇率风险完全对冲后，1 年期人民币 AAA 级同业存单折算成“美元计价”的对冲后收益率（也可理解为等效美元收益率）公式为：\n\\[\n\\text{1 年期中债商业银行 AAA 级同业存单到期收益率}\n+\\left(0-\\frac{\\text{1 年期美元对人民币外汇掉期 C-Swap 定盘价}}{\\text{美元兑离岸人民币即期汇率} \\times 10000}\\right)\n\\]"
-  },
-  {
-    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#数据处理",
-    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#数据处理",
-    "title": "可交易口径中美利差测算",
-    "section": "2 数据处理",
-    "text": "2 数据处理\n近几年，美元兑离岸人民币与在岸人民币的即期汇率基本一致。鉴于可通过 API 获取在岸人民币汇率数据，下面的计算使用美元兑在岸人民币即期汇率。\n\nlibrary(vroom)\nlibrary(dplyr)\nlibrary(lixingr2)\nlibrary(lubridate)\nlibrary(tidyr)\n\nchina_aaa_corporate_deposit_1y_yield &lt;- lxr_macro_interest_rates(\n  token = Sys.getenv(\"LIXINGR_TOKEN\"),\n  area_code = \"cn\",\n  start_date = \"2020-01-01\",\n  end_date = \"2025-09-06\",\n  metrics_list = \"cdnaaa_y1\",\n  options = list(call_config = list(return_format = \"tibble\"))\n) |&gt;\n  mutate(date = date(ymd_hms(date))) |&gt;\n  select(date, cdnaaa_y1)\n\nusd_cny_c_swap_1y &lt;- vroom(\n  \"USD_CNY_C_Swap_定盘曲线_1Y.csv\",\n  delim = \",\",\n  col_types = \"Dcd\",\n  locale = locale(encoding = \"GB2312\")\n) |&gt;\n  select(\n    date = 日期,\n    usd_cny_swap_pips_1y = 掉期点_Pips\n  ) |&gt;\n  filter(date &gt;= \"2020-01-01\")\n\nusd_cny_fx_rates &lt;- lxr_macro_fx(\n  token = Sys.getenv(\"LIXINGR_TOKEN\"),\n  start_date = \"2020-01-01\",\n  end_date = \"2025-09-06\",\n  from_currency = \"USD\",\n  to_currency = \"CNY\",\n  options = list(call_config = list(return_format = \"tibble\"))\n) |&gt;\n  mutate(date = date(with_tz(ymd_hms(date), \"Asia/Shanghai\"))) |&gt;\n  select(date, usd_cny_close_price = close)\n\nus_treasury_1y_yield &lt;- lxr_macro_national_debt(\n  token = Sys.getenv(\"LIXINGR_TOKEN\"),\n  area_code = \"us\",\n  start_date = \"2020-01-01\",\n  end_date = \"2025-09-06\",\n  metrics_list = \"tcm_y1\",\n  options = list(call_config = list(return_format = \"tibble\"))\n) |&gt;\n  mutate(date = date(with_tz(ymd_hms(date), \"Asia/Shanghai\"))) |&gt;\n  select(date, us_tcm_y1 = tcm_y1)\n\nhedged_yield_data &lt;- china_aaa_corporate_deposit_1y_yield |&gt;\n  left_join(usd_cny_c_swap_1y, by = \"date\") |&gt;\n  left_join(usd_cny_fx_rates, by = \"date\") |&gt;\n  left_join(us_treasury_1y_yield, by = \"date\") |&gt;\n  drop_na() |&gt;\n  mutate(\n    hedged_china_yield_1y = cdnaaa_y1 +\n      (0 - usd_cny_swap_pips_1y / (usd_cny_close_price * 10000))\n  )"
-  },
-  {
-    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#可视化",
-    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#可视化",
-    "title": "可交易口径中美利差测算",
-    "section": "3 可视化",
-    "text": "3 可视化\n\nlibrary(echarts4r)\n\nhedged_yield_data |&gt;\n  e_charts(date) |&gt;\n  e_line(us_tcm_y1, name = \"美债 1 年期收益率\", symbolSize = 0) |&gt;\n  e_line(hedged_china_yield_1y, name = \"对冲后中国 1 年期收益率\", symbolSize = 0) |&gt;\n  e_title(\"中美对冲收益率对比\") |&gt;\n  e_tooltip(\n    trigger = \"axis\",\n    formatter = e_tooltip_pointer_formatter(\"percent\", digits = 2)\n  ) |&gt;\n  e_y_axis(formatter = e_axis_formatter(\"percent\")) |&gt;\n  e_legend(bottom = 0, itemGap = 20)"
-  },
-  {
-    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#注意事项",
-    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#注意事项",
-    "title": "可交易口径中美利差测算",
-    "section": "4 注意事项",
-    "text": "4 注意事项\n“C-Swap 定盘价”为掉期点。本文换算基于有担保利率平价（CIP）的近似，忽略跨币种基差、交易费用、保证金占用、日计数/复利方式差异、在岸/离岸市场差异等因素。Wind 中，同业存单到期收益率以百分比显示（例如 2.35 表示 2.35%），因而换算方式与本文不同。"
-  },
-  {
-    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#参考资料",
-    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#参考资料",
-    "title": "可交易口径中美利差测算",
-    "section": "5 参考资料",
-    "text": "5 参考资料\n\n关于股市风格和跨境流动性的关系\n中国债券信息网 –中债收益率\n外汇掉期曲线_外汇掉期C_Swap定盘曲线_中国货币网"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "",
-    "text": "在铺天盖地的车机互联叙事与参数狂欢中，购置汽车的真实需求经常被遗忘。汽车并非每隔两三年便可弃置的消费电子玩具，它是一套通过消耗能量来承载身体与生活辎重完成空间位移的重型机电系统。\n当你将评判标尺拉长至整整十年，一切浮夸的外在附着物都会随时间剥落。最终主导家庭财务健康与出行质量的，唯有客观的物理学规律、机械抗老化极限以及生命周期总拥有成本（Total Cost of Ownership, TCO）。"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关键约束",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关键约束",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "1 关键约束",
-    "text": "1 关键约束\n耐用消费品的购置上限，通常为一倍家庭年可支配收入。汽车在购入挂牌的瞬间便开启了单向折旧。若购车支出突破家庭年收入一倍，车主实质上是在将未来数年的劳动剩余抵押给一个快速贬值的机电系统，由此引发的资金机会成本、高额全险与折旧摩擦，将侵蚀家庭抵御系统性风险的能力；若预算低于 0.5 倍，则可能被迫在被动安全架构、关键主被动避险配置以及长周期机械耐用度上做出重大妥协。\n这一预算还必须承载以下现实约束： 1. 十年时间长河：以年均一万五千公里计，全生命周期累计行驶十五万公里。 2. 特殊的热带海岛：这里的公路养路规费被完全摊入汽油零售价中，九十二号汽油常年逼近每升十元大关1；这里常年高温多雨，夏日炎炎，白天出行需要无休止的车内制冷，而台风季暴雨倾盆，城市道路时常沦为泽国；这里孤悬海外，长假离岛严重依赖琼州海峡的客滚轮渡。 3. 复合的生活图景：城市早晚高峰的走走停停占据八成以上的里程；每年还必须支撑两次单程破千公里、穿越海峡往返长沙的长途自驾。\n在这组约束下，市面上看似繁复的技术路线开始呈现出清晰的优劣分野。"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#纯燃油与纯电动的现实破绽",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#纯燃油与纯电动的现实破绽",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "2 纯燃油与纯电动的现实破绽",
-    "text": "2 纯燃油与纯电动的现实破绽\n从能量转化与资产折旧的角度审视两极，纯燃油车与纯电动车在海口的地理与气候约束中都存在难以回避的原生缺陷。\n纯燃油车在此地是一场持续的热力学惩罚。 内燃机天生厌恶走走停停。在红灯密布的市区与低速蠕行中，传统发动机的热效率往往暴跌至两成以下。更严峻的是海口盛夏对冷气的无休止索取：无论是接送家人的漫长等待，还是夜市摆摊时的车内歇息，燃油车必须依靠发动机曲轴皮带强行拖拽机械压缩机。这不仅意味着积碳滋生与驾驶舱内恼人的怠速震颤，更意味着近十元一升的高价汽油，在一次次原地怠速中白白烧掉。十年十五万公里下来，单单喂给一台紧凑型燃油 SUV 的油费便高达十一万五千元上下，几近等同于车辆本身的购入价值。选择纯燃油，等于在买入的第一天就签署了一份长期遭受高油耗盘剥的契约。\n纯电动车则许诺了廉价的电费，却在暗中布下了资产安全与系统脆弱性的暗礁。 纯电车型最沉重的物理部件——数十度电的高压动力电池包，无一例外悬挂在底盘最下沿。在台风过境、暴雨淹城的海口，这一布局不啻为悬在车主头顶的达摩克利斯之剑。底盘密封胶条的自然老化、不可见的飞石磕碰、高压插件在浑浊积水中的绝缘风险，任何防护破损都能轻易让整车在深水中抛锚报废。\n更为严峻的隐患潜藏在十年周期的末端：\n\n垄断性维修与电池悬崖：动力电池的物理衰减是不可逆的电化学规律。当下纯电后市场缺乏充分竞争的第三方配件生态，一旦发生磕碰、涉水或车辆脱离质保范围，官方换电报价动辄占到整车残值大半。\n高昂保费摩擦：一体化压铸车身与昂贵三电的定损逻辑，促使保险精算师向纯电车型征收高出传统油车三成以上的商业险保费。\n过海物流瓶颈：琼州海峡客滚轮渡出于严苛的消防安全规定，长期对新能源车实施极低的装载配额限制。在长假出岛节点，纯电车主往往要在暴晒下苦等数十小时抢票登船。\n\n纯电车所谓的“每公里几分钱”，不过是将细水长流的油费，提前折算成了高昂的保险支出、跌落谷底的残值折旧以及不可预知的涉水与渡海焦虑。"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#插混增程与国产油混的现实代价",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#插混增程与国产油混的现实代价",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "3 插混、增程与国产油混的现实代价",
-    "text": "3 插混、增程与国产油混的现实代价\n既然纯油与纯电皆非良选，那么插电混动（PHEV）、增程式（EREV）以及国产油电混动（HEV）能否破局？答案是部分破局：近两年国产 HEV 的机械复杂度正在快速收敛，单挡化几乎与换代同步完成；真正没跟上节奏的，是十年尺度上的验证周期。\n插电式混动与增程式电动车试图调和一切矛盾，可这套调和本身要先付学费。依赖外部商业快充桩，算上电费与服务费，补能成本的优势会被大幅摊薄；而一旦长期把它当燃油车开，那块二三百公斤的动力电池便成了整车无法卸载的负担——小排量发动机本就在城市路况下吃力，还要拖着它爬坡起步。\n违背系统工程常理的是热力学系统的熵增规律：你同时拥有一套包含油路、水路、机油、点火与排气的内燃机系统，以及一套包含大电池、驱动电机、车载充电机与高压逆变器的高压电驱系统。两套动力总成挤在同一副底盘内，随着车龄迈向第七年乃至第十年，密封圈老化、油液渗漏、电子元件偶发故障与大电池的活性衰退相互交织，其整体失效概率呈指数级上升。\n在无需外接充电的油电混动（HEV）阵营内部，工程师们走向了截然不同的分岔路。吉利星越L i-HEV 智擎代表了中国工程团队在综合产品力上的最新答卷：一台热效率 48.41% 的 1.5TD 四缸混动专用发动机、一台峰值 175 kW 的驱动电机、一套单挡 DHT 混动变速箱，官方零百加速约 8.3 秒，WLTC 综合油耗 4.75 L/100km2。两吨半的车身配上不设限的屏幕与座椅用件，性价比确实无可挑剔。\n这条路线本身，就是对“复杂度冗余”的一次自我纠偏。上一代星越L 仍用 3 挡 DHT Pro，把双行星齿轮排、双离合器与双制动器压进一个 354 mm 长的铝壳；这一代吉利主动退回单挡，官方口径是“电驱主导”——电机包揽低速与中低速，发动机只在高速巡航与急加速时以固定齿比并联直驱3。\n公允地说，单挡在通勤工况下甚至更优：直驱只发生在高速稳定巡航，固定齿比反而让发动机转速稳稳落在一个窄带里，避免了多挡方案在每次加速超车时都要重新对齿、重新分配转矩的代价。真正的问题不在机械，而在时间。丰田的 THS 有二十余年、千万台级的保有量背书，但那验证的是发动机高频启停与行星排传动的耐久性——恰恰是混动独有、也最难被后来者绕开的一段；这台 i-HEV 的短板则在另一侧：1.5TD 四缸是刚换上的，装车不过一两年，市面上还没有可供你参考的十年里程样本。当然也不能反向推导——丰田在纯电大电池与高功率电机上的积累，远不如吉利这类造车新势力，那部分耐操数据它并不比同行多。你真正要衡量的，是接下来十五万公里会经历什么：是启停与行星齿轮排已被反复验证过的系统，还是一台样貌全新、样本只有一两年的系统。\n至于本田的第四代 e:HEV，虽然凭借高功率电机提供了极具质感的起步电感，并通过加入高低速双挡直驱离合器改善了高速巡航的能耗表现4，但十五万总预算这个价位内，你极难将一辆配置合宜的油混 CR-V 或皓影开回家中。"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关于大彩电内饰的反思",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关于大彩电内饰的反思",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "4 关于“大彩电”内饰的反思",
-    "text": "4 关于“大彩电”内饰的反思\n在评估当下诸多新势力与国产品牌车型时，一个愈发普遍却极少被严肃反思的设计弊端，是座舱内对“巨型联屏与副驾大彩电”近乎偏执的堆砌。\n汽车驾驶是一项高度依赖视觉通道、并在潜意识中维持前庭平衡与肌肉本体感受的高危任务。在漆黑的深夜，抑或在暴雨倾盆、能见度急剧下降的工况下，驾驶员最需要的是清晰的外界视野、柔和且不侵入视线的核心行车读数，以及依靠肌肉记忆一触即达的实体控制按键。\n然而，许多现代座舱却将发光的液晶面板粗暴地铺满整个前排视野。这种为了在展厅中营造廉价“科技感”的做法，本质上是对驾驶安全的漠视： 1. 暗适应破坏：多余的屏幕在挡风玻璃和侧窗上投射出挥之不去的刺眼倒影，持续散发的高饱和度蓝光在物理层面上破坏了人眼的暗适应能力，强行争夺驾驶员大脑皮层的前额叶注意力。 2. 触觉界面的退化：原本凭借触觉记忆半秒钟就能盲操完成的空调风向调节或前窗除雾，被强行隐藏在多级甚至偶尔卡顿的车机菜单之中。车企用低成本的触摸总成替代了昂贵的高精度机械阻尼旋钮与微动开关，却将其粉饰为未来的潮流。\n在长达十年的相处岁月中，这种喧宾夺主的电子装置不仅会面临屏幕老化发黄、触控失灵与车机算力落伍的尴尬，更在每一次夜间行车时，将驾驶员的感官神经置于不必要的疲惫之中。"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#丰田第五代-ths-的物理学闭环",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#丰田第五代-ths-的物理学闭环",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "5 丰田第五代 THS 的物理学闭环",
-    "text": "5 丰田第五代 THS 的物理学闭环\n在剥离了妥协与过度设计的选项之后，推演最终指向了丰田第五代智能电混双擎（以第六代 RAV4 荣放 / 全新威兰达 2.0L 双擎版为主体）。\n这并非出于对老旧品牌的盲目遵从，而是因为丰田在二十余年的工程迭代中打磨出的这套系统，在物理本质上以极低的机械复杂度达成了极高的能量鲁棒性——下面这一节，就是把它拆开来算的结论。\n\n5.1 零换挡磨损的机械构型\nTHS 系统的机电耦合核心（Transaxle）内部，没有传统变速箱的换挡齿轮与挡位，没有容易在十年岁月中打滑烧蚀的多片摩擦式换挡离合器，没有承担锁止任务的制动带，也没有成排的电液控制阀板。\n它仅仅依赖一组精密的单排行星齿轮，即功率分流装置（Power Split Device）：齿圈接驱动电机（MG2），太阳齿轮接发电机（MG1），行星架则同时咬合内燃机与输出轴。发动机转速被这组齿轮的机械运动学硬性约束在一个近乎恒定的水平，多出来的转速差由太阳齿轮与齿圈分别送进两台电机消化——需要提速时，MG2 拉高齿圈转速，输出端随之加速；功率出现盈余时，MG1 提高太阳齿轮转速，把发动机的机械能转成电能收进电池。\n因此，速比的变化是机械结构与电机控制共同作用的结果，而被电机转矩连续调节的，是功率如何在发动机、MG1 与 MG2 之间分配，而不是转速本身。这套机构不存在需要反复换挡的摩擦副，其核心齿轮与轴承的寿命确实更接近钢材自身的疲劳极限，而非某个离合摩擦片的使用极限。\n不过，THS 并不意味着全车零摩擦。它的电源切换装置（PSM）通过一台电机与蜗轮蜗杆机构，把太阳齿轮直接锁定在壳体上以实现“发动机直驱”，这中间存在一次真实的多片离合器接合动作；第四代 THS 起，MG1 内部还集成了纯电行驶时断开发动机的隔离离合器。它们是这套系统里仅有的两处摩擦元件——前者只在发动机直驱时介入，后者只在纯电行驶时介入，都不必像换挡离合器那样在一趟行程里被反复驱动。“极其有限”不等于“为零”。事实上，丰田开发第五代 2.0L 变速箱时，正是把这类摩擦副的温升控制与可靠性极限当作量化课题来攻关的：差速器壳体上的力矩载荷与零件间隙如何决定温升、如何反推出可靠的设计边界，正是那篇开发论文的主要内容5。\n\n\n5.2 精准克制的三电哲学\n第五代 THS 搭载了一块容量仅约 1.1 kWh 的风冷三元锂电池，官方质保 8 年或 20 万公里。正是这块在某些营销视角下被讥讽为“小气”的电池，在实际生活中扮演着关键角色：\n\n零电池悬崖：它采用极度保守的浅充浅放电控策略，即使十年后发生轻微衰减，整块电池的更换成本在成熟的后市场流通体系中也仅需数千元，且附带长周期的官方电池质保；\n低廉的使用成本：它在法规上仍归入燃油乘用车，享受不到新能源牌照与免征车辆购置税的待遇，保费也按燃油车标准计算；全球数千万台的装车基数，确保了珠三角及全国后市场第三方配件生态的极度繁荣；\n高压电驱动变频空调：这是海口生活最惬意的部分。傍晚在海边夜市收摊后，车辆挂入 P 挡开启空调，动力电池在静默中驱动变频压缩机输出冷气。唯有在电量偏低时，发动机才会在极低震动中自动点火运转一两分钟为电池补电，随即再次熄火隐入黑夜。没有积碳风险，没有燃油车怠速的黑烟与抖动，也没有纯电车电量告急的焦虑。\n\n\n\n5.3 恶劣环境的从容冗余\n得益于近两百毫米的空载离地间隙，以及底盘下方绝无大面积动力电池包的机械布局，RAV4 / 威兰达在面对海口暴雨台风漫过路沿的水淹路况时，展现出了纯电车型难以企及的涉水容错率。\n而在一年两次单程千公里的跨海长途中，这台车的续航账本需要分两种口径来看。约 55 升的油箱按官方 WLTC 4.59 L/100km 折算，满油续航可达约 1200 公里；但真正跑起来，高速巡航实测约 6.0 L/100km，满油里程约 900 公里6——单程千公里的跨海长途，你仍需中途补一次油。即便如此，这仍与纯电的补能逻辑截然不同：五分钟加满便继续上路，不必在服务区排队抢桩。而在琼州海峡客滚码头，你同样能与普通燃油车一视同仁地平权登船，无需在烈日下为极其匮乏的新能源配额排队煎熬。\n\n\n5.4 扎实的财务回报模型\n在海口九点七元每升的油价杠杆下，2.0L 第五代双擎相较于 2.0L 燃油版，官方 WLTC 口径下的油耗差值为 2.06 升（6.65 对 4.59）7；若按海口夏季拥堵、持续开空调的实际工况估算，差值大致落在 2.0 至 2.3 升之间。取 2.2 升作为偏保守的取值：\n在十年的周期中，这将直接转化成一笔清晰的账本：\n\\[\\text{10 年燃油现金节省} = 1500 \\times 2.2\\text{ L} \\times 9.70\\text{ 元/升} \\approx \\mathbf{32,010\\text{ 元}}\\]\n以厂商指导价同配置口径粗略估算，2.0L 双擎版相较燃油版的购车溢价约 0.8 万元；若按终端优惠后行情，两者价差会被进一步放大。这里取 0.8 万至 1.5 万元作为溢价区间，建立静态回本方程：\n\\[\\text{平衡里程} = \\frac{8{,}000 \\sim 15{,}000\\text{ 元}}{\\frac{2.2\\text{ L}}{100\\text{ km}} \\times 9.70\\text{ 元/升}} \\approx \\mathbf{3.7\\text{ 万} \\sim 7.0\\text{ 万 公里}}\\]\n这意味着仅需行驶三万七千至七万公里（约两年半至四年半时间），省下的油费便能彻底填平购车差价。随后的五年半到七年半里，这辆车将持续带来约 1.7 万至 2.4 万元的纯现金流结余，以及由于电机动能回收反拖而带来的“十年几乎免换刹车片”的隐性易损件红利。\n目前终端市场中，RAV4 荣放与威兰达的 2.0L 双擎主力配置，在各类补贴叠加后，其全包落地价已能稳稳收敛在十五万元之内8。"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#感官最终校验",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#感官最终校验",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "6 感官最终校验",
-    "text": "6 感官最终校验\n所有的工程图纸、物理定律与财务精算，已经完成了理性的铺垫。它们为你精准锁定了唯一的候选靶心。但最终的裁决权，必须交还给你的神经系统与肉体感官。\n试驾一辆丰田第五代 THS 车型，绝不是去展厅里数屏幕的尺寸或把玩语音唤醒词，而是要带着极其明确的目的，用你的双手、双脚与内耳前庭去验证以下四个物理接触点：\n\n油门开度与轮端加速度的线性映射：将车驶入市区道路，在 0–60 km/h 的中低速区间频繁开闭油门。感受换装新一代电机与锂电池组后，动力响应是否如预期般平顺无缝；去体会没有传统变速箱离合换挡顿挫的连续动力流，是否契合你对日常代步的感知预期。\n高负荷加速时的声学容忍度：在安全道路上将油门踩到底，将车速拉升至 80 km/h 以上。仔细倾听发动机被行星齿轮固定在高热效率区间时的运转声浪。丰田的自然吸气内燃机在高转速下谈不上悦耳动听，你需要亲身确认这种客观存在的声线是否在你的心理舒适阈值之内。\n视觉洁净度与盲操安全感：坐在主驾席上，调整好坐姿，确认前风挡与 A 柱三角窗的通透视野；在动态行车过程中尝试不低头、单手盲操中控台上的实体空调旋钮与驾驶模式按键。体会这种无需转移视线的确定感，与那些逼迫你在多级触摸菜单里翻找功能的座舱相比，究竟哪一种才是你愿意托付十年的出行伴侣。\n底盘悬挂对破损路面的滤震质感：特意驶过减速带或坑洼修补路面，感受 TNGA 架构下低重心底盘的循迹性与衬套滤震表现。它或许没有某些越级架构的厚重感，但你需要确认它能否为你和家人提供一种没有细碎颠簸、扎实而不松散的乘坐质感。\n\n当你在明晃晃的日光下握住方向盘，感受着出风口瞬间涌出的强劲冷气，看着仪表盘上波澜不惊的低油耗读数，再回望那块没有花哨光影打扰的通透中控台时，你会真切地意识到：最好的工业品从来不是各种炫目技术的加法狂欢，而是在彻底洞悉了环境与生活的真相之后，用极致的克制与至简的结构，帮你把日子过好。"
-  },
-  {
-    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#footnotes",
-    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#footnotes",
-    "title": "穿透折旧与浮华的家庭车选型",
-    "section": "脚注",
-    "text": "脚注\n\n\n海南省实行公路通行附加费改革，全省高速公路免设收费站，相关规费直接摊入汽油零售价中，导致海口历年 92# 汽油价格常年居于全国首位（维持在 9.5~9.8 元/升区间）。↩︎\n吉利星越L i-HEV 智擎（2026 款）官方动力总成参数：1.5TD 四缸混动专用涡轮增压发动机（热效率 48.41%，最大功率 120 kW / 255 N·m），驱动电机峰值 175 kW / 262 N·m，P1+P3 双电机 + 单挡 DHT + 雷霆 11 合 1 电驱，官方零百加速约 8.3 秒、WLTC 综合油耗 4.75 L/100km。↩︎\n吉利 3 挡 DHT Pro 混动变速箱结构解析：双行星齿轮排 + C0/C3 双离合器 + B1/B2 双制动器 + 液压控制模块，箱体轴向长度 354 mm、整重约 120 kg。↩︎\nHonda Global, Evolution of the e:HEV Powertrain（global.honda/en/tech/Honda_eHEV_next_generation/）；东风本田《CR-V 混动版快速指南》“第四代 i-MMD”章节。第四代 e:HEV 在 e:CVT 的发动机直驱模式中增设高、低两挡（速比 1.41 / 0.91）：低速直驱速域下探至约 40 km/h 以下，高速挡覆盖 100–193 km/h，用以同时兼顾中低速再加速与高速巡航油耗。↩︎\nMori N., Hiura Y., Matsumura M., Shiozaki K., “Development of a New Hybrid Transaxle for 2.0L Class Vehicles”, CTI Symposium 2018 Proceedings, Springer Vieweg, pp. 274–281, DOI: 10.1007/978-3-662-58866-6_22. 该论文对应第五代 THS 的 2.0L 级变速箱（P711），核心工作是定量厘清差速器壳体摩擦部位中”力矩载荷”与”零件间隙”对温升的影响，并以可靠性极限试验反推出可靠的设计条件。↩︎\n2026 款 RAV4 荣放全系油箱容积约 55 升（厂商公布值，具体以实际车型为准）。文中满油续航分别按官方 WLTC 4.59 L/100km（约 1200 公里）与车主高速实测约 6.0 L/100km（约 900 公里）折算。↩︎\n油耗数据对照（2026 款 RAV4 荣放，作者整理，非官方数据）：2.0L 自然吸气燃油版（M20D，126 kW，CVT）官方 WLTC 综合油耗 6.65 L/100km，实测约 7.2 L/100km，车主日常通勤含空调的实测区间约 6.3~8.6 L/100km；2.0L 双擎版官方 WLTC 4.59 L/100km，城市实测约 4.2~5.2 L/100km，高速实测约 6.0 L/100km。文中 2.2 L/100km 的差值系海口夏季拥堵工况下的偏保守估算。需注意不同来源对 2026 款燃油版 WLTC 另有 6.27 L/100km 的口径，购车前建议以小熊油耗等平台的同款车主实测数据复核。↩︎\n作者依据厂商公开指导价与公开终端行情整理的估算（非官方数据）：一汽丰田 RAV4 荣放 2026 款 2.0L 双擎两驱精英版 / 豪华版指导价 16.98 / 18.78 万元，同为豪华版的 2.0L 燃油版为 17.98 万元，即同配置口径下双擎溢价约 0.8 万元；全系指导价区间为 16.98~22.88 万元。终端优惠幅度因车型与时段而异，优惠后两者价差可能明显大于指导价口径。文中 15 万元落地价与溢价区间均为粗略估算，实时价格请以当地 4S 店报价为准。↩︎"
   },
   {
     "objectID": "posts/2026-03-13-feisu/index.html",
@@ -700,41 +357,6 @@
     "text": "10 安装后任务\n请参考 Tableau 官方文档，按需实施。"
   },
   {
-    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html",
-    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html",
-    "title": "首钢朗泽 IPO 分析",
-    "section": "",
-    "text": "重要免责声明\n\n\n\n本文所述观点仅代表个人研究心得，不构成任何形式的投资建议。"
-  },
-  {
-    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#观点",
-    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#观点",
-    "title": "首钢朗泽 IPO 分析",
-    "section": "1 观点",
-    "text": "1 观点\n不具备申购价值。本次 IPO 更像是“交作业”而非“交作品”，主要目的是保上市。行业参与者的经营效率和盈利能力仍有待观察。"
-  },
-  {
-    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#发行面",
-    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#发行面",
-    "title": "首钢朗泽 IPO 分析",
-    "section": "2 发行面",
-    "text": "2 发行面\n估值 55~71 亿港元，发行比例为 5.3%。按招股价区间中位数计算，本次发售所得款项净额为 2.8 亿港元。或许是担心募资过多，影响港股流动性及共同富裕。招股价区间为 14.5~18.88 港元，上限较下限高 29.6%，区间跨度较大。保荐人为国泰君安，参与项目首日涨跌参半，结果如同抛硬币。无基石投资者，考虑到募资规模及当前港股流动性，也没必要。\n回拨安排：\n\n\n\n\n\n\n\n\n香港公开认购倍数\n回拨后香港公开占全球发售初步可认购比例\n\n\n\n\nX&lt;15\n10%\n\n\n15≤X＜50\n30%\n\n\n50≤X＜100\n40%\n\n\nX≥100\n50%"
-  },
-  {
-    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#行业地图",
-    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#行业地图",
-    "title": "首钢朗泽 IPO 分析",
-    "section": "3 行业地图",
-    "text": "3 行业地图\n\nCCUS（碳捕集、利用及封存）是指从工业过程、能源利用或大气中捕集碳排放，使其能够直接利用、转化或注入地层，从而实现碳减排的过程。\n\n\n3.1 价值链定位\n上游：碳排放来源，如炼油、冶金及钢铁等高浓度含碳尾气行业。中游：捕集、运输及利用。下游：碳产品消费，如石化、动物饲料企业。首钢朗泽覆盖了价值链的核心环节，利用管道就近获取关联企业的含碳尾气，并具备将碳产品商业化的能力。\n\n\n3.2 赛道规模与增速\n行业仍处于早期阶段，产值规模数据有限。以新增项目数量计，预计全球 CCUS 行业未来五年复合年增长率为 10%，中国同期增速约为 17.8%。2024 年中国项目数量预计为 26 个，占全球 12.6%；预计到 2028 年，中国项目数量占比将提升至 15.7%。\n主要产品乙醇可进入燃料乙醇市场。2024 年，工业尾气合成生物技术制乙醇（以下简称尾气乙醇）在全球燃料乙醇市场渗透率为 0.2%，中国为 3.6%。未来五年，全球及中国尾气乙醇复合年增长率均超过 35%。\n到 2029 年，即便在中国，尾气乙醇渗透率也仅为 11.2%，而粮食乙醇当年占比为 73.2%。可见，尽管尾气乙醇较粮食法成本低约 20%~30%，但在产出规模与效率上暂时难以与成熟工艺竞争。\n\n分析至此，我也可以“交作业”了。"
-  },
-  {
-    "objectID": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#参考资料",
-    "href": "posts/2025-07-01-beijing-shougang-lanzatech/index.html#参考资料",
-    "title": "首钢朗泽 IPO 分析",
-    "section": "4 参考资料",
-    "text": "4 参考资料\n首钢朗泽招股书"
-  },
-  {
     "objectID": "posts/2026-04-14-sigenergy/index.html",
     "href": "posts/2026-04-14-sigenergy/index.html",
     "title": "思格新能源 IPO 备忘",
@@ -777,24 +399,409 @@
     "text": "5 总结\n思格是那种“人比报表更重要”的公司。短期看，市场会反复交易华为阴影、现金流压力和产品单一；中期看，如果订单兑现、现金流修复、产品矩阵展开，估值还有上修可能。"
   },
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "谭长德",
-    "section": "",
-    "text": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测\n\n\n\n投研笔记\n\n\n\n\n基于 2013—2026 年 QQQ/TQQQ 日线，统计回调深度与修复耗时，并回测首次触及 −15% 后买入 TQQQ 的收益、最大浮亏与 20 日年化波动率路径。\n\n\n\n\n\n\n2026/12/01\n\n20 分钟\n\n\n\n\n\n\n\n\n\n\n\n穿透折旧与浮华的家庭车选型\n\n\n\n\n\n\n\n\n\n\n2026/10/10\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n思格新能源 IPO 备忘\n\n\n\n投研笔记\n\n\n\n\n忠于领导还是忠于企业，是劳动者心智与企业治理水平的分水岭。\n\n\n\n\n\n\n2026/04/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n飞速创新 IPO 投资简报\n\n\n\n投研笔记\n\n\n\n\n一家业务扎实、增长可见的细分赛道成长股，IPO 申购有一定博弈价值；但受限于小市值、弱护城河，不具备中长期配置吸引力。\n\n\n\n\n\n\n2026/03/13\n\n5 分钟\n\n\n\n\n\n\n\n\n\n\n\n零食量贩龙头鸣鸣很忙\n\n\n\n投研笔记\n\n\n\n\n依托供应链重构实现极致性价比，通过数字化赋能的加盟体系，赚高周转卖白菜的钱。\n\n\n\n\n\n\n2026/01/17\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n你的名字\n\n\n\n生活随笔\n\n\n\n\n你的光芒，照亮星河。\n\n\n\n\n\n\n2026/01/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n把台式机装进笔记本\n\n\n\n共生智能\n\n\n\n\n你慵懒地靠在沙滩上，膝上放着轻便的 MacBook。只需点开 Dock 栏上的 Windows App，那台远在住所且性能强悍的 Windows 主机瞬间就在你的 Retina 屏幕上苏醒了。\n\n\n\n\n\n\n2026/01/05\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n编程世界溺水自救指南\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2026/01/02\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n可交易口径中美利差测算\n\n\n\n投研笔记\n\n\n\n\n人最难摆脱的是屁股\n\n\n\n\n\n\n2025/09/07\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n首钢朗泽 IPO 分析\n\n\n\n投研笔记\n\n\n\n\n碳捕集、利用及封存行业具有重要社会意义，但目前仍处于早期阶段，核心驱动力来自自上而下的政策要求，而非市场需求。\n\n\n\n\n\n\n2025/07/01\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\nTableau Server 快速部署\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2025/06/08\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n可复现宏微观研究数据源 lixingr2\n\n\n\n共生智能\n\n\n\n\n一处写就，多处成就。\n\n\n\n\n\n\n2024/02/04\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n逆风起航，直看山河——顺丰控股\n\n\n\n投研笔记\n\n\n\n\n顺丰控股，是投资国内快递物流行业绕不开的企业。\n\n\n\n\n\n\n2023/06/20\n\n12 分钟\n\n\n\n\n\n\n\n\n\n\n\n清蒸小龙虾\n\n\n\n生活随笔\n\n\n\n\n\n\n\n\n\n\n\n2020/05/01\n\n1 分钟\n\n\n\n\n无匹配项\n\n  \n\n 回到顶部"
+    "objectID": "posts/2023-06-20-sf-express/index.html#企业简介",
+    "href": "posts/2023-06-20-sf-express/index.html#企业简介",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "3.1 企业简介",
+    "text": "3.1 企业简介\n顺丰，是国内领先的综合物流服务商、全球第四大快递公司。公司致力于成为独立第三方行业解决方案的数据科技服务公司，以领先的技术赋能客户，为客户提供涵盖多行业、多场景、智能化、一体化的智慧供应链解决方案。如仓储管理、销售预測、大数据分析、金融管理等。\n公司的物流产品主要包含：时效快递、经济快递、同城配送、仓储服务、国际快递等多种快递服务，物流普运、重货快运等重货运输服务，以及为食品和医药领域的客户提供冷链运输服务。此外，还提供保价、代收货款等增值服务，以满足客户个性化需求。\n[1][2]\n\n\n\n招股书词云"
   },
   {
-    "objectID": "columns/hybrid.html",
-    "href": "columns/hybrid.html",
+    "objectID": "posts/2023-06-20-sf-express/index.html#发展历史",
+    "href": "posts/2023-06-20-sf-express/index.html#发展历史",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "3.2 发展历史",
+    "text": "3.2 发展历史\n\n1993 年公司在广东注册成立[3]（90 年代以来，香港制造业主要内迁至珠三角，但与香港这一离岸生产的支援服务中心文书往来需求旺盛）\n1996-1997 首创收派计提模式[4]（充分调动创收端积极性，很多收派员给主管都不当）\n2002 年完成加盟向直营转型[5]（控制质量，重塑品牌，定位高端时效快递）\n2003 年成为国内第一家全货运专机民营快递商，开始建设信息化系统（SARS 爆发，抄底客机腹仓资源，网购兴起[6]）\n2005 年自主研发红外线扫描器，推出顺丰第一代巴枪[4]（巴强+二维码是顺丰数字化的信源基石）\n2009 顺丰科技成立，实现科技转型重要布局[4]\n2009 年顺丰航空正式获准运营，开始拥有第一架自有货机（在时效上甩开同行）\n2010 年开始在海外铺设快递网点[7]（跨境电商进入平台时代）\n2012 年顺丰优选成功上线，涉足电商行业[8]（10 年，顺丰E商圈，嘿客，12 年高端礼品平台”尊礼会”，多次尝试跨界自营商流失败）\n2013 年首次引入外部资本投资[9]（为转型综合物流服务的筹备弹药）\n2013 年 10 月丰以 6 折的定价揽收电商快递，跟通达系打价格战，但以直营打低价产品，成本太高，导致 2014 年盈利大幅下滑，不得不暂停。\n2015 年 6 月顺丰联合四家快递物流公司，共同投资创建丰巢科技。致力于提供末端物流 交付解决方案。[10]\n2016 年宣告借壳上市登陆资本市场[11]（再次融资，并获得融资平台）\n2013-2016 推出快运、冷运、医药、同城急送、物流无人机等服务[4]（开启多元化物流服务发展模式）\n2017年与联合包裹在香港成立的合资公司[12]（借力同行顺应跨境电商发展）\n2018年顺丰香港收购 DHL 中国内地、香港及澳门供应链业务[13]（整合高质量的供应链物流资产，降低探索学习成本，在短时间内获得重要的战略能力）\n2019 年 5 月，用时效件的闲置产能做了个产品叫「特惠电商件」成本降到 5-8 元\n2020 年，顺丰介入加盟模式，另起一张网做电商件等经济型快递的物流网络——丰网\n2021 年 5 月 17 日，顺丰房地产信托投资基金在香港联合交易所有限公司主板上市\n2021 年，收购嘉里物流 51.8% 股份。（进一步提升一体化综合物流解决方案能力）\n2021 年 12 月 14 日，控股子公司顺丰同城在香港联交所主板挂牌上市\n2022 年顺丰参与投资建设的专业货运枢纽机场鄂州花湖机场试飞成功[14]（中国孟菲斯）\n2023 顺丰控股的下属控股子公司深圳市丰网控股有限公司与深圳极兔供应链有限公司签署了股权转让协议，丰网控股计划以 11.83 亿元转让深圳市丰网信息技术有限公司的100%股权。[15]"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#卖什么",
+    "href": "posts/2023-06-20-sf-express/index.html#卖什么",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "4.1 卖什么",
+    "text": "4.1 卖什么\n据 2022 年报，公司业务发展情况如下：\n\nvroom(\"sf_express_product.tsv\") %&gt;% \n    flextable() %&gt;% \n    merge_v(j = ~ 业务群 + 业务板块 + 客群与定位) %&gt;% \n    set_table_properties(width = 1, layout = \"autofit\") %&gt;%\n    theme_vanilla()\n\nRows: 24 Columns: 4\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \"\\t\"\nchr (4): 业务群, 业务板块, 客群与定位, 说明\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\n\n业务群业务板块客群与定位说明速运物流时效快递主要面向个人、企业、商家等，提供时效性强、速度领先的高品质门到门寄递服务根据寄递流向与距离，可实现当日达、次晨达、次日达等快递全程时限行业第一（国家邮政局2021年快递时限测试）经济快递主要面向电商平台、电商商家，提供性价比高、品质保障的配送服务“顺丰速运”直营网络服务高要求客群，门到门配送“丰网速运”加盟网络服务下沉电商市场，定价更优惠仓储及仓配一体服务，满足多种类型仓储需求，提供全国分仓、智慧云仓及仓配一体服务快运主要面向生产制造、商业流通领域有大件配送、批量运输需求的客户航空大件：基于客制化需求，提供定制化大件航空运输服务，最快8-16小时送达陆运大件：B2C电商大包裹，B2B门店调拨/大票零担/整车运输大件仓配、搬家、店配、送装一体等场景化延伸服务快运 “顺丰快运”直营网络服务中高端客群，“顺心捷达〞加盟网络服务下沉市场。冷运及医药主要面向时令生鲜食品、冷冻食品、医药产业三大领域的客户生鲜寄递：将全国超4,000种农产品从产地直达配送至消费者食品冷运：提供多温区冷仓、零担/专车运输，及配送到店、到消费者的高标准全程温控冷链服务医药物流：服务医药产业全链条，实现-80°C到25°C多温区控制及运输，提供GSP认证的医药冷仓服务同城急送主要面向餐饮门店、零售/电商商家、个人及企业提供即时物流配送服务提供To B的尊享、特惠及增值服务提供To c的帮取、帮送、帮买、帮办产品体系全城平均1小时即时配送服务供应链及国际国际快递主要面向国内及海外制造企业、贸易企业、跨境电商以及消费者，提供国际快递、海外本土快递、 跨境电商包裹及海外仓服务国际快递：满足跨境紧急寄递需求的高时效的标准服务，含高品质的国际标快及经济型的国际特惠产品国际电商：满足跨境电商需求的高性价比的经济型服务，含高效的国际电商专递和品质型国际小包海外本士快递：服务覆盖泰国、越南、马来西亚、柬埔寨、印尼等东南亚国家。国际货运及代理主要面向客户提供空运、海运、铁运、陆运及多式联运的货运解决方案空运：提供从出发点提货、多重整合、清关、交付至终端客户的空运服务；海运：提供包括各类型传统货运、整箱承运及拼箱承运的海运服务；陆路货运：提供贯通欧亚的，创新及具经济效益的陆运、铁运服务。供应链主要面向各类行业客户，提供国内及国际端到端供应链解决方案以技术赋能，依托顺丰大数据、AloT技术及软硬件系统集成能力，助力客户打造智慧供应链顺丰丰豪、新夏晖提供中国本土供应链服务嘉里物流提供环球综合物流服务"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#怎么卖",
+    "href": "posts/2023-06-20-sf-express/index.html#怎么卖",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "4.2 怎么卖",
+    "text": "4.2 怎么卖\n热线电话、官网、小程序，快递员、销售人员面向客户交叉销售。"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#卖的如何",
+    "href": "posts/2023-06-20-sf-express/index.html#卖的如何",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "4.3 卖的如何",
+    "text": "4.3 卖的如何\n\n4.3.1 财务分析\n参看欲罢不能的顺丰专题：引发逃顶血案的漂亮年报。\n顺丰有较多新兴业务在产能爬坡阶段\n\n\n4.3.2 第三方评价\n\n国家邮政局\n\n连续 13 年，快递服务总体满意读和公众满意度第 1 名\n连续 9 年，全称时限（48小时以内）第 1 名\n连续 9 年，72 小时准时率（90%以上）第 1 名\n\n《财富》\n\n连续五年上榜，2021 最受赞赏的中国公司第 8 名\n中国 500 强排行榜，第 75 名\n\nBrand Finance\n\n2021 年全球最具价值 500 大品牌榜\n2021 年全球品牌价值 25 强物流服务企业\n\nKANTAR BRANDZ，2021 最具价值中国品牌第 20 名"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#核心差异与价值",
+    "href": "posts/2023-06-20-sf-express/index.html#核心差异与价值",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "4.4 核心差异与价值",
+    "text": "4.4 核心差异与价值\n\n“对于任何一个企业,增长是一个随机过程,只有在详细考察了影响它的内外部条件之后,我们才能得到解释。由于原因的多样性,它的过程从外表来看是随机的,实际的数据也反映出这一事实。”[16]\n\n为什么顺丰能够卡位国内时效件快递市场？想要获得企业内部视角的信息不是单纯的难易问题。而是置身事内的人，很难就历史做出客观的叙述。更何况，真相掌握在那一小撮人手中，且不屑于向你解释。那么我们只能退而求其次，利用公开信息去做演绎。\n顺丰有何不同？对比国内快递企业量价、利润，不难定位根源在于其在时效件快递市场占据主导地位。[17]\n我认为，顺丰能有今天的卡位，关键是历史股权清晰集中，核心决策层眼光高远。在顺丰上市前，顺丰一直是王卫个人控股，这能够带来相对邮政、通达系更高的决策质效与主观能动性，形成了先发优势。\n其次，发展路线总体清晰。王卫曾在采访中表示，他在国内搞飞机送快递，不过是学习国际上被验证的有效需求。[18]然而要避免快速加盟扩张带来的短期快钱诱惑，一步步重资产投入构建中高端履约能力。这不是一条容易的路，甚至是一条凶险的路。坊间传闻其先后 9 次抵押全部家产。出色的服务质量逐步塑造强大的品牌效应，品牌效应带来更多持续投入需要的资金。更多的资金支撑其持续重资产投入，由此形成了良性循环。\n因此，顺丰得以借势中国经济腾飞，承接住并留存住了市场高端时效需求。在高端时效快递这一细分市场，构建了稳固的根据地，维持了明显的身位优势。并为其快递物流超市战略持续提供现金流。\n时势造英雄，企业也难以脱离时代背景论成就。好公司，天造一半，人造一半。"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#行业格局",
+    "href": "posts/2023-06-20-sf-express/index.html#行业格局",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "5.1 行业格局",
+    "text": "5.1 行业格局\n自 13 年以来，快递与包裹服务品牌集中度指数 CR8，围绕 80 上下小幅波动，稳中有升。即头部 8 家公司，占上规模快递服务企业（年业务收入 200 万元以上）总业务约 80%，市场集中度较高，行业格局较为稳定。\n\nvroom(file = \"tb_chn_company_express_cr8.tsv\") %&gt;%\n    e_chart(data_date) |&gt;\n    e_line(CR8, smooth = 0.5) |&gt;\n    e_y_axis(name = \"CR8\",\n                     y_index = 0,\n                     max = 100) |&gt;\n    e_tooltip(trigger = \"axis\",\n                        axisPointer = list(type = \"cross\")) |&gt;\n    e_legend(show = FALSE) |&gt;\n    e_title(\n        text = \"快递与包裹服务品牌集中度指数 CR8\",\n        # 主标题\n        subtext = \"数据来源：国家邮政局\",\n        sublink = \"https://t.hk.uy/bqYz\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90)\n\nRows: 38 Columns: 2\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \"\\t\"\nchr (1): data_date\ndbl (1): CR8\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message."
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#同业市值",
+    "href": "posts/2023-06-20-sf-express/index.html#同业市值",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "5.2 同业市值",
+    "text": "5.2 同业市值\nA 股市场已非无效市场，至少已具备半强市场有效性，即市场中证券价格反映了所有的公开信息。[19]因此同业长时间跨度的市值排名，可以作为定性区分企业相对质地的关键指标。\n筛选申万 2021 年 A 股市场个股三级行业为快递的企业。它们进入二级市场交易以来的市值表现如下图。可以明显看到，上市五年以来，顺丰的市值一直显著高于圆通等快递公司。说明市场对目前公开信息的共识为：顺丰显著区别于国内其他快递公司。\n\ntb_chn_company_express_key_indicator &lt;-\n    vroom(file = \"tb_chn_company_express_key_indicator.tsv\", col_types = cols(.default = \"c\")) %&gt;%\nfilter(name != \"京东物流\") %&gt;% \n    mutate(\n        date_yymmdd = as_date(date),\n        market_capitalization_yiyuan = round(parse_double(mc) / 100000000, digits = 2)\n    )\n\ntb_chn_company_express_key_indicator %&gt;%\n    group_by(name) %&gt;%\n    e_charts(date_yymmdd) |&gt;\n    e_scatter(market_capitalization_yiyuan) |&gt;\n    e_y_axis(name = \"市值(亿元)\", ) |&gt;\n    e_tooltip(trigger = \"axis\",\n                        axisPointer = list(type = \"cross\")) |&gt;\n    e_datazoom(\n        type = \"slider\",\n        bottom = \"37\") |&gt;\n    e_legend(\n        selector = c(\"all\", \"inverse\"),\n        selectorPosition = \"end\",\n        orient = \"horizontal\",\n        bottom = \"bottom\"\n    ) |&gt;\n    e_title(\n    text = \"国内快递企业上市以来市值\",\n    subtext = \"数据来源：理杏仁\",\n    sublink = \"https://www.lixinger.com\",\n    subtextStyle = list(color = \"blue\"),\n    left = \"right\",\n    top = 38\n  ) |&gt;\n    e_grid(\n        bottom = 90,\n        top = 108)"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#社会消费品零售",
+    "href": "posts/2023-06-20-sf-express/index.html#社会消费品零售",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "5.3 社会消费品零售",
+    "text": "5.3 社会消费品零售\n社零增速近几年进入个位数，与 GDP 增幅相得益彰。但基数庞大，增量仍然可观。\n\n# RSCG, retail_sales_of_consumer_goods，亿元\ntb_retail_sales_of_consumer_goods &lt;-\n    vroom(\n        \"retail_sales_of_consumer_goods.tsv\",\n        col_types = list(col_character(), col_double(), col_double(), col_character())\n    ) %&gt;%\n    arrange(data_date) %&gt;%\n    mutate(\n        RSCG_online_YoY_tidy = parse_double(str_replace(RSCG_online_YoY, \"%\", \"\")) / 100,\n        RSCG_YoY =  round(RSCG / dplyr::lag(RSCG) - 1, 4),\n        RSCG_online_permeability = RSCG_online / RSCG\n    )\n\ntb_retail_sales_of_consumer_goods |&gt;\n    e_chart(data_date) |&gt;\n    e_bar(RSCG, y_index = 0, name = \"社零总额(亿元)\") |&gt;\n    e_line(RSCG_YoY,\n                 y_index = 1,\n                 name = \"社零总额 YoY\",\n                 smooth = 0.5) |&gt;\n    e_y_axis(y_index = 0,\n                     name = \"社零总额(亿元)\") |&gt;\n    e_y_axis(\n        index = 1,\n        name = \"社零总额 YoY\",\n        max = 1,\n        formatter = e_axis_formatter(\"percent\", digits = 0)\n    ) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"社零总额及年同比变动率\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#实物网上零售",
+    "href": "posts/2023-06-20-sf-express/index.html#实物网上零售",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "5.4 实物网上零售",
+    "text": "5.4 实物网上零售\n实物网上零售进入中低速增长，这也是电商巨头集体下沉下乡的决策背景。\n\ntb_retail_sales_of_consumer_goods %&gt;%\n  drop_na(RSCG_online) %&gt;%\n  e_chart(data_date) %&gt;%\n  e_bar(RSCG_online, y_index = 0, name = \"网上零售额(亿元)\") %&gt;%\n  e_line(RSCG_online_YoY_tidy,\n         y_index = 1,\n         name = \"实物网上零售额 YoY\",\n         smooth = 0.5) %&gt;%\n  e_y_axis(y_index = 0,\n                 max = 500000,\n           name = \"实物网上零售额(亿元)\") %&gt;%\n  e_y_axis(\n    index = 1,\n    name = \"实物网上零售额 YoY\",\n    max = 1,\n    formatter = e_axis_formatter(\"percent\", digits = 0)\n  ) %&gt;%\n  e_tooltip(\n    trigger = \"axis\",\n    axisPointer = list(type = \"cross\"),\n    formatter =  JS(\n      \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n    )\n  ) %&gt;%\n  e_title(\n    text = \"实物商品网上零售额及同比变动率\",\n    subtext = \"数据来源：国家统计局\",\n    subtextStyle = list(color = \"blue\"),\n    left = \"right\",\n    top = 5\n  ) %&gt;%\n  e_grid(top = 90) %&gt;%\n  e_legend(bottom = \"bottom\")"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#实物商品网上零售渗透率",
+    "href": "posts/2023-06-20-sf-express/index.html#实物商品网上零售渗透率",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "5.5 实物商品网上零售渗透率",
+    "text": "5.5 实物商品网上零售渗透率\n实物商品网上零售渗透率维持斜率，仍存在空间。\n\ntb_retail_sales_of_consumer_goods |&gt;\n    drop_na() %&gt;% \n    e_chart(data_date) |&gt;\n    e_line(RSCG_online_permeability, # 使用 RSCG_online_permeability 数据\n                 y_index = 0,\n                 name = \"实物商品网上零售渗透率\",\n                 smooth = 0.5) |&gt; # 平滑折线图\n    e_y_axis(y_index = 0,\n                     name = \"实物商品网上零售渗透率\",\n                     max = 1,\n                     formatter = e_axis_formatter(\"percent\", digits = 0)) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var p = parseFloat(params[0].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"实物商品网上零售渗透率\", # 修改标题\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#跨境电商出口",
+    "href": "posts/2023-06-20-sf-express/index.html#跨境电商出口",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "5.6 跨境电商出口",
+    "text": "5.6 跨境电商出口\n跨境电商作为快递物流订单第二增长曲线，叠加疫情与经济周期，仍有不错复合增速。\n\ntb_cross_border_e_commerce &lt;- vroom(\"total_amount_of_cross-border_e-commerce.csv\",\n                                                                        delim = \",\") %&gt;%\n    arrange(年份) %&gt;% \n    mutate(\n        YoY =  round(出口 / dplyr::lag(出口) - 1, 4),\n        across(年份, as.character)\n    )\n\nRows: 4 Columns: 3\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \",\"\ndbl (3): 年份, 总额, 出口\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\ntb_cross_border_e_commerce %&gt;%\n  e_chart(年份) %&gt;%\n  e_bar(出口, y_index = 0, name = \"跨境电商出口额(亿元)\") %&gt;%\n  e_line(YoY,\n         y_index = 1,\n         name = \"跨境电商出口额 YoY\",\n         smooth = 0.5) %&gt;%\n  e_y_axis(y_index = 0,\n                 max = 25000,\n           name = \"跨境电商出口额(亿元)\") %&gt;%\n  e_y_axis(\n    index = 1,\n    name = \"跨境电商出口额 YoY\",\n    max = 1,\n    formatter = e_axis_formatter(\"percent\", digits = 0)\n  ) %&gt;%\n  e_tooltip(\n    trigger = \"axis\",\n    axisPointer = list(type = \"cross\"),\n    formatter =  JS(\n      \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n    )\n  ) %&gt;%\n  e_title(\n    text = \"跨境电商出口额及同比变动率\",\n    subtext = \"数据来源：国家海关总署\",\n    subtextStyle = list(color = \"blue\"),\n    left = \"right\",\n    top = 5\n  ) %&gt;%\n  e_grid(top = 90) %&gt;%\n  e_legend(bottom = \"bottom\")"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#行业规模与增速",
+    "href": "posts/2023-06-20-sf-express/index.html#行业规模与增速",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "5.7 行业规模与增速",
+    "text": "5.7 行业规模与增速\n\ntbExpress &lt;- vroom(\"kuai_di_jian_liang_by_year.tsv\") %&gt;%\n    drop_na() %&gt;%\n    rename(Year =   时间,\n                 expressVolume = '快递量(万件)',\n                 expressIncome = '快递业务收入(万元)') %&gt;%\n    mutate(\n        Year = str_replace(Year, '年', \"\"),\n        Year = parse_integer(Year),\n        averagePrice = round(expressIncome / expressVolume, 2),\n        # 单位元\n        expressIncome = round(expressIncome / 10000, 2)\n    ) %&gt;% # 换算为亿元\n    arrange(Year) %&gt;%\n    filter(Year &gt;= 2007) %&gt;% # 剔除 2007 年以前的数据，因为没有啥代表性，且与后续数据相比变动较大\n    mutate(\n        Year = as.character(Year),\n        YoYExpressVolume =  round(expressVolume / dplyr::lag(expressVolume) - 1, 4),\n        #计算件量同比年增长率\n        YoYExpressIncome = round(expressIncome / dplyr::lag(expressIncome) - 1, 4),\n        YoYAveragePrice = round(averagePrice / dplyr::lag(averagePrice) - 1, 4)\n    )\n\nRows: 23 Columns: 3\n── Column specification ────────────────────────────────────────────────────────\nDelimiter: \"\\t\"\nchr (1): 时间\ndbl (2): 快递量(万件), 快递业务收入(万元)\n\nℹ Use `spec()` to retrieve the full column specification for this data.\nℹ Specify the column types or set `show_col_types = FALSE` to quiet this message.\n\n\n\n5.7.1 业务量\n疫情期间的件量增速乖离，与社会面线下购物受阻有关。后疫情时代，经济增长弱预期弱现实下，业务量增速需观察。\n\ntbExpress |&gt;\n    e_chart(Year) |&gt;\n    e_bar(expressVolume, y_index = 0, name = \"件量(万件)\") |&gt;\n    e_line(\n        YoYExpressVolume,\n        y_index = 1,\n        name = \"件量 YoY\",\n        smooth = 0.5\n    ) |&gt;\n    e_y_axis(y_index = 0,\n                     name = \"件量(万件)\") |&gt;\n    e_y_axis(index = 1, name = \"件量 YoY\", formatter = e_axis_formatter(\"percent\", digits = 0)) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"国内快递业务量及年同比变动率\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")\n\n\n\n\n\n\n\n5.7.2 业务收入\n\ntbExpress |&gt;\n    e_chart(Year) |&gt;\n    e_bar(expressIncome, y_index = 0, name = \"收入(亿元)\") |&gt;\n    e_line(\n        YoYExpressIncome,\n        y_index = 1,\n        name = \"收入 YoY\",\n        smooth = 0.5\n    ) |&gt;\n    e_y_axis(y_index = 0,\n                     name = \"收入(亿元)\") |&gt;\n    e_y_axis(index = 1, name = \"收入 YoY\", formatter = e_axis_formatter(\"percent\", digits = 0)) |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter =  JS(\n            \"function(params) {\n                    var c = parseInt(params[0].value[1]).toLocaleString('ruU');\n                    var p = parseFloat(params[1].value[1]).toLocaleString('ru', {style: 'percent'});\n                    return params[0].value[0] + '&lt;br /&gt;' +\n                           params[0].marker + ' ' + params[0].seriesName + ': ' + c + '&lt;br /&gt;' +\n                           params[1].marker + ' ' + params[1].seriesName + ': ' + p;\n                }\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"国内快递业务收入及年同比变动率\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")\n\n\n\n\n\n\n\n5.7.3 单价\n单价有止跌迹象。\n\ntbExpress |&gt;\n    e_chart(Year) |&gt;\n    e_line(averagePrice,\n                 name = \"件均收入\",\n                 smooth = 0.5) |&gt;\n    e_y_axis(name = \"件均收入\",\n                     formatter = \"¥ {value}\") |&gt;\n    e_tooltip(\n        trigger = \"axis\",\n        axisPointer = list(type = \"cross\"),\n        formatter = e_tooltip_pointer_formatter(\n            style = \"currency\",\n            locale = \"zh\",\n            currency = \"RMB\"\n        )\n    ) |&gt;\n    e_title(\n        text = \"国内快递件均收入\",\n        subtext = \"数据来源：国家统计局\",\n        subtextStyle = list(color = \"blue\"),\n        left = \"right\",\n        top = 5\n    ) |&gt;\n    e_grid(top = 90) |&gt;\n    e_legend(bottom = \"bottom\")"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#国内同行们能追上顺丰么",
+    "href": "posts/2023-06-20-sf-express/index.html#国内同行们能追上顺丰么",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "6.1 国内同行们能追上顺丰么？",
+    "text": "6.1 国内同行们能追上顺丰么？\n除非顺丰作死，基本不能。\n2007 年，圆通老板喻渭蛟赴美考察后，开始摸着顺丰过河。但由于加盟模式约束，网点到中转场环节这一转运集货环节，各环节自有考量。根本做不到像顺丰一样不顾装载率，高频中转。2019 年，圆通航空亏损 1.88 亿，反而成了拖累。[20]\n2020 年 3 月，钱多胆肥人脉广的极兔在义乌起网。作为电商件后来者，极兔刷新了价格战的下限。不再比可以少赚多少，而是比谁能亏的久。极兔创始人坐拥 OPPO 一级代理商关系网等提供近百亿启动资金、此外还有融资输血，同为段永平系的 PDD 为其提供商流支撑。相较于通达系，进入日均 2000 万票俱乐部，近二十年的”通关”历史。极兔达到这个门槛，只花了十个月。[20]有意思的是，2023 年 6 月 4 日，查询极兔官网，其深圳至上海仍未有提供预计送到时效。\n电商件通达系，前路有顺丰闲置时效快递产能卡位高端电商件，中路还有阿里爸爸拿捏，后路有极兔追兵。自保已是艰难，很难给顺丰制造像样的威胁。反观顺丰，动作不断。不仅腾出手来另起丰网，还在供应链方向收获颇丰，企业势能完全不同。\n因此在时效件上，国内能与顺丰一战的估计只有一个半。一个指的是中国邮政速递，最终实控人为国务院。先天拥有顺丰都想得都得不到的特殊资源，诸如廉价量大的杠杆资金、稀缺物流基础设施、航班时刻便利等。半个指的则是京东的分仓配送，在派送上有一战之力。"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#综合物流超市战略是否正确",
+    "href": "posts/2023-06-20-sf-express/index.html#综合物流超市战略是否正确",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "6.2 综合物流超市战略是否正确？",
+    "text": "6.2 综合物流超市战略是否正确？\n国际上，已有快递同行 FedEx 专攻高端时效快件。所以顺丰的综合物流超市战略，其实是对标国际掐尖国内供应链、快递、快运、冷云及同城等业务头部。如果说国际高端市场是城市，那么国内高端市场则是农村。这是很朴素的农村包围城市策略。充分利用了自己的主场根据地优势。能够让各种产品产生协同效应，能够更灵活的满足客户需求。"
+  },
+  {
+    "objectID": "posts/2023-06-20-sf-express/index.html#鄂州花湖下一个孟菲斯",
+    "href": "posts/2023-06-20-sf-express/index.html#鄂州花湖下一个孟菲斯",
+    "title": "逆风起航，直看山河——顺丰控股",
+    "section": "6.3 鄂州花湖，下一个孟菲斯？",
+    "text": "6.3 鄂州花湖，下一个孟菲斯？\n需要持续观察。\n\n鄂州机场投入使用后，时效件次晨、次日的城市流向数会大幅度提高，因此客户体验会明显提高。预计时效件会保持较快增速。[21]"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html",
+    "title": "编程世界溺水自救指南",
+    "section": "",
+    "text": "人到一个新地方，总要先愣一愣。第一次下馆子，看不懂菜单；第一次进菜市场，不知道怎么还价。第一次走进代码的世界，也差不多是这么回事。\n屏幕上红字一串串冒出来，教程明明写在那儿，一步步照着走，它偏偏不听话。 聊天群一会儿响一声，一会儿响一声， 几百上千条消息刷下去，只觉得眼睛乱，心也跟着乱。\n你也许会怀疑：是不是只有我这么笨？先说一句放心的话：不是。这只是你换了一种生活方式的开始。\n下面这几条，是我想给你放在案头的一张小纸条。当你再被报错吓一跳时，可以拿出来看看。"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#在村头八卦",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#在村头八卦",
+    "title": "编程世界溺水自救指南",
+    "section": "1 在村头八卦",
+    "text": "1 在村头八卦\n聊天群，很像村头八卦中心：有人说天气，有人说孩子，有人晒一张截图，有人叹一口气。好处是热闹，坏处也是热闹。话一多，线头就乱了。\n工程这件事，恰恰相反，它是讲线头的：谁先做了什么，后来出了什么问题，谁提的问题，什么时候被谁解决了，这些，都要有个地方安顿。所以，除了即时聊天，你还需要一个能异步沟通的地方。\n什么叫异步？就是你写下来，别人不必马上回。过两天再来看，故事还在那儿，不会被新消息冲走。这样的地方有很多种形式：论坛、问答社区、邮件、共享文档、代码仓库的 Issue 等。形式不重要，重要的是它能把问题留住。\n适合放什么？\n\n反复出现的报错\n跟 AI 折腾了半天还没解决的问题\n自己踩过的坑、小结、小经验\n\n可以记一句话：\n\n闲聊上群里，问题找个能留住的地方。\n\n前者是烟火气，后者是档案室。你会慢慢发现，原来程序员并不是在群里喊来喊去，而是在某个安静的角落，把混乱收拢成秩序。"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#如何跟-ai-沟通",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#如何跟-ai-沟通",
+    "title": "编程世界溺水自救指南",
+    "section": "2 如何跟 AI 沟通",
+    "text": "2 如何跟 AI 沟通\n现在身边多了一个“新同事”——AI。它不喝水，不睡觉，随叫随到。只是有个毛病：你不把话说清楚，它就爱瞎猜。跟它相处，有一个很实用的比方：把自己当成病人，把它当成医生。\n看病的时候，医生会问：\n\n你哪儿不舒服？（主诉）\n\n什么时候开始的？做过什么检查？（客观事实）\n\n你自己怎么看？（你的想法）\n\n那咱们下一步怎么治？（治疗计划）\n\n我们向 AI 提问，其实也可以照着这四步来。\n\n2.1 说清目的\n别急着喊“救命”。先告诉它：\n\n你在做哪一节作业、哪一步操作\n\n你原本打算看到什么结果\n实际却看到了什么\n\n例如：\n\n我在按课程第二章的步骤配置环境。\n用终端运行 npm install 想安装依赖，\n结果命令半途失败，中间出现了一串红色报错。\n\n这就比“我这一步不行了”清楚得多。\n\n\n2.2 还原现场\n这一条，最要紧。我们习惯说：“我网络是好的”、“我电脑没问题”、“我应该没输错”，这些都是感觉。工程世界里，更重要的是证据。\n给 AI 最有用的东西，是这些：\n\n原始报错文字：能复制就复制，整段贴过去。\n\n环境信息：\n系统是 Windows 还是 Mac？版本多少？\nPython 是 3.10 还是 3.12？Node 是 16 还是 18？\n\n简单验证结果，如：\n\nping 某个网站的结果\n\n当前目录下 ls 或 dir 的输出\n\n关键配置文件的一小段内容（注意不要贴密码）\n\n\n再配上一两张完整的截图。截图不要只截一角，宁可多截一点，也别让看的人猜上下文。界面长什么样子，目录怎么排布，一目了然。\n可以在心里记一句：\n\n少说“我觉得”，多给“它确实显示了什么”。\n\n\n\n2.3 你的猜测\n你可以很诚实地说：“我怀疑是网络问题，但不确定。” “好像是路径不对，但我找不到哪儿错了。”这不算逞强，这是在练习把“直觉”摆上桌面，让 AI 来帮你辨一辨：哪些想法有道理，哪些可以丢掉。慢慢地，你自己的判断力也会被提起来。\n\n\n2.4 治疗计划\n最后，记得给 AI 提点要求：\n\n“请你当一位有经验、但对新手很有耐心的全栈工程师，\n用步骤的方式带着我排查。\n每一步告诉我该做什么、会看到什么，\n如果结果跟预期不一样，说明什么。”\n\n这就好比跟医生说：“医生您慢一点讲，我记得住。”AI 不怕你啰嗦，它怕的是一句“帮我看看”，却连片子都不给它看。"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#提问模板",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#提问模板",
+    "title": "编程世界溺水自救指南",
+    "section": "3 提问模板",
+    "text": "3 提问模板\n你可以把下面这段，原封不动收进笔记。以后每次跟 AI 求助，就按这个架子填一填：\n【我的目标】\n我现在在做什么？（第几章、第几步）\n我本来希望看到什么结果？\n\n【我做了什么】\n刚才执行了哪些命令 / 做了哪些操作？\n（可以用 1、2、3 列出来）\n\n【实际发生了什么】\n1. 终端/页面的报错原文（复制粘贴）\n2. 必要的截图（如界面、目录结构）\n3. 我的环境：操作系统、关键工具版本（Python/Node 等）\n\n【我自己已经试过的】\n- 我尝试了……\n- 结果是……\n\n【我的猜测】\n我怀疑问题可能和（网络 / 路径 / 权限 / 版本冲突 / 配置）有关，但不确定。\n\n【我对你的请求】\n请你作为一位有经验、对新手友好的全栈工程师：\n1. 先帮我判断问题可能出在哪几类原因上\n2. 再给我一个从易到难的排查步骤\n3. 每一步说明：出现什么结果代表什么含义\n你会发现，一旦这样写，AI 的回答自然就“像回事儿”了。"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#挑选可靠队友",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#挑选可靠队友",
+    "title": "编程世界溺水自救指南",
+    "section": "4 挑选可靠队友",
+    "text": "4 挑选可靠队友\n新手做菜，刀要利一点。不然青菜还没切完，自己先泄了气。同理，能选的时候，尽量用一两个综合能力强的模型：国外的 Gemini, GPT, Claude 等，国内的 DeepSeek 之类高配版本。\n有两个小开关，很重要：\n\n开联网：让它有机会去翻最新的官方文档、错误说明。\n\n开“深度思考 / 推理模式”（如有）：\n适合用在排错、理解一大段代码的场景。\n这样它不会急着给结论，而会先跟你一起想一想。"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#及时止损",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#及时止损",
+    "title": "编程世界溺水自救指南",
+    "section": "5 及时止损",
+    "text": "5 及时止损\n人一急，脑子就打结。报错本来只错了一行，急起来，能给你错出一页纸来。所以我建议你给自己定一个小规矩：\n\n同一个卡点，自己 + AI 一起折腾 不超过 30 分钟。\n\n这 30 分钟里，你已经把情况讲清楚了，按照 AI 给的步骤试了一轮，改动也尽量回想、记录了一下。\n如果还是不行，就先收工。站起来喝口水，然后换一种方式求助：把刚才的来龙去脉、和 AI 的对话要点整理出来。写成一条清楚的帖子，发到一个能异步沟通的地方，等一等别人的视角。\n这时候，你递出去的，不是一声“救命”，而是一份像样的病例。别人看起来也舒服，更容易帮到你，还能帮到其他人。"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#几句闲话",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#几句闲话",
+    "title": "编程世界溺水自救指南",
+    "section": "6 几句闲话",
+    "text": "6 几句闲话\n学这些东西，跟种花有点像。你今天看着它，什么也没长；过几天再看，叶子忽然就密了。\n从“随口问一句”到“学会带着上下文去问”，从“习惯在群里喊”到“能把问题写清楚、留下来”，这中间，其实是你慢慢长出一种工程师气质的过程。\n不要急着要求自己一开始就做得很好。你只要记得：每一次提问，都比上一次多讲一点背景，多给一点证据，这件事，就算是在往前走。\n世界这么吵，愿你在代码这一隅，慢慢练出一份安静和笃定来。"
+  },
+  {
+    "objectID": "posts/2026-01-02-when-code-feels-like-drowning/index.html#延申阅读",
+    "href": "posts/2026-01-02-when-code-feels-like-drowning/index.html#延申阅读",
+    "title": "编程世界溺水自救指南",
+    "section": "7 延申阅读",
+    "text": "7 延申阅读\n\nHow do I ask a good question?\n提问的智慧\nAsking questions the right way\nHow to create a Minimal, Reproducible Example\nThe XY Problem"
+  },
+  {
+    "objectID": "posts/2026-01-11-your-name/index.html",
+    "href": "posts/2026-01-11-your-name/index.html",
+    "title": "你的名字",
+    "section": "",
+    "text": "生命的诞生，是由无数微小概率叠加而成的奇迹。即便父母安康，从受孕、着床、发育到分娩，每一步都充满变数。全世界 80 亿股人生河流，我们流经无数岔口，最终汇聚成一汪潭水。\n名字是父母给予的第一份礼物。小名“椰宝”，记录了你落地的土壤。那时，爸爸妈妈正如漂洋过海的椰子，随波迁徙至这座南国海岛。这里常见的椰树挺拔倔强，历经台风而不折；而“椰宝”，则是椰子在发芽时，吸纳精华凝结而成的白色球体——它是这颗坚硬果实里最甜蜜、最柔软的部分。\n椰宝，很高兴认识你。\n关于大名，我们曾踌躇良久。爸爸曾想求助于学贯中西的长者，妈妈却坚持要自己寻找那份独特的连接。我们翻遍了《楚辞》与《诗经》，辞藻虽美，却总觉隔了一层；我们甚至打开了顶尖的大语言模型，像求问数字神谕一般，输入寓意、平仄等各种提示词。虽然算法生成了几十个工整的选项，但缺乏灵魂的排列组合，始终无法击中我们的心。\n在那个焦灼的间隙，爸爸为了准备育儿知识，偶然翻开了一本《牛津通识读本：科学哲学》。本是想为你的未来构建某种理性的认知框架，却意外被一个概念击中——“自然的齐一性”（Uniformity of Nature）。\n这是一个听起来颇为冷峻的哲学词汇。它指的是自然规律在时空上的一致性：过去、现在和未来的规律是相同的。正因为有了这份确定性，我们才能从过去推知未来，预期太阳明天依旧升起，笃信善因结善果。对于人类而言，这是理解世界的基石，也是我们获得安全感的源泉。\n当爸爸把这个概念分享给妈妈，并试着将其延伸到人文领域时，奇妙的化学反应发生了。所谓的“齐一”，不正合我们所期许的“内外一致”、“知行合一”吗？\n在这个充满变化、偶然甚至混乱的世界里，内外一致将让你免于自我消耗，赋予你真实的力量；而知行合一，将给你的人生带来时间上的积累，与空间上的广阔。\n正抱着你哺乳的妈妈，听到这番关于“一致性”的阐释时，眼睛突然亮了起来，猛地拍了一下床沿：“就它了！”\n感谢你选择了爸爸妈妈，齐一。\n\n\n\n由 Nana Banana 使用椰宝照片参考海豹看看风格生成\n\n\n\n\n\n 回到顶部"
+  },
+  {
+    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html",
+    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html",
+    "title": "可交易口径中美利差测算",
+    "section": "",
+    "text": "约翰·梅纳德·凯恩斯, 1883-1946"
+  },
+  {
+    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#计算口径",
+    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#计算口径",
+    "title": "可交易口径中美利差测算",
+    "section": "1 计算口径",
+    "text": "1 计算口径\n为与直接买美元短期资产收益可比，需用外汇掉期将汇率风险完全对冲。下文 \\(S\\)、\\(F\\) 均为 USD/CNH 报价方向。记：\n即期汇率：\\(S\\)\n远期汇率：\\(F\\)\n掉期点（pips）：\\(P\\)\n掉期点与价差的关系：\n\\[ P = (F - S) \\times 10000 \\implies F - S = \\frac{P}{10000} \\]\n我们选择一年期美元对人民币 C-Swap 定盘价，所以不需要额外年化掉期点。求掉期点占即期汇率百分比，需作如下转换：\n\\[\n\\frac{F-S}{S}\\\n= \\frac{\\frac{P}{10000}}{S}\n= \\frac{P}{S\\times 10000}\n\\]\n当结算货币是 USD，而资产货币是 RMB，且使用的点数来自 USD/CNH 这一报价方向时，计算“美元对冲后的等效回报”需要对掉期点占即期的百分比取相反数。\n中国利率债曲线最活跃在中长端，1 年期国债常“离线”、受供需与政策扭曲更大。1 年同业存单点位更能代表市场边际资金价格。因而用外汇掉期将汇率风险完全对冲后，1 年期人民币 AAA 级同业存单折算成“美元计价”的对冲后收益率（也可理解为等效美元收益率）公式为：\n\\[\n\\text{1 年期中债商业银行 AAA 级同业存单到期收益率}\n+\\left(0-\\frac{\\text{1 年期美元对人民币外汇掉期 C-Swap 定盘价}}{\\text{美元兑离岸人民币即期汇率} \\times 10000}\\right)\n\\]"
+  },
+  {
+    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#数据处理",
+    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#数据处理",
+    "title": "可交易口径中美利差测算",
+    "section": "2 数据处理",
+    "text": "2 数据处理\n近几年，美元兑离岸人民币与在岸人民币的即期汇率基本一致。鉴于可通过 API 获取在岸人民币汇率数据，下面的计算使用美元兑在岸人民币即期汇率。\n\nlibrary(vroom)\nlibrary(dplyr)\nlibrary(lixingr2)\nlibrary(lubridate)\nlibrary(tidyr)\n\nchina_aaa_corporate_deposit_1y_yield &lt;- lxr_macro_interest_rates(\n  token = Sys.getenv(\"LIXINGR_TOKEN\"),\n  area_code = \"cn\",\n  start_date = \"2020-01-01\",\n  end_date = \"2025-09-06\",\n  metrics_list = \"cdnaaa_y1\",\n  options = list(call_config = list(return_format = \"tibble\"))\n) |&gt;\n  mutate(date = date(ymd_hms(date))) |&gt;\n  select(date, cdnaaa_y1)\n\nusd_cny_c_swap_1y &lt;- vroom(\n  \"USD_CNY_C_Swap_定盘曲线_1Y.csv\",\n  delim = \",\",\n  col_types = \"Dcd\",\n  locale = locale(encoding = \"GB2312\")\n) |&gt;\n  select(\n    date = 日期,\n    usd_cny_swap_pips_1y = 掉期点_Pips\n  ) |&gt;\n  filter(date &gt;= \"2020-01-01\")\n\nusd_cny_fx_rates &lt;- lxr_macro_fx(\n  token = Sys.getenv(\"LIXINGR_TOKEN\"),\n  start_date = \"2020-01-01\",\n  end_date = \"2025-09-06\",\n  from_currency = \"USD\",\n  to_currency = \"CNY\",\n  options = list(call_config = list(return_format = \"tibble\"))\n) |&gt;\n  mutate(date = date(with_tz(ymd_hms(date), \"Asia/Shanghai\"))) |&gt;\n  select(date, usd_cny_close_price = close)\n\nus_treasury_1y_yield &lt;- lxr_macro_national_debt(\n  token = Sys.getenv(\"LIXINGR_TOKEN\"),\n  area_code = \"us\",\n  start_date = \"2020-01-01\",\n  end_date = \"2025-09-06\",\n  metrics_list = \"tcm_y1\",\n  options = list(call_config = list(return_format = \"tibble\"))\n) |&gt;\n  mutate(date = date(with_tz(ymd_hms(date), \"Asia/Shanghai\"))) |&gt;\n  select(date, us_tcm_y1 = tcm_y1)\n\nhedged_yield_data &lt;- china_aaa_corporate_deposit_1y_yield |&gt;\n  left_join(usd_cny_c_swap_1y, by = \"date\") |&gt;\n  left_join(usd_cny_fx_rates, by = \"date\") |&gt;\n  left_join(us_treasury_1y_yield, by = \"date\") |&gt;\n  drop_na() |&gt;\n  mutate(\n    hedged_china_yield_1y = cdnaaa_y1 +\n      (0 - usd_cny_swap_pips_1y / (usd_cny_close_price * 10000))\n  )"
+  },
+  {
+    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#可视化",
+    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#可视化",
+    "title": "可交易口径中美利差测算",
+    "section": "3 可视化",
+    "text": "3 可视化\n\nlibrary(echarts4r)\n\nhedged_yield_data |&gt;\n  e_charts(date) |&gt;\n  e_line(us_tcm_y1, name = \"美债 1 年期收益率\", symbolSize = 0) |&gt;\n  e_line(hedged_china_yield_1y, name = \"对冲后中国 1 年期收益率\", symbolSize = 0) |&gt;\n  e_title(\"中美对冲收益率对比\") |&gt;\n  e_tooltip(\n    trigger = \"axis\",\n    formatter = e_tooltip_pointer_formatter(\"percent\", digits = 2)\n  ) |&gt;\n  e_y_axis(formatter = e_axis_formatter(\"percent\")) |&gt;\n  e_legend(bottom = 0, itemGap = 20)"
+  },
+  {
+    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#注意事项",
+    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#注意事项",
+    "title": "可交易口径中美利差测算",
+    "section": "4 注意事项",
+    "text": "4 注意事项\n“C-Swap 定盘价”为掉期点。本文换算基于有担保利率平价（CIP）的近似，忽略跨币种基差、交易费用、保证金占用、日计数/复利方式差异、在岸/离岸市场差异等因素。Wind 中，同业存单到期收益率以百分比显示（例如 2.35 表示 2.35%），因而换算方式与本文不同。"
+  },
+  {
+    "objectID": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#参考资料",
+    "href": "posts/2025-09-06-a-tradable-measure-of-the-us-china-yield-spread/index.html#参考资料",
+    "title": "可交易口径中美利差测算",
+    "section": "5 参考资料",
+    "text": "5 参考资料\n\n关于股市风格和跨境流动性的关系\n中国债券信息网 –中债收益率\n外汇掉期曲线_外汇掉期C_Swap定盘曲线_中国货币网"
+  },
+  {
+    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html",
+    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html",
+    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
+    "section": "",
+    "text": "注释摘要\n\n\n\n基于 TradingView 同期导出的 NASDAQ QQQ 与 TQQQ 日线数据（对齐区间为 2013-12-31 至 2026-11-27），统计 QQQ 自阶段高点回撤事件的深度分布与修复耗时，并对最大回撤不低于 15% 的事件（含尚未修复回调）回测持有至前高收复期间 TQQQ 的实际收益、相对 3 倍日复利的理论差值、介入后按盘中最低价相对买入价计算的最大浮亏及期间 QQQ 移动年化波动率收敛对比。样本内共识别 179 次回调事件，其中 178 次已收复前高、1 次截至样本末日尚未修复；回调深度与阶段低点至再创新高交易日数的皮尔逊相关系数为 0.82。已修复样本中，深度小于 5% 的浅幅回调占 83.1%，其低点至新高耗时中位数为 2.0 个交易日；10%～20% 区间升至 36.0 个交易日，而深度超过 20% 后修复耗时呈现“暴跌快反”与“长周期磨底”两极分化。8 次深度不低于 15% 的事件中，已修复 7 次，TQQQ 持有收益均值为 33.15%；但长周期震荡样本出现较理论 3 倍复利 -15.89% 的差值，介入后最大浮亏达 -72.00%，高波动暴跌暴涨周期（如 2020-02 至 2020-06）盈利也会被显著削薄；全周期波动率轨迹显示，部分周期在反弹中段仍有二次波动脉冲。结果表明，深度回调后介入杠杆 ETF 的收益增厚伴随显著路径风险与波动率结构依赖。\n关键词： QQQ；TQQQ；回调深度；杠杆 ETF；波动率损耗；移动年化波动率；回测\n数据来源： TradingView（NASDAQ QQQ、TQQQ 日线 CSV 文件，同期导出；QQQ 自 2013-12-31 起，对齐样本区间 2013-12-31 至 2026-11-27）。"
+  },
+  {
+    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#qqq-回调事件提取逻辑",
+    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#qqq-回调事件提取逻辑",
+    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
+    "section": "1 QQQ 回调事件提取逻辑",
+    "text": "1 QQQ 回调事件提取逻辑\n以 QQQ 每日最高价创出阶段新高为起点进入观察；当后续最高价低于当前阶段高点时进入回调阶段，并持续记录期间最低价；当后续最高价突破前高时，视为完成一次完整回调修复。截至样本末尾仍未突破前高的事件单独标记为未修复。对齐样本区间为 2013-12-31 至 2026-11-27（共 3247 个重合交易日）。"
+  },
+  {
+    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调深度分布与新高耗时统计",
+    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调深度分布与新高耗时统计",
+    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
+    "section": "2 回调深度分布与新高耗时统计",
+    "text": "2 回调深度分布与新高耗时统计\n\n回调事件总数：179 次，其中已收复前高 178 次，未收复前高 1 次。\n回调深度与“阶段低点至再创新高交易日”的相关性：皮尔逊相关系数 \\(r =\\) 0.82，斯皮尔曼等级相关系数 \\(\\rho =\\) 0.79；在深度超过 20% 的深幅回调中，既有约 50 个交易日左右修复的急跌快反样本，也有长达数百个交易日的熊市磨底样本，修复耗时呈现两极分化（注意回调越深，回本所需反弹幅度天然越大，相关性包含一定机械成分）。\n已修复样本中，&lt;5% 浅幅回调占比 83.1%，低点至新高交易日中位数为 2.0 天（部分浅幅回调在同一交易日内见底并收复前高，计为 0 天）；5%-10% 区间中位数升至 17.0 天，10%-20% 区间中位数为 36.0 天。\n尚未收复前高回调：前高日期 2026-10-06（高点 762.86），当前阶段低点日期 2026-11-20（低点 606.2293），截至样本末日（2026-11-27）最大回调深度约 20.53%，样本末日 QQQ 20 日移动年化波动率为 49.0%。\n\n\n2.1 分深度区间统计表\n\n\n\n\n表格 1: 分深度区间统计（已修复样本）\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n回调深度区间\n次数（占比）\n平均回调深度\n低点→新高 中位数（交易日）\n低点→新高 均值（交易日）\n前高→新高 中位数（交易日）\n前高→新高 均值（交易日）\n\n\n\n\n&lt;1%\n37 (20.8%)\n0.77%\n1.0\n1.0\n2.0\n2.4\n\n\n1%-2%\n57 (32.0%)\n1.43%\n2.0\n1.9\n3.0\n3.9\n\n\n2%-5%\n54 (30.3%)\n3.16%\n4.0\n5.2\n8.0\n10.1\n\n\n5%-10%\n15 (8.4%)\n6.77%\n17.0\n17.2\n31.0\n30.2\n\n\n10%-20%\n10 (5.6%)\n13.09%\n36.0\n41.9\n60.5\n71.3\n\n\n&gt;=20%\n5 (2.8%)\n28.67%\n54.0\n105.8\n87.0\n178.4\n\n\n\n\n\n\n\n\n表注：回调深度按 QQQ 从前高（high）跌至回调期最低价（low）的最大跌幅划分（不含未修复事件）；“低点→新高”从谷底日计至收复前高日（含，同日见底并突破记为 0 个交易日），“前高→新高”衡量从创前高到再次突破前高的完整周期耗时。\n\n\n2.2 回调深度分布与新高耗时可视化\n\n\n\n\n\n\n\n\n图 1: 回调深度区间分布（已修复样本）\n\n\n\n\n\n\n\n\n\n\n\n\n\n图 2: 阶段低点至再创新高所需交易日（分深度区间）\n\n\n\n\n\n\n\n\n\n\n\n\n\n图 3: 回调深度与修复时间的关系（已修复样本）\n\n\n\n\n\n\n\n\n\n\n\n\n\n图 4: 完整回调周期耗时：前高至再创新高（分深度区间）\n\n\n\n\n\n图注说明：浅幅回调（&lt;5%）占比高且修复快；深度 25%～30.5% 附近部分回调（如 2015-08、2025-04、2020-03）约 50 个交易日即收复前高，低于线性趋势线，而 2022-10 属于长尾慢修复样本。"
+  },
+  {
+    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调-15-介入-tqqq-增厚收益波动率损耗与移动年化波动率收敛回测",
+    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#回调-15-介入-tqqq-增厚收益波动率损耗与移动年化波动率收敛回测",
+    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
+    "section": "3 回调 ≥15% 介入 TQQQ 增厚收益、波动率损耗与移动年化波动率收敛回测",
+    "text": "3 回调 ≥15% 介入 TQQQ 增厚收益、波动率损耗与移动年化波动率收敛回测\n本节针对 QQQ 最大回调深度 \\(\\ge 15\\%\\) 的历次事件（含截至样本末日尚未修复的回调），按“QQQ 从前高首次盘中回撤达到 \\(\\ge 15\\%\\) 当日收盘买入 TQQQ，持有至 QQQ 突破前高收复失地当日收盘退出（未收复事件则截至样本末日收盘）”进行回测，并追踪 20 日移动年化波动率变化。\n\n3.1 回测与波动率收敛核心摘要\n\n触发次数与胜率：样本区间内共出现 8 次 QQQ 回调 \\(\\ge 15\\%\\) 事件（已修复 7 次，未修复 1 次）。在 7 次已修复事件中，持有至收复前高实现正收益 6 次，TQQQ 累计收益均值为 33.15%、中位数为 45.99%；其中 2015-07→2015-11、2018-10→2019-04 与 2024-07→2024-11 修复顺畅，而 2020-02→2020-06 因高波动暴跌暴涨使最终收益被明显削薄。需注意部分样本买入日恰逢盘中急跌后收高的反转日，实际交易中不宜将买在当日低位视为常态。\n相对理论 3x 复利差值：在 2021-11 至 2023-12 周期中，尽管持有期 QQQ 累计上涨 15.81%，但历经 479 个交易日长周期震荡磨底后，TQQQ 实际收益为 -11.25%，较理论 3 倍日复利（4.64%）产生 -15.89% 的显著落差。该差值除波动率损耗外，亦受杠杆 ETF 管理费率、融资成本及未复权分红序列差异影响。\n介入后最大浮亏：全部事件中，自介入次日起按盘中最低价相对买入收盘价计算，持有期间 TQQQ 最大浮亏达 -72.00%（发生于 2021-11 回调周期），2020-02 周期同样偏深（-58.1%）；该指标衡量相对买入价的最差浮亏，不等同于买入后先涨后跌的净值回撤，单一左侧 -15% 触发在深幅调整中仍面临显著二次下探风险。\n移动年化波动率收敛对比（含未修复回调）：已修复的 7 次事件终点 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 -24.5 个百分点），但终点收敛幅度大并不等同于持有期全程低波；而尚未修复的 2026-10 回调截至 2026-11-27，20 日移动年化波动率由触发日 31.4%、谷底日 39.8% 继续抬升至 49.0%（较谷底变化 +9.2 个百分点）。\n\n\n\n3.2 回调 ≥15% 介入 TQQQ 逐笔回测表\n\n\n\n\n表格 2: 回调深度不低于 15% 的 TQQQ 逐笔回测（含未修复事件）\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n周期\n触发日\n谷底日\n持有(日)\nQQQ\nTQQQ\n理论3x\n差值\n最大浮亏\n\n\n\n\n2015.07→2015.11\n2015-08-24\n2015-08-24\n49\n16.4%\n52.7%\n52.8%\n-0.1%\n-1.8%\n\n\n2015.12→2016.08\n2016-01-20\n2016-02-08\n134\n15.0%\n46.0%\n44.8%\n1.2%\n-18.0%\n\n\n2018.10→2019.04\n2018-11-20\n2018-12-24\n100\n17.6%\n50.4%\n52.8%\n-2.5%\n-28.5%\n\n\n2020.02→2020.06\n2020-02-28\n2020-03-23\n67\n14.2%\n10.2%\n13.8%\n-3.6%\n-58.1%\n\n\n2021.11→2023.12\n2022-01-24\n2022-10-13\n479\n15.8%\n-11.3%\n4.6%\n-15.9%\n-72.0%\n\n\n2024.07→2024.11\n2024-08-05\n2024-08-05\n66\n16.1%\n47.1%\n52.1%\n-5.0%\n-1.2%\n\n\n2025.02→2025.06\n2025-03-31\n2025-04-07\n59\n15.4%\n37.0%\n40.6%\n-3.6%\n-38.9%\n\n\n2026.10→今\n2026-11-05\n2026-11-20\n15\n0.6%\n-3.2%\n-1.9%\n-1.3%\n-21.5%\n\n\n\n\n\n\n\n\n表注：触及 -15% 当日收盘买入 TQQQ，持有至 QQQ 突破前高当日收盘卖出（未收复则按样本末日收盘）；“QQQ”与“TQQQ”为触发日收盘至退出/末日收盘涨跌幅；“最大浮亏”按买入次日起持有期间 TQQQ 盘中最低价相对买入收盘价计算，衡量相对买入价的最差浮亏，不含买入后先涨后跌的净值回撤（三者口径不同，不可直接横向等值比较）；“差值”为 TQQQ 实际收益减理论 3 倍日复利；周期末行为截至样本末日仍未收复前高的回调。\n\n\n\n\n表格 3: 回调深度不低于 15% 事件的 20 日移动年化波动率收敛对比\n\n\n\n\n\n\n周期\n谷底Vol20\n末/出Vol20\n收敛差\n\n\n\n\n2015.07→2015.11\n24.3%\n14.6%\n-9.7pp\n\n\n2015.12→2016.08\n30.2%\n8.4%\n-21.7pp\n\n\n2018.10→2019.04\n32.5%\n12.2%\n-20.3pp\n\n\n2020.02→2020.06\n85.5%\n17.1%\n-68.4pp\n\n\n2021.11→2023.12\n28.2%\n9.5%\n-18.8pp\n\n\n2024.07→2024.11\n27.3%\n17.7%\n-9.6pp\n\n\n2025.02→2025.06\n35.3%\n12.0%\n-23.3pp\n\n\n2026.10→今\n39.8%\n49.0%\n+9.2pp\n\n\n\n\n\n\n\n\n表注：Vol20 为 QQQ 20 日滚动收益率标准差按 252 个交易日年化；“收敛差”为末/出日 Vol20 减谷底日 Vol20 的百分点差（负值表示收敛，正值表示抬升）。\n\n\n3.3 回调 ≥15% 介入 TQQQ 收益与浮亏对比\n\n\n\n\n\n\n\n\n图 5: 触发 -15% 后持有至收复前高：TQQQ 实际收益 vs. 理论 3x 复利\n\n\n\n\n\n图注：多数常规修复周期收益可观，但 2020-02→2020-06 盈利被剧烈波动明显削薄，2021-11→2023-12 则转为负收益。\n\n\n\n\n\n\n\n\n图 6: 相对 3x 复利差值与介入后 TQQQ 最大浮亏（按盘中最低价相对买入价计）\n\n\n\n\n\n图注：2021-11→2023-12 同时承受最深介入后浮亏（-72.0%）与最明显复利差值（-15.9%），2020-02→2020-06 介入后浮亏亦达 -58.1%。\n\n\n3.4 回调全周期滑动 20 日年化波动率动态轨迹\n所有子图均锁定 0%～100% 横轴刻度与统一纵轴刻度：已修复事件按各自“阶段高点（0%）→ 收复前高（100%）”的完整交易日跨度绘制；未修复事件因尚未走完完整周期，按同类（回撤 \\(\\ge 15\\%\\)）已修复事件完整周期交易日耗时中位数（87.0 个交易日；同类已修复样本均值为 163.1 个交易日，若改用均值折算则当前进度会更靠左）折算当前进度，轨迹停留在当前折算进度处（红点标记样本末日位置，右半段留白），从而在不拉伸时间轴的前提下真实保留触及 -15%（浅灰点线）、当前暂定谷底（深灰虚线）的间距及波动率上升斜率。\n\n\n\n\n\n\n\n\n图 7: 回调 ≥15% 全周期 QQQ 滑动 20 日年化波动率动态轨迹（未修复事件按同类完整周期中位数折算当前进度）"
+  },
+  {
+    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#结论",
+    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#结论",
+    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
+    "section": "4 结论",
+    "text": "4 结论\n\nQQQ 回调分布与修复耗时规律：已修复样本中，浅幅回调（深度 &lt;5%）占 83.1%，低点至再创新高耗时中位数仅为 2.0 个交易日；深度进入 10%～20% 区间后，该中位数升至 36.0 个交易日。整体而言回调深度与修复时间呈较强正相关（皮尔逊相关系数 0.82），但深度超过 20% 后分化明显，既有约 50 个交易日修复的急跌快反样本，也有长达数百个交易日的熊市磨底样本。\n深度回调介入 TQQQ 的收益增厚与路径代价：在 8 次深度不低于 15% 的事件中，已修复样本持有至收复前高的 TQQQ 收益均值为 33.15%（6/7 次正收益），常规波动修复期增厚效果显著；但在 2021-11 至 2023-12 的长周期震荡中，实际收益较理论 3 倍日复利低 15.89% 且最终亏损（-11.25%），介入后最大浮亏深达 -72.00%，而 2020-02 周期的剧烈波动也大幅削薄了终点盈利。\n波动率收敛与路径特征对实战介入的启示：已修复周期在收复前高时 20 日移动年化波动率均低于谷底日（谷底至退出平均变化 -24.5pp），但回落过程并非单调平滑——部分周期反弹中段仍有二次波动脉冲，长周期熊市则伴随多次波峰拉锯；而截至样本末日尚未修复的 2026-10 回调，自当前阶段低点以来 20 日移动波动率仍在高位抬升（+9.2pp），尚未出现明确的收敛拐点，且后续仍存在继续下探并刷新阶段低点的可能。"
+  },
+  {
+    "objectID": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#变更日志",
+    "href": "posts/2026-12-01-qqq-tqqq-drawdown-backtest/index.html#变更日志",
+    "title": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测",
+    "section": "5 变更日志",
+    "text": "5 变更日志\n本节按变更日期梳理 c8e06f5 至 44a6f71 之间对读者理解结果有实质影响的变化，纯工程性调整不再列出。\n2026-11-30\n\n引入 20 日移动年化波动率维度：新增 QQQ 20 日滚动收益率标准差并按 252 个交易日年化（Vol20），逐笔回测表增加谷底 Vol20、末/出 Vol20 与收敛差；结论据此指出已修复周期普遍在收复前高时波动率低于谷底，但回落并不单调，未修复周期仍在高位抬升。\n新增并改造全周期波动率轨迹图：以阶段高点为 0%、收复前高为 100%，叠加触及 −15% 日与谷底日竖线；随后改为所有子图统一锁定 0%～100% 横轴和同一纵轴，未修复事件按同类已修复事件完整周期中位数折算进度，并以红点标注样本末日、右半留白，保留真实间距与上升斜率。\n图表结构重排与精简：原先两张 2×2 拼接大图拆为独立小图并补充图注；波动率部分一度新增三阶段折线与“收敛差—收益”象限图，随后移除，最终保留收益对比、差值/浮亏对比与全周期波动率轨迹三张核心图。\n结论表述更新：深幅回调修复耗时两极分化、2020-02 高波动削薄盈利等结论被强化；未修复回调表述改为波动率在谷底后继续抬升。\n\n2026-12-01\n\n风险指标口径改为介入后最大浮亏：原“最大回撤”改为按触发日收盘买入价、买入次日起持有期 TQQQ 盘中最低价计算的最大浮亏，排除买入当日盘中低点；表注明确其不同于先涨后跌的净值回撤，也不与理论 3 倍复利差值直接等值比较，差值本身亦受管理费、融资成本与未复权分红影响。\n样本与口径说明细化：明确 QQQ/TQQQ 对齐区间为 2013-12-31 至 2026-11-27；补充“同日见底并突破记 0 个交易日”、深度按 high 到 low 量取，以及回调越深、回本所需反弹幅度天然越大导致相关性含机械成分等说明；同时提示触发日常有盘中急跌后收高，不宜把买在当日低点视为常态。\n结论表述继续更新：未修复回调进一步改为“自当前阶段低点以来波动率高位抬升，尚未出现明确收敛拐点，后续仍可能继续下探并刷新阶段低点”。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "",
+    "text": "在铺天盖地的车机互联叙事与参数狂欢中，购置汽车的真实需求经常被遗忘。汽车并非每隔两三年便可弃置的消费电子玩具，它是一套通过消耗能量来承载身体与生活辎重完成空间位移的重型机电系统。\n当你将评判标尺拉长至整整十年，一切浮夸的外在附着物都会随时间剥落。最终主导家庭财务健康与出行质量的，唯有客观的物理学规律、机械抗老化极限以及生命周期总拥有成本（Total Cost of Ownership, TCO）。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关键约束",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关键约束",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "1 关键约束",
+    "text": "1 关键约束\n耐用消费品的购置上限，通常为一倍家庭年可支配收入。汽车在购入挂牌的瞬间便开启了单向折旧。若购车支出突破家庭年收入一倍，车主实质上是在将未来数年的劳动剩余抵押给一个快速贬值的机电系统，由此引发的资金机会成本、高额全险与折旧摩擦，将侵蚀家庭抵御系统性风险的能力；若预算低于 0.5 倍，则可能被迫在被动安全架构、关键主被动避险配置以及长周期机械耐用度上做出重大妥协。\n这一预算还必须承载以下现实约束： 1. 十年时间长河：以年均一万五千公里计，全生命周期累计行驶十五万公里。 2. 特殊的热带海岛：这里的公路养路规费被完全摊入汽油零售价中，九十二号汽油常年逼近每升十元大关1；这里常年高温多雨，夏日炎炎，白天出行需要无休止的车内制冷，而台风季暴雨倾盆，城市道路时常沦为泽国；这里孤悬海外，长假离岛严重依赖琼州海峡的客滚轮渡。 3. 复合的生活图景：城市早晚高峰的走走停停占据八成以上的里程；每年还必须支撑两次单程破千公里、穿越海峡往返长沙的长途自驾。\n在这组约束下，市面上看似繁复的技术路线开始呈现出清晰的优劣分野。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#纯燃油与纯电动的现实破绽",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#纯燃油与纯电动的现实破绽",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "2 纯燃油与纯电动的现实破绽",
+    "text": "2 纯燃油与纯电动的现实破绽\n从能量转化与资产折旧的角度审视两极，纯燃油车与纯电动车在海口的地理与气候约束中都存在难以回避的原生缺陷。\n纯燃油车在此地是一场持续的热力学惩罚。 内燃机天生厌恶走走停停。在红灯密布的市区与低速蠕行中，传统发动机的热效率往往暴跌至两成以下。更严峻的是海口盛夏对冷气的无休止索取：无论是接送家人的漫长等待，还是夜市摆摊时的车内歇息，燃油车必须依靠发动机曲轴皮带强行拖拽机械压缩机。这不仅意味着积碳滋生与驾驶舱内恼人的怠速震颤，更意味着近十元一升的高价汽油，在一次次原地怠速中白白烧掉。十年十五万公里下来，单单喂给一台紧凑型燃油 SUV 的油费便高达十一万五千元上下，几近等同于车辆本身的购入价值。选择纯燃油，等于在买入的第一天就签署了一份长期遭受高油耗盘剥的契约。\n纯电动车则许诺了廉价的电费，却在暗中布下了资产安全与系统脆弱性的暗礁。 纯电车型最沉重的物理部件——数十度电的高压动力电池包，无一例外悬挂在底盘最下沿。在台风过境、暴雨淹城的海口，这一布局不啻为悬在车主头顶的达摩克利斯之剑。底盘密封胶条的自然老化、不可见的飞石磕碰、高压插件在浑浊积水中的绝缘风险，任何防护破损都能轻易让整车在深水中抛锚报废。\n更为严峻的隐患潜藏在十年周期的末端：\n\n垄断性维修与电池悬崖：动力电池的物理衰减是不可逆的电化学规律。当下纯电后市场缺乏充分竞争的第三方配件生态，一旦发生磕碰、涉水或车辆脱离质保范围，官方换电报价动辄占到整车残值大半。\n高昂保费摩擦：一体化压铸车身与昂贵三电的定损逻辑，促使保险精算师向纯电车型征收高出传统油车三成以上的商业险保费。\n过海物流瓶颈：琼州海峡客滚轮渡出于严苛的消防安全规定，长期对新能源车实施极低的装载配额限制。在长假出岛节点，纯电车主往往要在暴晒下苦等数十小时抢票登船。\n\n纯电车所谓的“每公里几分钱”，不过是将细水长流的油费，提前折算成了高昂的保险支出、跌落谷底的残值折旧以及不可预知的涉水与渡海焦虑。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#插混增程与国产油混的现实代价",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#插混增程与国产油混的现实代价",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "3 插混、增程与国产油混的现实代价",
+    "text": "3 插混、增程与国产油混的现实代价\n既然纯油与纯电皆非良选，那么插电混动（PHEV）、增程式（EREV）以及国产油电混动（HEV）能否破局？答案是部分破局：近两年国产 HEV 的机械复杂度正在快速收敛，单挡化几乎与换代同步完成；真正没跟上节奏的，是十年尺度上的验证周期。\n插电式混动与增程式电动车试图调和一切矛盾，可这套调和本身要先付学费。依赖外部商业快充桩，算上电费与服务费，补能成本的优势会被大幅摊薄；而一旦长期把它当燃油车开，那块二三百公斤的动力电池便成了整车无法卸载的负担——小排量发动机本就在城市路况下吃力，还要拖着它爬坡起步。\n违背系统工程常理的是热力学系统的熵增规律：你同时拥有一套包含油路、水路、机油、点火与排气的内燃机系统，以及一套包含大电池、驱动电机、车载充电机与高压逆变器的高压电驱系统。两套动力总成挤在同一副底盘内，随着车龄迈向第七年乃至第十年，密封圈老化、油液渗漏、电子元件偶发故障与大电池的活性衰退相互交织，其整体失效概率呈指数级上升。\n在无需外接充电的油电混动（HEV）阵营内部，工程师们走向了截然不同的分岔路。吉利星越L i-HEV 智擎代表了中国工程团队在综合产品力上的最新答卷：一台热效率 48.41% 的 1.5TD 四缸混动专用发动机、一台峰值 175 kW 的驱动电机、一套单挡 DHT 混动变速箱，官方零百加速约 8.3 秒，WLTC 综合油耗 4.75 L/100km2。两吨半的车身配上不设限的屏幕与座椅用件，性价比确实无可挑剔。\n这条路线本身，就是对“复杂度冗余”的一次自我纠偏。上一代星越L 仍用 3 挡 DHT Pro，把双行星齿轮排、双离合器与双制动器压进一个 354 mm 长的铝壳；这一代吉利主动退回单挡，官方口径是“电驱主导”——电机包揽低速与中低速，发动机只在高速巡航与急加速时以固定齿比并联直驱3。\n公允地说，单挡在通勤工况下甚至更优：直驱只发生在高速稳定巡航，固定齿比反而让发动机转速稳稳落在一个窄带里，避免了多挡方案在每次加速超车时都要重新对齿、重新分配转矩的代价。真正的问题不在机械，而在时间。丰田的 THS 有二十余年、千万台级的保有量背书，但那验证的是发动机高频启停与行星排传动的耐久性——恰恰是混动独有、也最难被后来者绕开的一段；这台 i-HEV 的短板则在另一侧：1.5TD 四缸是刚换上的，装车不过一两年，市面上还没有可供你参考的十年里程样本。当然也不能反向推导——丰田在纯电大电池与高功率电机上的积累，远不如吉利这类造车新势力，那部分耐操数据它并不比同行多。你真正要衡量的，是接下来十五万公里会经历什么：是启停与行星齿轮排已被反复验证过的系统，还是一台样貌全新、样本只有一两年的系统。\n至于本田的第四代 e:HEV，虽然凭借高功率电机提供了极具质感的起步电感，并通过加入高低速双挡直驱离合器改善了高速巡航的能耗表现4，但十五万总预算这个价位内，你极难将一辆配置合宜的油混 CR-V 或皓影开回家中。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关于大彩电内饰的反思",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#关于大彩电内饰的反思",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "4 关于“大彩电”内饰的反思",
+    "text": "4 关于“大彩电”内饰的反思\n在评估当下诸多新势力与国产品牌车型时，一个愈发普遍却极少被严肃反思的设计弊端，是座舱内对“巨型联屏与副驾大彩电”近乎偏执的堆砌。\n汽车驾驶是一项高度依赖视觉通道、并在潜意识中维持前庭平衡与肌肉本体感受的高危任务。在漆黑的深夜，抑或在暴雨倾盆、能见度急剧下降的工况下，驾驶员最需要的是清晰的外界视野、柔和且不侵入视线的核心行车读数，以及依靠肌肉记忆一触即达的实体控制按键。\n然而，许多现代座舱却将发光的液晶面板粗暴地铺满整个前排视野。这种为了在展厅中营造廉价“科技感”的做法，本质上是对驾驶安全的漠视： 1. 暗适应破坏：多余的屏幕在挡风玻璃和侧窗上投射出挥之不去的刺眼倒影，持续散发的高饱和度蓝光在物理层面上破坏了人眼的暗适应能力，强行争夺驾驶员大脑皮层的前额叶注意力。 2. 触觉界面的退化：原本凭借触觉记忆半秒钟就能盲操完成的空调风向调节或前窗除雾，被强行隐藏在多级甚至偶尔卡顿的车机菜单之中。车企用低成本的触摸总成替代了昂贵的高精度机械阻尼旋钮与微动开关，却将其粉饰为未来的潮流。\n在长达十年的相处岁月中，这种喧宾夺主的电子装置不仅会面临屏幕老化发黄、触控失灵与车机算力落伍的尴尬，更在每一次夜间行车时，将驾驶员的感官神经置于不必要的疲惫之中。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#丰田第五代-ths-的物理学闭环",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#丰田第五代-ths-的物理学闭环",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "5 丰田第五代 THS 的物理学闭环",
+    "text": "5 丰田第五代 THS 的物理学闭环\n在剥离了妥协与过度设计的选项之后，推演最终指向了丰田第五代智能电混双擎（以第六代 RAV4 荣放 / 全新威兰达 2.0L 双擎版为主体）。\n这并非出于对老旧品牌的盲目遵从，而是因为丰田在二十余年的工程迭代中打磨出的这套系统，在物理本质上以极低的机械复杂度达成了极高的能量鲁棒性——下面这一节，就是把它拆开来算的结论。\n\n5.1 零换挡磨损的机械构型\nTHS 系统的机电耦合核心（Transaxle）内部，没有传统变速箱的换挡齿轮与挡位，没有容易在十年岁月中打滑烧蚀的多片摩擦式换挡离合器，没有承担锁止任务的制动带，也没有成排的电液控制阀板。\n它仅仅依赖一组精密的单排行星齿轮，即功率分流装置（Power Split Device）：齿圈接驱动电机（MG2），太阳齿轮接发电机（MG1），行星架则同时咬合内燃机与输出轴。发动机转速被这组齿轮的机械运动学硬性约束在一个近乎恒定的水平，多出来的转速差由太阳齿轮与齿圈分别送进两台电机消化——需要提速时，MG2 拉高齿圈转速，输出端随之加速；功率出现盈余时，MG1 提高太阳齿轮转速，把发动机的机械能转成电能收进电池。\n因此，速比的变化是机械结构与电机控制共同作用的结果，而被电机转矩连续调节的，是功率如何在发动机、MG1 与 MG2 之间分配，而不是转速本身。这套机构不存在需要反复换挡的摩擦副，其核心齿轮与轴承的寿命确实更接近钢材自身的疲劳极限，而非某个离合摩擦片的使用极限。\n不过，THS 并不意味着全车零摩擦。它的电源切换装置（PSM）通过一台电机与蜗轮蜗杆机构，把太阳齿轮直接锁定在壳体上以实现“发动机直驱”，这中间存在一次真实的多片离合器接合动作；第四代 THS 起，MG1 内部还集成了纯电行驶时断开发动机的隔离离合器。它们是这套系统里仅有的两处摩擦元件——前者只在发动机直驱时介入，后者只在纯电行驶时介入，都不必像换挡离合器那样在一趟行程里被反复驱动。“极其有限”不等于“为零”。事实上，丰田开发第五代 2.0L 变速箱时，正是把这类摩擦副的温升控制与可靠性极限当作量化课题来攻关的：差速器壳体上的力矩载荷与零件间隙如何决定温升、如何反推出可靠的设计边界，正是那篇开发论文的主要内容5。\n\n\n5.2 精准克制的三电哲学\n第五代 THS 搭载了一块容量仅约 1.1 kWh 的风冷三元锂电池，官方质保 8 年或 20 万公里。正是这块在某些营销视角下被讥讽为“小气”的电池，在实际生活中扮演着关键角色：\n\n零电池悬崖：它采用极度保守的浅充浅放电控策略，即使十年后发生轻微衰减，整块电池的更换成本在成熟的后市场流通体系中也仅需数千元，且附带长周期的官方电池质保；\n低廉的使用成本：它在法规上仍归入燃油乘用车，享受不到新能源牌照与免征车辆购置税的待遇，保费也按燃油车标准计算；全球数千万台的装车基数，确保了珠三角及全国后市场第三方配件生态的极度繁荣；\n高压电驱动变频空调：这是海口生活最惬意的部分。傍晚在海边夜市收摊后，车辆挂入 P 挡开启空调，动力电池在静默中驱动变频压缩机输出冷气。唯有在电量偏低时，发动机才会在极低震动中自动点火运转一两分钟为电池补电，随即再次熄火隐入黑夜。没有积碳风险，没有燃油车怠速的黑烟与抖动，也没有纯电车电量告急的焦虑。\n\n\n\n5.3 恶劣环境的从容冗余\n得益于近两百毫米的空载离地间隙，以及底盘下方绝无大面积动力电池包的机械布局，RAV4 / 威兰达在面对海口暴雨台风漫过路沿的水淹路况时，展现出了纯电车型难以企及的涉水容错率。\n而在一年两次单程千公里的跨海长途中，这台车的续航账本需要分两种口径来看。约 55 升的油箱按官方 WLTC 4.59 L/100km 折算，满油续航可达约 1200 公里；但真正跑起来，高速巡航实测约 6.0 L/100km，满油里程约 900 公里6——单程千公里的跨海长途，你仍需中途补一次油。即便如此，这仍与纯电的补能逻辑截然不同：五分钟加满便继续上路，不必在服务区排队抢桩。而在琼州海峡客滚码头，你同样能与普通燃油车一视同仁地平权登船，无需在烈日下为极其匮乏的新能源配额排队煎熬。\n\n\n5.4 扎实的财务回报模型\n在海口九点七元每升的油价杠杆下，2.0L 第五代双擎相较于 2.0L 燃油版，官方 WLTC 口径下的油耗差值为 2.06 升（6.65 对 4.59）7；若按海口夏季拥堵、持续开空调的实际工况估算，差值大致落在 2.0 至 2.3 升之间。取 2.2 升作为偏保守的取值：\n在十年的周期中，这将直接转化成一笔清晰的账本：\n\\[\\text{10 年燃油现金节省} = 1500 \\times 2.2\\text{ L} \\times 9.70\\text{ 元/升} \\approx \\mathbf{32,010\\text{ 元}}\\]\n以厂商指导价同配置口径粗略估算，2.0L 双擎版相较燃油版的购车溢价约 0.8 万元；若按终端优惠后行情，两者价差会被进一步放大。这里取 0.8 万至 1.5 万元作为溢价区间，建立静态回本方程：\n\\[\\text{平衡里程} = \\frac{8{,}000 \\sim 15{,}000\\text{ 元}}{\\frac{2.2\\text{ L}}{100\\text{ km}} \\times 9.70\\text{ 元/升}} \\approx \\mathbf{3.7\\text{ 万} \\sim 7.0\\text{ 万 公里}}\\]\n这意味着仅需行驶三万七千至七万公里（约两年半至四年半时间），省下的油费便能彻底填平购车差价。随后的五年半到七年半里，这辆车将持续带来约 1.7 万至 2.4 万元的纯现金流结余，以及由于电机动能回收反拖而带来的“十年几乎免换刹车片”的隐性易损件红利。\n目前终端市场中，RAV4 荣放与威兰达的 2.0L 双擎主力配置，在各类补贴叠加后，其全包落地价已能稳稳收敛在十五万元之内8。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#感官最终校验",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#感官最终校验",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "6 感官最终校验",
+    "text": "6 感官最终校验\n所有的工程图纸、物理定律与财务精算，已经完成了理性的铺垫。它们为你精准锁定了唯一的候选靶心。但最终的裁决权，必须交还给你的神经系统与肉体感官。\n试驾一辆丰田第五代 THS 车型，绝不是去展厅里数屏幕的尺寸或把玩语音唤醒词，而是要带着极其明确的目的，用你的双手、双脚与内耳前庭去验证以下四个物理接触点：\n\n油门开度与轮端加速度的线性映射：将车驶入市区道路，在 0–60 km/h 的中低速区间频繁开闭油门。感受换装新一代电机与锂电池组后，动力响应是否如预期般平顺无缝；去体会没有传统变速箱离合换挡顿挫的连续动力流，是否契合你对日常代步的感知预期。\n高负荷加速时的声学容忍度：在安全道路上将油门踩到底，将车速拉升至 80 km/h 以上。仔细倾听发动机被行星齿轮固定在高热效率区间时的运转声浪。丰田的自然吸气内燃机在高转速下谈不上悦耳动听，你需要亲身确认这种客观存在的声线是否在你的心理舒适阈值之内。\n视觉洁净度与盲操安全感：坐在主驾席上，调整好坐姿，确认前风挡与 A 柱三角窗的通透视野；在动态行车过程中尝试不低头、单手盲操中控台上的实体空调旋钮与驾驶模式按键。体会这种无需转移视线的确定感，与那些逼迫你在多级触摸菜单里翻找功能的座舱相比，究竟哪一种才是你愿意托付十年的出行伴侣。\n底盘悬挂对破损路面的滤震质感：特意驶过减速带或坑洼修补路面，感受 TNGA 架构下低重心底盘的循迹性与衬套滤震表现。它或许没有某些越级架构的厚重感，但你需要确认它能否为你和家人提供一种没有细碎颠簸、扎实而不松散的乘坐质感。\n\n当你在明晃晃的日光下握住方向盘，感受着出风口瞬间涌出的强劲冷气，看着仪表盘上波澜不惊的低油耗读数，再回望那块没有花哨光影打扰的通透中控台时，你会真切地意识到：最好的工业品从来不是各种炫目技术的加法狂欢，而是在彻底洞悉了环境与生活的真相之后，用极致的克制与至简的结构，帮你把日子过好。"
+  },
+  {
+    "objectID": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#footnotes",
+    "href": "posts/2026-10-10-the-frugal-engineers-guide-to-the-family-suv/index.html#footnotes",
+    "title": "穿透折旧与浮华的家庭车选型",
+    "section": "脚注",
+    "text": "脚注\n\n\n海南省实行公路通行附加费改革，全省高速公路免设收费站，相关规费直接摊入汽油零售价中，导致海口历年 92# 汽油价格常年居于全国首位（维持在 9.5~9.8 元/升区间）。↩︎\n吉利星越L i-HEV 智擎（2026 款）官方动力总成参数：1.5TD 四缸混动专用涡轮增压发动机（热效率 48.41%，最大功率 120 kW / 255 N·m），驱动电机峰值 175 kW / 262 N·m，P1+P3 双电机 + 单挡 DHT + 雷霆 11 合 1 电驱，官方零百加速约 8.3 秒、WLTC 综合油耗 4.75 L/100km。↩︎\n吉利 3 挡 DHT Pro 混动变速箱结构解析：双行星齿轮排 + C0/C3 双离合器 + B1/B2 双制动器 + 液压控制模块，箱体轴向长度 354 mm、整重约 120 kg。↩︎\nHonda Global, Evolution of the e:HEV Powertrain（global.honda/en/tech/Honda_eHEV_next_generation/）；东风本田《CR-V 混动版快速指南》“第四代 i-MMD”章节。第四代 e:HEV 在 e:CVT 的发动机直驱模式中增设高、低两挡（速比 1.41 / 0.91）：低速直驱速域下探至约 40 km/h 以下，高速挡覆盖 100–193 km/h，用以同时兼顾中低速再加速与高速巡航油耗。↩︎\nMori N., Hiura Y., Matsumura M., Shiozaki K., “Development of a New Hybrid Transaxle for 2.0L Class Vehicles”, CTI Symposium 2018 Proceedings, Springer Vieweg, pp. 274–281, DOI: 10.1007/978-3-662-58866-6_22. 该论文对应第五代 THS 的 2.0L 级变速箱（P711），核心工作是定量厘清差速器壳体摩擦部位中”力矩载荷”与”零件间隙”对温升的影响，并以可靠性极限试验反推出可靠的设计条件。↩︎\n2026 款 RAV4 荣放全系油箱容积约 55 升（厂商公布值，具体以实际车型为准）。文中满油续航分别按官方 WLTC 4.59 L/100km（约 1200 公里）与车主高速实测约 6.0 L/100km（约 900 公里）折算。↩︎\n油耗数据对照（2026 款 RAV4 荣放，作者整理，非官方数据）：2.0L 自然吸气燃油版（M20D，126 kW，CVT）官方 WLTC 综合油耗 6.65 L/100km，实测约 7.2 L/100km，车主日常通勤含空调的实测区间约 6.3~8.6 L/100km；2.0L 双擎版官方 WLTC 4.59 L/100km，城市实测约 4.2~5.2 L/100km，高速实测约 6.0 L/100km。文中 2.2 L/100km 的差值系海口夏季拥堵工况下的偏保守估算。需注意不同来源对 2026 款燃油版 WLTC 另有 6.27 L/100km 的口径，购车前建议以小熊油耗等平台的同款车主实测数据复核。↩︎\n作者依据厂商公开指导价与公开终端行情整理的估算（非官方数据）：一汽丰田 RAV4 荣放 2026 款 2.0L 双擎两驱精英版 / 豪华版指导价 16.98 / 18.78 万元，同为豪华版的 2.0L 燃油版为 17.98 万元，即同配置口径下双擎溢价约 0.8 万元；全系指导价区间为 16.98~22.88 万元。终端优惠幅度因车型与时段而异，优惠后两者价差可能明显大于指导价口径。文中 15 万元落地价与溢价区间均为粗略估算，实时价格请以当地 4S 店报价为准。↩︎"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html",
+    "href": "posts/2026-01-17-busy-ming/index.html",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "",
+    "text": "重要免责声明\n\n\n\n本文所述观点仅代表个人研究心得，不构成任何形式的投资建议。\n中国消费者正从支付“品牌溢价”的迷思中苏醒，回归到更务实的极致质价比。鸣鸣很忙的崛起正是这一趋势的注脚。其爆发式增长不仅仅是资本催熟，更是高效率正在取代低效率。"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#商业模式概览",
+    "href": "posts/2026-01-17-busy-ming/index.html#商业模式概览",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "1 商业模式概览",
+    "text": "1 商业模式概览"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#低毛利作为防御武器",
+    "href": "posts/2026-01-17-busy-ming/index.html#低毛利作为防御武器",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "2 低毛利作为防御武器",
+    "text": "2 低毛利作为防御武器\n在经典投资指南中，高毛利通常被视为企业拥有定价权和垄断力的标志。然而，鸣鸣很忙展示了另一种更为激进的生存哲学：通过极致让利换取规模，再用规模构筑壁垒。\n鸣鸣很忙在 2022 年至 2024 年的毛利率稳定在 7.5% 至 7.6% 之间。这远低于通常认为的优质生意标准，但这恰恰揭示了其战略取舍：在一个完全竞争且价格敏感的市场中，通过直接向厂商采购并极简流通环节的“供应链重构”，实现了平均售价比线下超市便宜约 25% 的极致质价比。\n这种“低毛利、高周转”的硬折扣模式，核心动力源于其变态级的运营效率——2024 年其存货周转天数仅为 11.6 天，远超行业平均水平。凭借这种效率优势，公司实现了规模的指数级扩张，2022 年至 2024 年收入年均复合增长率高达 203%。\n作为 2024 年休闲食品饮料 GMV 计中国最大的连锁零售商，规模效应已显著转化为成本护城河。随着市场集中度的提升，其盈利弹性已初步显现：截至 2025 年 9 月 30 日止九个月，集团毛利率已进一步优化至 9.7%，经调整净利润同比大增 240.8%。这种规模带来的供应链红利释放，让其增长具备了极强的确定性。"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#从吞噬现金到制造现金",
+    "href": "posts/2026-01-17-busy-ming/index.html#从吞噬现金到制造现金",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "3 从“吞噬现金”到“制造现金”",
+    "text": "3 从“吞噬现金”到“制造现金”\n资深投资人常说：“利润只是观点，现金才是事实。” 鸣鸣很忙的现金流变迁，生动展示了一家高速扩张企业的惊险一跃。\n在 2024 年，尽管净利润看似健康的 8.29 亿元，但经营性现金流净额却是赤字 (-2.30 亿元)，导致自由现金流 (FCF) 为负的 -3.96 亿元。这并非经营不善，而是为了支持门店网络的极速扩张：公司把大量现金变成了给供应商的预付款和仓库里的存货。\n转折点出现在 2025 年。截至 9 月 30 日，经营性现金流净额由 2024 年底的负值飙升至 21.89 亿元，在扣除约 2.30 亿元的资本开支后，自由现金流强劲转正为约 19.59 亿元。这标志着商业模式的成熟：一旦门店网络铺设达到规模效应，企业凭借极高的周转效率（2024 年存货周转天数仅 11.6 天）以及预收加盟商货款带来的“浮存金”红利，展现出了强大的自我造血能力。\n需要指出的是，虽然加盟商预付机制优化了流动性，但由于对上游供应商仍需大量预付且须维持庞大存货储备，集团目前仍处于“正营运资本”（流动资产净值 35.09 亿元）状态，还不具备严格意义上的负营运资本特性。"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#高周转带来的高回报",
+    "href": "posts/2026-01-17-busy-ming/index.html#高周转带来的高回报",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "4 高周转带来的高回报",
+    "text": "4 高周转带来的高回报\n尽管利润率极薄，但管理层通过“资本效率”弥补了“内燃机”效率的不足。招股书未直接给出 ROIC，通过其存货周转天数仅 11.6天（2024年）可以推断鸣鸣很忙 2024 年的 ROE（净资产收益率）约 16%，这主要不是由净利率（2.1%）驱动，而是由高达 4.7 次的资产周转率驱动。这种模式意味着管理层将每一块钱的资本在一年内“转”了近 5 次，这种高频复利才是其对抗竞争的利器。\n2025年前九个月的年化总资产周转率进一步提升至 5.7次 左右，显示出双品牌深度整合后，供应链效率及规模效应正在加速释放，让每一块钱资产带来的收入创下历史新高。2025 年前三季度净利润已达 15.59 亿元（超过 2024 全年）。随着 2025 年毛利率优化至 9.7%，预计 2025 年全年 ROIC 将出现跨越式增长。"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#价值创造还是价值毁灭",
+    "href": "posts/2026-01-17-busy-ming/index.html#价值创造还是价值毁灭",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "5 价值创造还是价值毁灭",
+    "text": "5 价值创造还是价值毁灭\n“收入涨 20%，存货涨 50%”是透支未来的毒药。观察鸣鸣很忙 2024 年数据：收入涨了 282%，存货从 6.32 亿涨到 16.74 亿（涨 165%）。存货增速显著低于收入增速，且贸易应收款项占比极低（主要为预付制），说明其增长并非靠“向渠道压货”堆砌，而是真实的终端需求驱动。\n鸣鸣很忙因收购赵一鸣零食录得 22.50 亿元商誉。如果未来 ROIC &lt; 资本成本，这笔高溢价并购将变成毁灭价值的“庞氏”遗留。2025 年前九个月的年化 ROIC（27.63%） 远高于估算的 WACC（约 10.66%）。目前看来，双品牌整合带来的 2025 年利润暴增显示这笔投入正在产生协同价值。\n鸣鸣很忙在 2025 年交出了一份 “高 ROIC、低负债、高周转” 的成绩单。只要其能够维持 27% 以上的投入资本回报率，其增长逻辑在财务上就非常站得住脚，也具备极强的可持续性。"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#分析总结",
+    "href": "posts/2026-01-17-busy-ming/index.html#分析总结",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "6 分析总结",
+    "text": "6 分析总结\n鸣鸣很忙通过“硬折扣”模式，以低毛利为防御手段，构建了难以逾越的效率壁垒。它不仅仅是零食贩卖商，更是一家伪装成零售企业的“供应链效率机器”。通过去中间化直采和数字化赋能，公司将毛利率压低至 7.5% 左右，主动放弃定价权以换取极致的质价比和规模统治力。\n财务上，公司已成功跨越“烧钱换规模”的危险期。2025 年自由现金流的强劲转正与 ROIC 的显著跃升，验证了其商业模式的自我造血能力。年化 5.7 次的超高资产周转率有效抵消了薄利的影响，证明了“高周转、低毛利、大规模”模型的可持续性。\n在行业天花板（约 8-10 万家店）到来之前，鸣鸣很忙正利用双品牌整合带来的规模红利，进行饱和式攻击。投资鸣鸣很忙，本质上不在于博取品牌溢价，而是投资中国零售供应链的现代化改造，以及在存量竞争时代，唯有“效率”才能生存的朴素真理。"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#变更日志",
+    "href": "posts/2026-01-17-busy-ming/index.html#变更日志",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "7 变更日志",
+    "text": "7 变更日志\n\n250125 优化商业模式概览\n250123\n\n商业模式概览，移除“共担资金、人力风险”\n客户关系，修正加盟维护为城市经理一对一沟通"
+  },
+  {
+    "objectID": "posts/2026-01-17-busy-ming/index.html#参考资料",
+    "href": "posts/2026-01-17-busy-ming/index.html#参考资料",
+    "title": "零食量贩龙头鸣鸣很忙",
+    "section": "8 参考资料",
+    "text": "8 参考资料\n\n鸣鸣很忙招股书\n鸣鸣很忙式零食量贩：行业颠覆者，还是击鼓传花游戏？\n鸣鸣很忙，谁是大王？"
+  },
+  {
+    "objectID": "columns/symbiotic-ai.html",
+    "href": "columns/symbiotic-ai.html",
     "title": "共生智能",
     "section": "",
     "text": "把台式机装进笔记本\n\n\n\n共生智能\n\n\n\n\n你慵懒地靠在沙滩上，膝上放着轻便的 MacBook。只需点开 Dock 栏上的 Windows App，那台远在住所且性能强悍的 Windows 主机瞬间就在你的 Retina 屏幕上苏醒了。\n\n\n\n\n\n\n2026/01/05\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n编程世界溺水自救指南\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2026/01/02\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\nTableau Server 快速部署\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2025/06/08\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n可复现宏微观研究数据源 lixingr2\n\n\n\n共生智能\n\n\n\n\n一处写就，多处成就。\n\n\n\n\n\n\n2024/02/04\n\n2 分钟\n\n\n\n\n无匹配项\n 回到顶部"
   },
   {
-    "objectID": "columns/projection.html",
-    "href": "columns/projection.html",
-    "title": "高维投影",
+    "objectID": "columns/life.html",
+    "href": "columns/life.html",
+    "title": "生活随笔",
     "section": "",
-    "text": "无匹配项\n 回到顶部"
+    "text": "你的名字\n\n\n\n生活随笔\n\n\n\n\n你的光芒，照亮星河。\n\n\n\n\n\n\n2026/01/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n清蒸小龙虾\n\n\n\n生活随笔\n\n\n\n\n\n\n\n\n\n\n\n2020/05/01\n\n1 分钟\n\n\n\n\n无匹配项\n 回到顶部"
+  },
+  {
+    "objectID": "columns/investment.html",
+    "href": "columns/investment.html",
+    "title": "投研笔记",
+    "section": "",
+    "text": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测\n\n\n\n投研笔记\n\n\n\n\n基于 2013—2026 年 QQQ/TQQQ 日线，统计回调深度与修复耗时，并回测首次触及 −15% 后买入 TQQQ 的收益、最大浮亏与 20 日年化波动率路径。\n\n\n\n\n\n\n2026/12/01\n\n21 分钟\n\n\n\n\n\n\n\n\n\n\n\n思格新能源 IPO 备忘\n\n\n\n投研笔记\n\n\n\n\n忠于领导还是忠于企业，是劳动者心智与企业治理水平的分水岭。\n\n\n\n\n\n\n2026/04/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n飞速创新 IPO 投资简报\n\n\n\n投研笔记\n\n\n\n\n一家业务扎实、增长可见的细分赛道成长股，IPO 申购有一定博弈价值；但受限于小市值、弱护城河，不具备中长期配置吸引力。\n\n\n\n\n\n\n2026/03/13\n\n5 分钟\n\n\n\n\n\n\n\n\n\n\n\n零食量贩龙头鸣鸣很忙\n\n\n\n投研笔记\n\n\n\n\n依托供应链重构实现极致性价比，通过数字化赋能的加盟体系，赚高周转卖白菜的钱。\n\n\n\n\n\n\n2026/01/17\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n可交易口径中美利差测算\n\n\n\n投研笔记\n\n\n\n\n人最难摆脱的是屁股\n\n\n\n\n\n\n2025/09/07\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n首钢朗泽 IPO 分析\n\n\n\n投研笔记\n\n\n\n\n碳捕集、利用及封存行业具有重要社会意义，但目前仍处于早期阶段，核心驱动力来自自上而下的政策要求，而非市场需求。\n\n\n\n\n\n\n2025/07/01\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n逆风起航，直看山河——顺丰控股\n\n\n\n投研笔记\n\n\n\n\n顺丰控股，是投资国内快递物流行业绕不开的企业。\n\n\n\n\n\n\n2023/06/20\n\n12 分钟\n\n\n\n\n无匹配项\n 回到顶部"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "谭长德",
+    "section": "",
+    "text": "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测\n\n\n\n投研笔记\n\n\n\n\n基于 2013—2026 年 QQQ/TQQQ 日线，统计回调深度与修复耗时，并回测首次触及 −15% 后买入 TQQQ 的收益、最大浮亏与 20 日年化波动率路径。\n\n\n\n\n\n\n2026/12/01\n\n21 分钟\n\n\n\n\n\n\n\n\n\n\n\n穿透折旧与浮华的家庭车选型\n\n\n\n\n\n\n\n\n\n\n2026/10/10\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n思格新能源 IPO 备忘\n\n\n\n投研笔记\n\n\n\n\n忠于领导还是忠于企业，是劳动者心智与企业治理水平的分水岭。\n\n\n\n\n\n\n2026/04/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n飞速创新 IPO 投资简报\n\n\n\n投研笔记\n\n\n\n\n一家业务扎实、增长可见的细分赛道成长股，IPO 申购有一定博弈价值；但受限于小市值、弱护城河，不具备中长期配置吸引力。\n\n\n\n\n\n\n2026/03/13\n\n5 分钟\n\n\n\n\n\n\n\n\n\n\n\n零食量贩龙头鸣鸣很忙\n\n\n\n投研笔记\n\n\n\n\n依托供应链重构实现极致性价比，通过数字化赋能的加盟体系，赚高周转卖白菜的钱。\n\n\n\n\n\n\n2026/01/17\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n你的名字\n\n\n\n生活随笔\n\n\n\n\n你的光芒，照亮星河。\n\n\n\n\n\n\n2026/01/11\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n把台式机装进笔记本\n\n\n\n共生智能\n\n\n\n\n你慵懒地靠在沙滩上，膝上放着轻便的 MacBook。只需点开 Dock 栏上的 Windows App，那台远在住所且性能强悍的 Windows 主机瞬间就在你的 Retina 屏幕上苏醒了。\n\n\n\n\n\n\n2026/01/05\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n编程世界溺水自救指南\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2026/01/02\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\n可交易口径中美利差测算\n\n\n\n投研笔记\n\n\n\n\n人最难摆脱的是屁股\n\n\n\n\n\n\n2025/09/07\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n首钢朗泽 IPO 分析\n\n\n\n投研笔记\n\n\n\n\n碳捕集、利用及封存行业具有重要社会意义，但目前仍处于早期阶段，核心驱动力来自自上而下的政策要求，而非市场需求。\n\n\n\n\n\n\n2025/07/01\n\n1 分钟\n\n\n\n\n\n\n\n\n\n\n\nTableau Server 快速部署\n\n\n\n共生智能\n\n\n\n\n\n\n\n\n\n\n\n2025/06/08\n\n4 分钟\n\n\n\n\n\n\n\n\n\n\n\n可复现宏微观研究数据源 lixingr2\n\n\n\n共生智能\n\n\n\n\n一处写就，多处成就。\n\n\n\n\n\n\n2024/02/04\n\n2 分钟\n\n\n\n\n\n\n\n\n\n\n\n逆风起航，直看山河——顺丰控股\n\n\n\n投研笔记\n\n\n\n\n顺丰控股，是投资国内快递物流行业绕不开的企业。\n\n\n\n\n\n\n2023/06/20\n\n12 分钟\n\n\n\n\n\n\n\n\n\n\n\n清蒸小龙虾\n\n\n\n生活随笔\n\n\n\n\n\n\n\n\n\n\n\n2020/05/01\n\n1 分钟\n\n\n\n\n无匹配项\n\n  \n\n 回到顶部"
   }
 ]
