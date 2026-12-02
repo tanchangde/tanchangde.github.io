@@ -1,7 +1,9 @@
 ---
 title: "QQQ 深度回调后买入 TQQQ：收益、浮亏与波动率路径回测"
 description: "基于 2013—2026 年 QQQ/TQQQ 日线，统计回调深度与修复耗时，并回测首次触及 −15% 后买入 TQQQ 的收益、最大浮亏与 20 日年化波动率路径。"
-author: "谭长德"
+author:
+  - 谭长德
+  - Gemini
 date: "2026-12-01"
 date-modified: last-modified
 categories: ["投研笔记"]
